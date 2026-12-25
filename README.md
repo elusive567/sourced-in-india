@@ -2,15 +2,16 @@
 
 An interactive, client-side **36-state & UT regional craft, GI, produce, and global export atlas** for India built with **plain HTML, CSS, and vanilla JavaScript** — zero external frameworks, build steps, or backend services.
 
-Explore **all 28 Indian states and 8 union territories** on a real interactive SVG map of India, dive into **169 curated specialties** (**110 GI-tagged** and **59 non-GI regional icons**), discover what every state produces and exports globally, follow curated Craft Trails, and build a persistent shopping checklist with direct Google Maps links.
+Explore **all 28 Indian states and 8 union territories** on a real interactive SVG map of India, dive into **239 curated specialties** (**151 GI-tagged** and **88 non-GI regional icons**), discover what every state produces and exports globally, follow curated Craft Trails including **Online & Amazon Picks**, and build a persistent shopping checklist with direct Google Maps and Amazon.in search links.
 
 ## Features
 
 - **Interactive Geographic India Map (`India Map`)** — Real SVG boundaries for all 28 states & 8 union territories with clickable margin callouts for smaller UTs (`CH`, `DL`, `DN`, `GA`, `PY`, `LD`, `AN`, `SK`), hover tooltips showing top exports, zoom controls (`+`, `−`, `1×`), and a **Map Lens** toggle between **Region** colors and **GI Density** choropleth.
 - **3-Way Explorer Switcher** — Switch seamlessly between **India Map**, a stylized 9×9 **Tile Map** (36 tiles), and an alphabetical **State List** displaying each state's top export and GI count.
 - **Live Search & Smart Suggestions Dropdown** — Focus the search bar for curated GI, regional, produce, and export suggestions, or type for live grouped results across **States & UTs**, **Specialties**, and **Produces & Global Exports** (with full keyboard navigation).
-- **Curated Craft & Export Trails** — Filter India along six thematic journeys: *Silk Route*, *Spice & Tea Trail*, *Global Export Icons*, *Block Prints & Dyes*, *Metal, Stone & Clay*, and *Travel Gifts (< ₹1,500)*.
-- **Produces & Global Exports Dossier** — Every state displays clickable **What It Produces** tags (one click cross-searches India), structured **Key Global Exports** with destination markets, **Famous Craft & Trade Hubs**, and inline tabs (**All**, **GI-Tagged**, **Non-GI Regional**, **Global Exports**).
+- **Curated Craft & Export Trails** — Filter India along seven thematic journeys: *Silk Route*, *Spice & Tea Trail*, *Global Export Icons*, *Block Prints & Dyes*, *Metal, Stone & Clay*, *Travel Gifts (< ₹1,500)*, and *Online & Amazon Picks*.
+- **Produces & Global Exports Dossier** — Every state displays clickable **What It Produces** tags (one click cross-searches India), structured **Key Global Exports** with destination markets, **Famous Craft & Trade Hubs**, and inline tabs (**All**, **GI-Tagged**, **Non-GI Regional**, **Global Exports**, **Online Picks**).
+- **Local Bazaar + Online Links** — Every specialty links directly to authentic markets/emporiums via Google Maps, and high-demand online staples (`popularOnline: true`) include a quick **Search on Amazon.in** link alongside a **Popular Online** badge.
 - **Interactive Discovery** — **"Surprise Me"** jumps to a random unexplored state/UT, and the header tracks your atlas progress (`Explored X / 36` saved in `localStorage` under `sourcedInIndiaExplored`).
 - **Persistent Shopping List Drawer** — Save or remove any specialty, check items off, jump directly to a state, and copy the checklist (with GI/Regional status and indicative price ranges) with one click. Stored in `localStorage` under `sourcedInIndiaList`.
 - **Editorial Block-Print Aesthetic** — Parchment `#FBF7F0`, terracotta accent `#C25232`, deep indigo ink `#1F2A37`, subtle SVG paper grain, `Playfair Display` headings, and `DM Sans` body typography.
@@ -23,7 +24,7 @@ sourced-in-india/
 ├── styles.css            # Editorial block-print design system & responsive layouts
 ├── app.js                # Vanilla JS atlas logic, SVG map, lenses, trails & storage
 ├── data/
-│   ├── specialties.json  # All 36 states & UTs, produces, exports & 169 specialties
+│   ├── specialties.json  # All 36 states & UTs, produces, exports & 239 specialties
 │   └── india-map.json    # Compact SVG boundary paths & UT callout anchors (36 territories)
 ├── .gitlab-ci.yml        # GitLab Pages static deployment pipeline
 └── README.md             # Setup & data contribution guide
@@ -75,9 +76,11 @@ Each object in the top-level JSON array represents one state or union territory:
       "name": "Malabar & Tellicherry Black Pepper",
       "category": "Spices & Food",
       "giTagged": true,
+      "popularOnline": true,
+      "onlineQuery": "Tellicherry extra bold black pepper GI",
       "exportHighlight": "Iconic Spice Export — USA, EU & Japan",
       "priceRange": "₹280 – ₹980 / 250g",
-      "trails": ["spice-tea", "global-exports", "travel-gifts"],
+      "trails": ["spice-tea", "global-exports", "amazon-bestsellers", "travel-gifts"],
       "description": "Sun-cured vine-ripened peppercorns...",
       "buyingTip": "Choose dense dark-brown Tellicherry Extra Bold peppercorns...",
       "places": [
@@ -96,8 +99,9 @@ Each object in the top-level JSON array represents one state or union territory:
 
 - **`region`**: `"North"`, `"West"`, `"Central"`, `"East"`, `"South"`, `"Northeast"`
 - **`category`**: `"Textiles"`, `"Handicrafts"`, `"Spices & Food"`, `"Tea & Coffee"`, `"Jewelry"`, `"Beauty & Wellness"`
-- **`trails`**: any subset of `"silk-route"`, `"spice-tea"`, `"global-exports"`, `"block-dye"`, `"metal-stone"`, `"travel-gifts"`
+- **`trails`**: any subset of `"silk-route"`, `"spice-tea"`, `"global-exports"`, `"block-dye"`, `"metal-stone"`, `"travel-gifts"`, `"amazon-bestsellers"`
 - **`giTagged`**: `true` (GI-registered heritage) or `false` (non-GI regional specialty)
+- **`popularOnline`**: `true` or `false` (pair with concise `onlineQuery` when `true`)
 
 ### 9×9 Tile Map Grid (All 36 States & UTs)
 

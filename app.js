@@ -47,6 +47,11 @@
       label: 'Travel Gifts (< ₹1,500)',
       desc: 'Packable, authentic artisan keepsakes and pantry favorites for your suitcase.',
     },
+    {
+      id: 'amazon-bestsellers',
+      label: 'Online & Amazon Picks',
+      desc: 'Regional GI crafts, spices, teas, snacks & wellness picks widely bought online across India.',
+    },
   ];
 
   const REGION_META = {
@@ -61,21 +66,24 @@
   const CHORO_COLORS = ['#F3EAD8', '#F2D3BC', '#E5A684', '#CE6E49', '#9E3419'];
 
   const POPULAR_SPECIALTIES = [
+    'Sea Buckthorn',
+    'Erode Turmeric',
+    'Lakadong Turmeric',
     'Pashmina',
     'Saffron',
     'Banarasi Silk',
     'Blue Pottery',
-    'Ajrakh',
+    'Makhana',
+    'Sojat Mehndi',
     'Darjeeling Tea',
     'Muga Silk',
-    'Lakadong Turmeric',
-    'Kanchipuram',
-    'Tellicherry Black Pepper',
-    'Chak-Hao',
-    'Bidriware',
+    'Kadalai Mittai',
+    'A2 Bilona',
+    'Sharbati Wheat',
   ];
 
   const POPULAR_EXPORTS = [
+    'Turmeric',
     'Diamonds',
     'Coffee',
     'Tea',
@@ -87,7 +95,6 @@
     'Sandalwood',
     'Pharmaceuticals',
     'Carpets',
-    'Turmeric',
   ];
 
   const state = {
@@ -891,6 +898,19 @@
       ? `<span class="export-pill">Global Export</span>`
       : '';
 
+    const onlineBadge = specialty.popularOnline
+      ? `<span class="online-badge">Popular Online</span>`
+      : '';
+
+    const amazonLink = specialty.popularOnline && specialty.onlineQuery
+      ? `<a href="https://www.amazon.in/s?k=${encodeURIComponent(specialty.onlineQuery)}" target="_blank" rel="noopener noreferrer" class="amazon-link">
+          <span>Search on Amazon.in</span>
+          <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 17 17 7"/><path d="M7 7h10v10"/>
+          </svg>
+        </a>`
+      : '';
+
     const priceTag = specialty.priceRange
       ? `<span class="price-tag">${escapeHtml(specialty.priceRange)}</span>`
       : '';
@@ -923,6 +943,7 @@
             <span class="category-tag">${escapeHtml(specialty.category)}</span>
             ${statusBadge}
             ${exportBadge}
+            ${onlineBadge}
             ${priceTag}
           </div>
           <h3 class="specialty-name">${escapeHtml(specialty.name)}</h3>
@@ -948,7 +969,10 @@
       </div>
 
       <div class="places-section">
-        <h4 class="places-heading">Where to Shop</h4>
+        <div class="places-heading-row">
+          <h4 class="places-heading">Where to Shop</h4>
+          ${amazonLink}
+        </div>
         <ul class="places-list">${placesHtml}</ul>
       </div>
     </article>`;
@@ -976,6 +1000,7 @@
     const giTotal = getGiCount(selectedObj);
     const nonGiTotal = selectedObj.specialties.length - giTotal;
     const exportTotal = selectedObj.specialties.filter((s) => s.exportHighlight).length;
+    const onlineTotal = selectedObj.specialties.filter((s) => s.popularOnline).length;
     const isFilteringSpecs = hasSpecialtyFilters();
 
     const baseList =
@@ -989,6 +1014,7 @@
       if (state.stateTab === 'gi') return sp.giTagged;
       if (state.stateTab === 'non-gi') return !sp.giTagged;
       if (state.stateTab === 'export') return Boolean(sp.exportHighlight);
+      if (state.stateTab === 'online') return Boolean(sp.popularOnline);
       return true;
     });
 
@@ -1033,6 +1059,7 @@
       <button type="button" class="state-tab-btn${state.stateTab === 'gi' ? ' is-active' : ''}" data-state-tab="gi" role="tab" aria-selected="${state.stateTab === 'gi'}">GI-Tagged <span class="tab-count">(${giTotal})</span></button>
       <button type="button" class="state-tab-btn${state.stateTab === 'non-gi' ? ' is-active' : ''}" data-state-tab="non-gi" role="tab" aria-selected="${state.stateTab === 'non-gi'}">Non-GI Regional <span class="tab-count">(${nonGiTotal})</span></button>
       <button type="button" class="state-tab-btn${state.stateTab === 'export' ? ' is-active' : ''}" data-state-tab="export" role="tab" aria-selected="${state.stateTab === 'export'}">Global Exports <span class="tab-count">(${exportTotal})</span></button>
+      <button type="button" class="state-tab-btn${state.stateTab === 'online' ? ' is-active' : ''}" data-state-tab="online" role="tab" aria-selected="${state.stateTab === 'online'}">Online Picks <span class="tab-count">(${onlineTotal})</span></button>
     </div>`;
 
     const cardsHtml =

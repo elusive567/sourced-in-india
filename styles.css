@@ -1699,13 +1699,59 @@ a { color: var(--accent); }
   padding-top: 0.8rem;
 }
 
+.places-heading-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.45rem;
+}
+
 .places-heading {
-  margin: 0 0 0.45rem;
+  margin: 0;
   font-size: 0.69rem;
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--ink-subtle);
+}
+
+.online-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.18rem 0.54rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(59, 82, 107, 0.28);
+  background-color: #EEF3F7;
+  color: #2B4257;
+  font-size: 0.69rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.amazon-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.28rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #2B4257;
+  text-decoration: none;
+  padding: 0.2rem 0.56rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(59, 82, 107, 0.28);
+  background-color: #F4F7FA;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease;
+}
+
+.amazon-link:hover {
+  background-color: var(--ink);
+  border-color: var(--ink);
+  color: var(--bg-parchment);
 }
 
 .places-list {

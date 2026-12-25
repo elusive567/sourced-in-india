@@ -17,7 +17,10 @@
       "Kashmiri apples & walnuts",
       "Carved walnut wood & papier-mâché",
       "Bhaderwah rajmash & honey",
-      "Hand-knotted silk carpets"
+      "Hand-knotted silk carpets",
+      "Kashmiri willow cricket bats",
+      "Mamra almonds & Kagzi walnuts",
+      "Himalayan Shilajit & Acacia honey"
     ],
     "exports": [
       {
@@ -53,7 +56,8 @@
         "priceRange": "₹8,500 – ₹1,80,000+",
         "trails": [
           "silk-route",
-          "global-exports"
+          "global-exports",
+          "amazon-bestsellers"
         ],
         "description": "Ultra-fine shawls woven from Changthangi cashmere goat down, hand-spun on wooden yinder wheels and patterned either with tiny wooden bobbins (kani) or needle embroidery (sozni). Authentic pieces feel feather-light yet retain extraordinary warmth.",
         "buyingTip": "Look for the official GI hologram tag from the Craft Development Institute (CDI), Srinagar, and inspect the weave under light for subtle hand-spun irregularities rather than uniform machine threads.",
@@ -73,7 +77,9 @@
             "type": "Craft Village",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kanihama+Handloom+Village+Budgam+Kashmir+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Kashmiri pashmina shawl GI"
       },
       {
         "name": "Pampore Mongra Saffron",
@@ -84,7 +90,8 @@
         "trails": [
           "spice-tea",
           "global-exports",
-          "travel-gifts"
+          "travel-gifts",
+          "amazon-bestsellers"
         ],
         "description": "Harvested each autumn from the karewa clay plateaus near Pampore, Kashmiri saffron is prized for deep crimson stigmas, intense floral aroma, and high crocin concentration. Mongra grade contains only the potent red tips with zero yellow style.",
         "buyingTip": "Test a strand in warm water: real saffron releases a bright golden-yellow tint slowly over 10–15 minutes while keeping its deep red color, whereas dyed fakes bleed instant dark red.",
@@ -99,7 +106,9 @@
             "type": "Growers' Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lethpora+Saffron+Market+Pulwama+Kashmir+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Kashmiri Mongra saffron GI"
       },
       {
         "name": "Kashmiri Walnut Wood Carving",
@@ -124,7 +133,9 @@
             "type": "Heritage Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Polo+View+Market+Srinagar+Jammu+and+Kashmir+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Basohli Miniature Paintings",
@@ -148,7 +159,9 @@
             "type": "Historic Bazaar",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Raghunath+Bazaar+Jammu+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Bhaderwah Rajmash (Heirloom Kidney Beans)",
@@ -173,7 +186,9 @@
             "type": "Wholesale Grain Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kanak+Mandi+Jammu+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Kahwa Tea Blend",
@@ -183,7 +198,8 @@
         "priceRange": "₹350 – ₹900 / tin",
         "trails": [
           "spice-tea",
-          "travel-gifts"
+          "travel-gifts",
+          "amazon-bestsellers"
         ],
         "description": "A warming ceremonial green tea infused with green cardamom, cinnamon bark, cloves, and Kashmiri rose petals, traditionally steeped in a brass samovar and served with slivered almonds and saffron.",
         "buyingTip": "Choose loose-leaf blends in airtight tins where whole cardamom pods and dried rose petals are clearly visible rather than sugary instant premix powders.",
@@ -197,6 +213,120 @@
             "name": "Residency Road Tea Houses",
             "type": "Specialty Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Residency+Road+Srinagar+Tea+Shop+India"
+          }
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Kashmiri kahwa green tea saffron"
+      },
+      {
+        "name": "Kashmiri Mamra Almonds & Kagzi Walnuts",
+        "category": "Spices & Food",
+        "giTagged": false,
+        "popularOnline": true,
+        "onlineQuery": "Kashmiri Mamra almonds Kagzi walnuts",
+        "exportHighlight": "Dry Fruit Export — Middle East, UK & USA",
+        "priceRange": "₹750 – ₹2,400 / kg",
+        "trails": [
+          "spice-tea",
+          "global-exports",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Grown in rain-fed karewa orchards, Kashmiri Mamra almonds hold richer natural oil and sweet crunch than commercial varieties, paired with thin-shelled papery Kagzi walnuts prized for creamy snow-white kernels.",
+        "buyingTip": "Crack a Kagzi walnut with gentle thumb pressure—authentic Kashmiri kernels stay pale ivory with sweet mild oiliness rather than bitter dryness.",
+        "places": [
+          {
+            "name": "Dry Fruit Market (Lal Chowk, Srinagar)",
+            "type": "Local Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lal+Chowk+Dry+Fruit+Market+Srinagar+India"
+          },
+          {
+            "name": "Pulwama Orchard Outlets",
+            "type": "Growers' Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pulwama+Main+Market+Kashmir+India"
+          }
+        ]
+      },
+      {
+        "name": "Kashmiri Willow Cricket Bats",
+        "category": "Handicrafts",
+        "giTagged": false,
+        "popularOnline": true,
+        "onlineQuery": "Kashmir willow cricket bat Grade 1",
+        "exportHighlight": "Sports Equipment Export — UK, Australia & South Asia",
+        "priceRange": "₹1,200 – ₹7,500",
+        "trails": [
+          "global-exports",
+          "amazon-bestsellers"
+        ],
+        "description": "Hand-shaped from resilient high-altitude Kashmir willow along the Srinagar–Anantnag highway in Sangam, offering dense power-hitting blades favored worldwide by club and amateur cricketers.",
+        "buyingTip": "Check for straight, tight parallel grains on the face, balanced pickup weight, and properly knocked edges before match play.",
+        "places": [
+          {
+            "name": "Sangam Bat Market (Anantnag)",
+            "type": "Craft Town",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sangam+Cricket+Bat+Market+Anantnag+Kashmir+India"
+          },
+          {
+            "name": "Pampore Road Bat Factories",
+            "type": "Workshop Row",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kashmir+Willow+Bat+Factory+Pampore+India"
+          }
+        ]
+      },
+      {
+        "name": "Kashmiri Papier-Mâché Decor",
+        "category": "Handicrafts",
+        "giTagged": true,
+        "popularOnline": true,
+        "onlineQuery": "Kashmiri papier mache GI box",
+        "exportHighlight": "Artisan Decor Export — EU, USA & Japan",
+        "priceRange": "₹450 – ₹8,500",
+        "trails": [
+          "metal-stone",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Molded from recycled cotton paper pulp and hand-painted in miniature floral, chinar, and bulbul motifs with gold leaf and glossy natural varnish across Srinagar's historic craft lanes.",
+        "buyingTip": "Authentic GI papier-mâché feels remarkably light and carries raised hand-drawn brushwork contours under natural lacquer.",
+        "places": [
+          {
+            "name": "Nawa Kadal Craft Quarter",
+            "type": "Historic Artisan Quarter",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nawa+Kadal+Papier+Mache+Srinagar+India"
+          },
+          {
+            "name": "Kashmir Government Arts Emporium",
+            "type": "Government Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kashmir+Government+Arts+Emporium+Residency+Road+Srinagar+India"
+          }
+        ]
+      },
+      {
+        "name": "Kashmiri Acacia Honey & Himalayan Shilajit",
+        "category": "Beauty & Wellness",
+        "giTagged": false,
+        "popularOnline": true,
+        "onlineQuery": "Kashmir acacia honey raw Himalayan shilajit",
+        "exportHighlight": "Natural Wellness Export — Middle East & Europe",
+        "priceRange": "₹480 – ₹2,200",
+        "trails": [
+          "spice-tea",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Pale translucent raw honey harvested from white acacia blossoms alongside mineral-rich high-altitude Shilajit resin purified in spring water across mountain cooperatives.",
+        "buyingTip": "Always purchase Shilajit with independent heavy-metal lab test reports and verify pale golden clarity on pure Kashmir Acacia honey.",
+        "places": [
+          {
+            "name": "Kashmir Honey Cooperative (Srinagar)",
+            "type": "Local Cooperative",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Residency+Road+Srinagar+Honey+Store+India"
+          },
+          {
+            "name": "Raghunath Bazaar (Jammu)",
+            "type": "Historic Bazaar",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Raghunath+Bazaar+Jammu+India"
           }
         ]
       }
@@ -255,7 +385,8 @@
         "priceRange": "₹5,500 – ₹35,000",
         "trails": [
           "silk-route",
-          "global-exports"
+          "global-exports",
+          "amazon-bestsellers"
         ],
         "description": "Sourced directly from nomadic Changpa herders on the 14,000-foot Changthang plateau, Ladakhi pashmina is prized in raw undyed ivory, taupe, and charcoal tones. Local cooperatives weave minimalist contemporary stoles and throws.",
         "buyingTip": "Buy from herder-backed cooperatives to guarantee fair wages and true Changthang origin; raw natural shades are hardest to fake and soften continuously with wear.",
@@ -270,7 +401,9 @@
             "type": "Town Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Main+Bazaar+Leh+Ladakh+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Ladakh Changthangi pashmina shawl"
       },
       {
         "name": "Ladakhi Wood Carving (Choktse)",
@@ -294,21 +427,26 @@
             "type": "Craft Village",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Wanla+Village+Leh+Ladakh+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
-        "name": "Raktsey Karpo Apricots & Sea Buckthorn Oil",
+        "name": "Ladakh Sea Buckthorn (Leh Berry / Tsestalulu)",
         "category": "Beauty & Wellness",
         "giTagged": true,
-        "exportHighlight": "Organic Superfood & Skincare Export — UAE & EU",
-        "priceRange": "₹350 – ₹1,450",
+        "popularOnline": true,
+        "onlineQuery": "Ladakh GI sea buckthorn pulp juice oil",
+        "exportHighlight": "Superfood & Skincare Export — UAE, Germany & USA",
+        "priceRange": "₹380 – ₹1,850",
         "trails": [
           "spice-tea",
           "global-exports",
+          "amazon-bestsellers",
           "travel-gifts"
         ],
-        "description": "Ladakh's famous white-seed Raktsey Karpo apricots burst with honeyed sweetness, while wild Indus-river sea buckthorn berries are cold-pressed into omega-7-rich amber facial oils and vitamin-C-packed tonics.",
-        "buyingTip": "Pick cold-pressed dark amber glass bottles listing pure Hippophae rhamnoides oil without mineral oil fillers, and look for sun-dried apricot kernels free of sulfur bleach.",
+        "description": "Ladakh holds over 70% of India's wild sea buckthorn (Hippophae rhamnoides) growing across cold desert riverbanks (2,500–4,200 m). Harvested Aug–Oct, the tart bright-orange GI-tagged berries yield vitamin-C-rich pulp, herbal teas, and omega-7 facial oils.",
+        "buyingTip": "Choose 99% pure cold-pressed pulp (no added sugar) or dark-amber glass facial oils listing pure Hippophae rhamnoides seed/pulp oil.",
         "places": [
           {
             "name": "Main Bazaar Organic Co-op Stores (Leh)",
@@ -344,6 +482,58 @@
             "name": "Choglamsar Craft Area",
             "type": "Craft Community",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Choglamsar+Market+Leh+Ladakh+India"
+          }
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
+      },
+      {
+        "name": "Raktsey Karpo White-Seed Apricots",
+        "category": "Spices & Food",
+        "giTagged": true,
+        "popularOnline": true,
+        "onlineQuery": "Ladakh Raktsey Karpo dried apricots",
+        "exportHighlight": "Cold-Desert Fruit Export — Middle East & EU",
+        "priceRange": "₹420 – ₹1,100 / 500g",
+        "trails": [
+          "spice-tea",
+          "global-exports",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "A unique GI-tagged Ladakh heirloom apricot identified by its rare sweet white seed kernel and rich honeyed apricot flesh—sun-dried cleanly in crisp mountain air without sulfur preservatives.",
+        "buyingTip": "Authentic Raktsey Karpo dried apricots are slightly brownish-amber (never neon orange from sulfur bleaching) with sweet edible almond-like kernels inside.",
+        "places": [
+          {
+            "name": "Kargil Main Bazaar",
+            "type": "Valley Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Main+Bazaar+Kargil+Ladakh+India"
+          },
+          {
+            "name": "Leh Main Bazaar Dry Fruit Stalls",
+            "type": "Town Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Main+Bazaar+Leh+Ladakh+India"
+          }
+        ]
+      },
+      {
+        "name": "Ladakhi Himalayan Shilajit Resin",
+        "category": "Beauty & Wellness",
+        "giTagged": false,
+        "popularOnline": true,
+        "onlineQuery": "Ladakh pure Himalayan shilajit resin lab tested",
+        "exportHighlight": "Wellness Export — USA, UK & Gulf",
+        "priceRange": "₹950 – ₹2,800",
+        "trails": [
+          "amazon-bestsellers"
+        ],
+        "description": "Purified pitch-dark mineral resin collected from sun-warmed granite cliffs above 14,000 feet in Ladakh, widely sought online for natural fulvic acid and trace minerals.",
+        "buyingTip": "Genuine shilajit dissolves completely in warm water with an earthy smoky smell and no sandy residue; insist on NABL lab purity certification.",
+        "places": [
+          {
+            "name": "Leh Organic & Ayurvedic Stores",
+            "type": "Town Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Fort+Road+Leh+Ladakh+India"
           }
         ]
       }
@@ -402,7 +592,8 @@
         "priceRange": "₹1,200 – ₹18,000",
         "trails": [
           "global-exports",
-          "block-dye"
+          "block-dye",
+          "amazon-bestsellers"
         ],
         "description": "Literally meaning 'flower work,' phulkari transforms hand-spun khaddar cotton with dense geometric satin-stitch embroidery worked from the reverse in lustrous untwisted silk (pat) threads of marigold, vermilion, and magenta.",
         "buyingTip": "Flip the fabric over: hand-embroidered phulkari shows neat parallel stitches on the reverse, while machine work displays tangled bobbin knots.",
@@ -422,7 +613,9 @@
             "type": "Traditional Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Adalat+Bazaar+Patiala+Punjab+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Phulkari dupatta Patiala GI"
       },
       {
         "name": "Punjabi Juttis (Tilla Work)",
@@ -432,7 +625,8 @@
         "priceRange": "₹750 – ₹4,500",
         "trails": [
           "global-exports",
-          "travel-gifts"
+          "travel-gifts",
+          "amazon-bestsellers"
         ],
         "description": "Symmetrical slip-on leather shoes with flat soles and curved uppers adorned with dabka, zari, ghungroo beads, or silk threadwork. Built with zero left-right distinction so they mold naturally to your feet.",
         "buyingTip": "Choose vegetable-tanned leather linings with double-padded insoles and hand-stitched cotton thread along the outer rim rather than glued synthetic soles.",
@@ -447,7 +641,9 @@
             "type": "Craft Bazaar",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Anardana+Chowk+Patiala+Punjab+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Punjabi leather jutti handcrafted"
       },
       {
         "name": "Hoshiarpur Wood & Ivory-Alternative Inlay",
@@ -471,7 +667,9 @@
             "type": "Government Emporium",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Phulkari+Emporium+Amritsar+Punjab+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Amritsari Wadiyan, Papad & Aged Basmati",
@@ -482,7 +680,8 @@
         "trails": [
           "spice-tea",
           "global-exports",
-          "travel-gifts"
+          "travel-gifts",
+          "amazon-bestsellers"
         ],
         "description": "Sun-dried lentil dumplings and hand-rolled crisp papads boldly seasoned with whole black pepper, asafoetida, cumin, and ajwain—paired in Majith Mandi with aged extra-long-grain Punjabi Basmati rice.",
         "buyingTip": "Ask for mild ('fika') vs. spiced ('teekha') papad batches and buy freshly sun-cured wadiyan packed in breathable paper bags.",
@@ -496,6 +695,53 @@
             "name": "Lawrence Road Market",
             "type": "Food & Shopping Street",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lawrence+Road+Amritsar+Punjab+India"
+          }
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Amritsari papad wadiyan basmati rice"
+      },
+      {
+        "name": "Jalandhar Hand-Stitched Sports Goods",
+        "category": "Handicrafts",
+        "giTagged": false,
+        "popularOnline": true,
+        "onlineQuery": "Jalandhar cricket bat leather football",
+        "exportHighlight": "Major Global Sports Export — UK, Australia & USA",
+        "priceRange": "₹450 – ₹6,500",
+        "trails": [
+          "global-exports",
+          "amazon-bestsellers"
+        ],
+        "description": "Hand-stitched match footballs, willow cricket bats, boxing gloves, and badminton rackets produced by Jalandhar's century-old sporting goods workshops supplying international tournaments.",
+        "buyingTip": "Inspect tight recessed hand stitching on leather balls and verify manufacturer authenticity marks on willow bats.",
+        "places": [
+          {
+            "name": "Basti Nau Sports Market (Jalandhar)",
+            "type": "Wholesale Sports Hub",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Basti+Nau+Sports+Market+Jalandhar+Punjab+India"
+          }
+        ]
+      },
+      {
+        "name": "Amritsari Achar, Pinni & Desi Ghee",
+        "category": "Spices & Food",
+        "giTagged": false,
+        "popularOnline": true,
+        "onlineQuery": "Amritsari mango pickle atta pinni desi ghee",
+        "exportHighlight": "",
+        "priceRange": "₹280 – ₹1,400",
+        "trails": [
+          "spice-tea",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Sun-matured Punjabi gobhi-shalgam-gajar and mango pickles cured in pungent mustard oil, paired with rich winter roasted-wheat atta pinni and farm-churned buffalo desi ghee.",
+        "buyingTip": "Select glass-jarred mustard-oil pickles free of artificial vinegar sharpness and fresh seasonal winter pinni packs.",
+        "places": [
+          {
+            "name": "Hall Bazaar & Majith Mandi (Amritsar)",
+            "type": "Historic Bazaar",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Majith+Mandi+Amritsar+Punjab+India"
           }
         ]
       }
@@ -567,7 +813,9 @@
             "type": "Atelier Quarter",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Industrial+Area+Phase+1+Chandigarh+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Kalagram Regional Handlooms",
@@ -591,7 +839,9 @@
             "type": "Government Emporium",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Phulkari+Emporium+Sector+17+Chandigarh+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Sector 22 Juttis & Bridal Accents",
@@ -615,7 +865,9 @@
             "type": "Local Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Palika+Bazaar+Sector+19+Chandigarh+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Rose Garden Botanicals & Honey",
@@ -640,7 +892,9 @@
             "type": "Neighborhood Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Patel+Market+Sector+15+Chandigarh+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       }
     ]
   },
@@ -661,7 +915,10 @@
       "Kangra orthodox green & black tea",
       "Shimla & Kinnaur apples & stone fruits",
       "Chamba rumal embroidery & silver craft",
-      "Wild Himalayan honey & apricot kernel oil"
+      "Wild Himalayan honey & apricot kernel oil",
+      "Spiti & Lahaul Sea Buckthorn (Chharma) berries",
+      "Himachali Kala Zeera (wild black cumin)",
+      "Kangra miniature paintings & Chamba chappals"
     ],
     "exports": [
       {
@@ -678,6 +935,11 @@
         "item": "Apples, Juice Concentrates & Apricot Oils",
         "markets": "Bangladesh, UAE, Europe",
         "note": "Cold-climate horticulture accounts for the state's flagship agricultural exports."
+      },
+      {
+        "item": "Spiti Sea Buckthorn (Chharma) & Kala Zeera",
+        "markets": "EU, USA, UAE, Japan",
+        "note": "High-altitude GI-tagged cold-desert superfoods and wild spices with rising global wellness demand."
       }
     ],
     "craftHubs": [
@@ -697,7 +959,8 @@
         "priceRange": "₹1,400 – ₹14,000",
         "trails": [
           "global-exports",
-          "travel-gifts"
+          "travel-gifts",
+          "amazon-bestsellers"
         ],
         "description": "Warm woollen shawls woven on pit and frame looms across Kullu and Kinnaur, instantly recognized by bold geometric patti borders inspired by Himalayan peaks, temple roofs, and alpine flowers.",
         "buyingTip": "Handloom Kullu shawls interlock bright geometric borders cleanly into the body weave without loose floating threads across the back.",
@@ -712,7 +975,9 @@
             "type": "Government Emporium",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Himachal+Emporium+Mall+Road+Shimla+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Kullu shawl pure wool GI"
       },
       {
         "name": "Kangra Orthodox Tea",
@@ -723,7 +988,8 @@
         "trails": [
           "spice-tea",
           "global-exports",
-          "travel-gifts"
+          "travel-gifts",
+          "amazon-bestsellers"
         ],
         "description": "Grown along the misty slopes of the Dhauladhar range since the 19th century, Kangra tea yields delicate amber-gold liquors with sweet vegetal notes and a lingering muscatel-like brightness.",
         "buyingTip": "First-flush spring green and black orthodox leaf teas offer the most complex floral aroma; check the harvest date and estate name on the caddy.",
@@ -738,7 +1004,9 @@
             "type": "Tea Cooperative",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Palampur+Cooperative+Tea+Factory+Himachal+Pradesh+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Kangra orthodox tea leaf GI"
       },
       {
         "name": "Chamba Rumal",
@@ -762,16 +1030,19 @@
             "type": "Local Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Chowgan+Market+Chamba+Himachal+Pradesh+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Kinnauri Chulli (Apricot Oil) & Honey",
         "category": "Beauty & Wellness",
-        "giTagged": false,
+        "giTagged": true,
         "exportHighlight": "",
         "priceRange": "₹380 – ₹1,200",
         "trails": [
           "spice-tea",
+          "amazon-bestsellers",
           "travel-gifts"
         ],
         "description": "Cold-pressed from hardy wild apricot kernels growing across Kinnaur and Shimla hills, silky chulli oil absorbs effortlessly for skin, hair, and traditional winter massage.",
@@ -787,7 +1058,9 @@
             "type": "Town Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mall+Road+Manali+Himachal+Pradesh+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Himachali GI chulli wild apricot oil"
       },
       {
         "name": "Chamba Metalware (Thaal) & Kinnauri Silver",
@@ -811,6 +1084,126 @@
             "type": "Mountain Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Reckong+Peo+Market+Kinnaur+Himachal+Pradesh+India"
           }
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
+      },
+      {
+        "name": "Spiti & Lahaul Sea Buckthorn (Chharma)",
+        "category": "Beauty & Wellness",
+        "giTagged": true,
+        "popularOnline": true,
+        "onlineQuery": "Spiti Himalayan sea buckthorn chharma pulp juice",
+        "exportHighlight": "Superfood Berry Export — EU, USA & UAE",
+        "priceRange": "₹350 – ₹1,450",
+        "trails": [
+          "spice-tea",
+          "global-exports",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Locally called chharma (or sharma), wild sea buckthorn flourishes across Himachal's cold-desert valleys of Spiti, Lahaul, and upper Kinnaur (2,200–4,200 m). Granted GI status in 2026 for Spiti Valley, the tangy golden-orange berries are pressed into pulp, tea, jams, and cold-pressed oil.",
+        "buyingTip": "Pick additive-free berry pulp or shade-dried whole berries harvested between August and October from Spiti or Lahaul cooperatives—real pulp separates naturally into a rich golden top oil layer.",
+        "places": [
+          {
+            "name": "Kaza Main Market (Spiti Valley)",
+            "type": "High-Altitude Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kaza+Market+Spiti+Valley+Himachal+Pradesh+India"
+          },
+          {
+            "name": "Keylong Market (Lahaul)",
+            "type": "Valley Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Keylong+Main+Market+Lahaul+Himachal+Pradesh+India"
+          },
+          {
+            "name": "Himachal Emporium (The Mall, Shimla)",
+            "type": "Government Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Himachal+Emporium+Mall+Road+Shimla+India"
+          }
+        ]
+      },
+      {
+        "name": "Himachali Kala Zeera (Wild Black Cumin)",
+        "category": "Spices & Food",
+        "giTagged": true,
+        "popularOnline": true,
+        "onlineQuery": "Himachali GI kala jeera Kinnaur black cumin",
+        "exportHighlight": "Rare Spice Export — Middle East & Europe",
+        "priceRange": "₹650 – ₹1,800 / 100g",
+        "trails": [
+          "spice-tea",
+          "global-exports",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "A prized GI-tagged forest spice harvested wild across Kinnaur and Lahaul-Spiti. Slimmer, darker, and intensely sweeter-earthy than ordinary cumin (shahi jeera), it elevates festive pulaos and mountain broths.",
+        "buyingTip": "Rub a pinch between palms—true Kinnauri kala zeera releases a vivid pine-sweet floral fragrance and costs significantly more than farmed cumin.",
+        "places": [
+          {
+            "name": "Reckong Peo Bazaar (Kinnaur)",
+            "type": "Mountain Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Reckong+Peo+Market+Kinnaur+Himachal+Pradesh+India"
+          },
+          {
+            "name": "Kalpa Cooperative Spice Stalls",
+            "type": "Local Cooperative",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kalpa+Market+Kinnaur+Himachal+Pradesh+India"
+          }
+        ]
+      },
+      {
+        "name": "Kangra Miniature Paintings & Chamba Chukh",
+        "category": "Handicrafts",
+        "giTagged": true,
+        "popularOnline": true,
+        "onlineQuery": "Kangra miniature painting GI Chamba chukh pickle",
+        "exportHighlight": "Collector Art Export — Global Galleries",
+        "priceRange": "₹350 – ₹28,000",
+        "trails": [
+          "metal-stone",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Delicate GI-tagged Pahari miniature paintings famed for lyrical green hills and botanical linework on handmade paper, alongside beloved local Chamba chukh red-chili oil pickle sold in markets across Himachal.",
+        "buyingTip": "Check Kangra paintings for authentic stone-mineral pigment washes and tiny squirrel-hair brushwork; pick sealed glass jars of Chamba chukh from local women's cooperatives.",
+        "places": [
+          {
+            "name": "McLeod Ganj & Dharamshala Craft Shops",
+            "type": "Artisan Quarter",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=McLeod+Ganj+Market+Dharamshala+Himachal+Pradesh+India"
+          },
+          {
+            "name": "Chamba Main Bazaar",
+            "type": "Historic Bazaar",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Main+Bazaar+Chamba+Himachal+Pradesh+India"
+          }
+        ]
+      },
+      {
+        "name": "Kinnauri Apples & Lahauli Knitted Woollens",
+        "category": "Textiles",
+        "giTagged": true,
+        "popularOnline": true,
+        "onlineQuery": "Lahauli knitted wool socks gloves Kinnauri topi",
+        "exportHighlight": "",
+        "priceRange": "₹350 – ₹2,800",
+        "trails": [
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Crisp ruby-cheeked high-altitude Kinnauri apples in autumn alongside ultra-warm GI-tagged Lahauli hand-knitted woollen socks, gloves, and velvet-banded Kinnauri Himachali topis (caps).",
+        "buyingTip": "Look for thick two-ply hand-knitted geometric folk motifs inside Lahauli woollens crafted by valley women's groups.",
+        "places": [
+          {
+            "name": "Mall Road (Manali & Shimla)",
+            "type": "Town Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mall+Road+Shimla+Himachal+Pradesh+India"
+          },
+          {
+            "name": "Bhuntar Cooperative Outlet",
+            "type": "Cooperative Shop",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bhuntar+Market+Kullu+Himachal+Pradesh+India"
+          }
         ]
       }
     ]
@@ -832,7 +1225,10 @@
       "Uttarakhand tejpatta (bay leaf) & hill spices",
       "Aromatic Dehradun Basmati & organic millets",
       "Kumaoni copperware & aipan folk art",
-      "Buransh rhododendron blossoms & forest honey"
+      "Buransh rhododendron blossoms & forest honey",
+      "Sea Buckthorn (Ames / Chuk) berries in Chamoli & Badrinath",
+      "Munsiyari & Harshil Himalayan Rajma",
+      "Chyura oil, ringal bamboo & Pisyun Loon herb salt"
     ],
     "exports": [
       {
@@ -882,7 +1278,9 @@
             "type": "Local Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mall+Road+Nainital+Uttarakhand+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Bhotiya Woollen Blankets & Dan Carpets",
@@ -906,7 +1304,9 @@
             "type": "Mountain Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Munsiyari+Market+Pithoragarh+Uttarakhand+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Uttarakhand Tejpatta & Jakhiya Spice",
@@ -932,7 +1332,9 @@
             "type": "Wholesale Spice Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Haldwani+Mandi+Uttarakhand+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Buransh (Rhododendron) Squash & Tea",
@@ -942,7 +1344,8 @@
         "priceRange": "₹250 – ₹680",
         "trails": [
           "spice-tea",
-          "travel-gifts"
+          "travel-gifts",
+          "amazon-bestsellers"
         ],
         "description": "Brewed from crimson Himalayan rhododendron blossoms hand-collected in spring, buransh produces a ruby-red floral cordial and delicate herbal infusion celebrated locally for cooling refreshment.",
         "buyingTip": "Choose small-batch cooperative bottles with high real flower extract and minimal preservatives; avoid neon-pink syrups flavored only with essence.",
@@ -957,7 +1360,9 @@
             "type": "Farm Cooperative",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mukteshwar+Market+Uttarakhand+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Buransh rhododendron squash Uttarakhand"
       },
       {
         "name": "Almora Tamta Hand-Beaten Copperware",
@@ -980,6 +1385,114 @@
             "name": "Karkhana Bazaar (Almora)",
             "type": "Local Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Karkhana+Bazaar+Almora+Uttarakhand+India"
+          }
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
+      },
+      {
+        "name": "Uttarakhand Sea Buckthorn (Ames) Pulp & Berries",
+        "category": "Beauty & Wellness",
+        "giTagged": false,
+        "popularOnline": true,
+        "onlineQuery": "Uttarakhand sea buckthorn dried berries juice",
+        "exportHighlight": "",
+        "priceRange": "₹320 – ₹1,150",
+        "trails": [
+          "spice-tea",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Known locally as ames or chuk, wild sea buckthorn thrives across Uttarakhand's high valleys of Chamoli, Badrinath, Niti, and Mana (2,000–3,800 m), traditionally made into tangy chutneys, squashes, pickles, and vitamin-C herbal teas.",
+        "buyingTip": "Buy cooperative-processed pure pulp or shade-dried whole berries from Chamoli/Uttarkashi organic stalls without refined sugar syrups.",
+        "places": [
+          {
+            "name": "Joshimath & Badrinath Local Markets",
+            "type": "Mountain Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Joshimath+Market+Chamoli+Uttarakhand+India"
+          },
+          {
+            "name": "Paltan Bazaar Organic Stores (Dehradun)",
+            "type": "Historic Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Paltan+Bazaar+Dehradun+Uttarakhand+India"
+          }
+        ]
+      },
+      {
+        "name": "Munsiyari & Harshil Himalayan Rajma",
+        "category": "Spices & Food",
+        "giTagged": true,
+        "popularOnline": true,
+        "onlineQuery": "Munsiyari Harshil Himalayan rajma beans",
+        "exportHighlight": "",
+        "priceRange": "₹280 – ₹520 / kg",
+        "trails": [
+          "spice-tea",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Tiny snow-fed white and speckled-red kidney beans cultivated organically in Munsiyari and Harshil valleys, prized online for creamy melt-in-the-mouth gravy and quick cooking.",
+        "buyingTip": "Authentic Harshil/Munsiyari rajma beans are distinctly smaller and thinner-skinned than commercial plains varieties.",
+        "places": [
+          {
+            "name": "Munsiyari Main Market",
+            "type": "Mountain Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Munsiyari+Market+Pithoragarh+Uttarakhand+India"
+          },
+          {
+            "name": "Uttarkashi Main Bazaar",
+            "type": "Town Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Uttarkashi+Main+Market+Uttarakhand+India"
+          }
+        ]
+      },
+      {
+        "name": "Pahadi Pisyun Loon (Herb Salt) & Chyura Oil",
+        "category": "Spices & Food",
+        "giTagged": true,
+        "popularOnline": true,
+        "onlineQuery": "Uttarakhand pahadi pisyun loon flavoured salt",
+        "exportHighlight": "",
+        "priceRange": "₹180 – ₹580",
+        "trails": [
+          "spice-tea",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Stone-ground Himalayan rock salt blended by Kumaoni households with wild garlic, hemp seed (bhang), mustard, cumin, and mountain chilies—paired with rich GI-tagged butter-tree Chyura oil.",
+        "buyingTip": "Choose small-batch stone-ground glass jars from women-led SHGs (Self-Help Groups) for bright fresh herb aroma.",
+        "places": [
+          {
+            "name": "Lala Bazaar (Almora)",
+            "type": "Historic Bazaar",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lala+Bazaar+Almora+Uttarakhand+India"
+          },
+          {
+            "name": "Bara Bazaar (Nainital)",
+            "type": "Local Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bara+Bazaar+Mallital+Nainital+India"
+          }
+        ]
+      },
+      {
+        "name": "Almora Bal Mithai & Singori",
+        "category": "Spices & Food",
+        "giTagged": false,
+        "popularOnline": true,
+        "onlineQuery": "Almora Bal Mithai sweet",
+        "exportHighlight": "",
+        "priceRange": "₹280 – ₹620 / box",
+        "trails": [
+          "travel-gifts",
+          "amazon-bestsellers"
+        ],
+        "description": "Kumaon's iconic fudgy caramelized khoya sweet studded with crisp white poppy-coated sugar balls (bal mithai), alongside cardamom-infused singori wrapped fresh in fragrant maloo leaves.",
+        "buyingTip": "Pack vacuum-sealed bal mithai boxes from heritage Almora halwais—they travel cleanly for days without refrigeration.",
+        "places": [
+          {
+            "name": "Khim Singh Mohan Singh (Almora)",
+            "type": "Heritage Sweet Shop",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lala+Bazaar+Bal+Mithai+Almora+Uttarakhand+India"
           }
         ]
       }
@@ -1038,7 +1551,8 @@
         "priceRange": "₹650 – ₹6,500",
         "trails": [
           "global-exports",
-          "travel-gifts"
+          "travel-gifts",
+          "amazon-bestsellers"
         ],
         "description": "Durable flat-woven cotton dhurries, throw blankets, and khes bedspreads from Panipat—India's 'City of Weavers'—featuring graphic stripes, geometric bands, and cheerful natural-cotton palettes.",
         "buyingTip": "Feel the weight and count the weft density; tightly beaten pure-cotton dhurries lie flat without curling at the corners and reverse cleanly on both sides.",
@@ -1053,7 +1567,9 @@
             "type": "Wholesale Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sanoli+Road+Handloom+Market+Panipat+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Panipat cotton dhurrie rug"
       },
       {
         "name": "Rewari Handcrafted Brassware",
@@ -1077,7 +1593,9 @@
             "type": "Seasonal Crafts Fair",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Surajkund+Crafts+Mela+Faridabad+Haryana+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Sarkanda Reed Baskets (Muddhas)",
@@ -1102,7 +1620,9 @@
             "type": "Local Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sadar+Bazaar+Gurugram+Haryana+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Karnal Aged Basmati & Mustard Oil",
@@ -1113,7 +1633,8 @@
         "trails": [
           "spice-tea",
           "global-exports",
-          "travel-gifts"
+          "travel-gifts",
+          "amazon-bestsellers"
         ],
         "description": "Snow-white aromatic Basmati rice aged 1–2 years in Karnal's fertile grain belt alongside pungent cold-pressed kachi ghani yellow mustard oil from rural oil presses.",
         "buyingTip": "Look for '2-year aged' extra-long grain labels and raw cold-pressed mustard oil stored in glass or tin for authentic aroma.",
@@ -1127,6 +1648,54 @@
             "name": "Main Bazaar (Kurukshetra)",
             "type": "Town Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Main+Bazaar+Thanesar+Kurukshetra+Haryana+India"
+          }
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Karnal aged basmati rice mustard oil"
+      },
+      {
+        "name": "Rewari Sesame Gajak & Revdi",
+        "category": "Spices & Food",
+        "giTagged": false,
+        "popularOnline": true,
+        "onlineQuery": "Rewari til gajak revdi jaggery",
+        "exportHighlight": "",
+        "priceRange": "₹220 – ₹580 / box",
+        "trails": [
+          "spice-tea",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Crisp hand-beaten sesame-and-jaggery winter brittle (gajak) and toasted cardamom-scented revdi nuggets perfected over generations in Rewari and Rohtak.",
+        "buyingTip": "Pick fresh October–February jaggery batches (gur gajak) wrapped in parchment inside airtight tins to stay shatteringly crisp.",
+        "places": [
+          {
+            "name": "Moti Chowk Market (Rewari)",
+            "type": "Historic Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Moti+Chowk+Market+Rewari+Haryana+India"
+          }
+        ]
+      },
+      {
+        "name": "Panipat Pure Cotton Bedsheets & A2 Ghee",
+        "category": "Textiles",
+        "giTagged": false,
+        "popularOnline": true,
+        "onlineQuery": "Panipat pure cotton handloom bedsheet king size",
+        "exportHighlight": "Major Home Linen Export — USA, UK & EU",
+        "priceRange": "₹650 – ₹3,500",
+        "trails": [
+          "global-exports",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "One of India's bestselling online home-linen categories: breathable pure-cotton fitted sheets, waffle bath mats, and quilted throws direct from Panipat mills—paired in rural Haryana with grass-fed Murrah buffalo A2 bilona ghee.",
+        "buyingTip": "Check thread count (200–400 TC pure cotton for breathable Indian summers) and yarn-dyed weaves rather than pigment-printed poly-cotton.",
+        "places": [
+          {
+            "name": "Pachranga Bazaar (Panipat)",
+            "type": "Textile Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pachranga+Bazaar+Panipat+Haryana+India"
           }
         ]
       }
@@ -1186,7 +1755,8 @@
         "trails": [
           "spice-tea",
           "global-exports",
-          "travel-gifts"
+          "travel-gifts",
+          "amazon-bestsellers"
         ],
         "description": "Operating since the Mughal era, Khari Baoli is Asia's largest wholesale spice bazaar, overflowing with sacks of green cardamom, black stone flower, Kashmiri chilies, dried rose petals, and saffron.",
         "buyingTip": "Skip pre-ground pouches for maximum freshness; buy whole spices from high-turnover upper-lane merchants and check green cardamom pods for plump, bright-green shells.",
@@ -1201,7 +1771,9 @@
             "type": "Spice Complex",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gadodia+Market+Khari+Baoli+Delhi+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Khari Baoli whole spices cardamom"
       },
       {
         "name": "Curated State Crafts & Handlooms",
@@ -1231,7 +1803,9 @@
             "type": "Emporium Row",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Baba+Kharak+Singh+Marg+State+Emporiums+New+Delhi+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Dariba Kalan Silver & Meenakari Jewelry",
@@ -1255,7 +1829,9 @@
             "type": "Bridal & Trim Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kinari+Bazaar+Chandni+Chowk+Delhi+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Rosewater & Artisanal Attars",
@@ -1279,6 +1855,31 @@
             "name": "Khan Market Perfumeries",
             "type": "Boutique Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Khan+Market+New+Delhi+India"
+          }
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
+      },
+      {
+        "name": "Old Delhi Chaat & Garam Masala Blends",
+        "category": "Spices & Food",
+        "giTagged": false,
+        "popularOnline": true,
+        "onlineQuery": "Old Delhi garam masala chaat masala whole spices",
+        "exportHighlight": "",
+        "priceRange": "₹180 – ₹550",
+        "trails": [
+          "spice-tea",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Iconic balanced North Indian pantry blends anchored by roasted cumin, black cardamom, mace, amchoor (dry mango), and black salt milled fresh by heritage Khari Baoli spice blenders.",
+        "buyingTip": "Small-batch stone-ground garam masala stays intensely aromatic for ~6 months; store tightly sealed away from stove heat.",
+        "places": [
+          {
+            "name": "Khari Baoli Spice Market",
+            "type": "Historic Wholesale Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Khari+Baoli+Spice+Market+Old+Delhi+India"
           }
         ]
       }
@@ -1340,7 +1941,8 @@
         "priceRange": "₹4,500 – ₹1,20,000+",
         "trails": [
           "silk-route",
-          "global-exports"
+          "global-exports",
+          "amazon-bestsellers"
         ],
         "description": "Opulent Varanasi silks woven on jacquard and pit looms with shimmering gold and silver zari forming Mughal floral vines (jaal), paisley butis, and shikargah motifs. Each heirloom saree can take weeks or months.",
         "buyingTip": "Check the back of the pallu: authentic handloom Banarasi displays floating silk weft threads between motifs—always verify the Silk Mark India tag plus GI certificate.",
@@ -1360,7 +1962,9 @@
             "type": "Government Emporium",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gangotri+UP+Handloom+Emporium+Hazratganj+Lucknow+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Banarasi silk saree GI"
       },
       {
         "name": "Lucknowi Chikankari",
@@ -1370,7 +1974,8 @@
         "priceRange": "₹950 – ₹18,000",
         "trails": [
           "global-exports",
-          "travel-gifts"
+          "travel-gifts",
+          "amazon-bestsellers"
         ],
         "description": "Delicate shadow-work white-on-white or pastel hand embroidery featuring up to 32 traditional stitches—bakhiya, phanda, and jaali—worked across airy muslin, mulmul, chanderi, and georgette.",
         "buyingTip": "Genuine hand-done chikankari shows slight organic variation between repeated flowers and faint washable indigo block-print traces near seams on unwashed pieces.",
@@ -1385,7 +1990,9 @@
             "type": "Craft Bazaar",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Janpath+Market+Hazratganj+Lucknow+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Lucknowi chikankari kurta cotton"
       },
       {
         "name": "Kannauj Attar (Mitti & Rose)",
@@ -1396,7 +2003,8 @@
         "trails": [
           "spice-tea",
           "global-exports",
-          "travel-gifts"
+          "travel-gifts",
+          "amazon-bestsellers"
         ],
         "description": "Distilled over wood fires in copper deg stills and bamboo bhapka condensers, Kannauj attars capture pure botanical scents—including legendary Mitti Attar, bottling monsoon rain on baked earth—into aged sandalwood oil.",
         "buyingTip": "Ask specifically for 'deg-bhapka' distilled oil in sandalwood base rather than cheaper DPG synthetic-blend roll-ons.",
@@ -1411,7 +2019,9 @@
             "type": "Historic Bazaar",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Aminabad+Market+Lucknow+Uttar+Pradesh+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Kannauj mitti attar rose sandalwood"
       },
       {
         "name": "Moradabad Brassware (Pital Nagri)",
@@ -1421,7 +2031,8 @@
         "priceRange": "₹600 – ₹14,000",
         "trails": [
           "metal-stone",
-          "global-exports"
+          "global-exports",
+          "amazon-bestsellers"
         ],
         "description": "Celebrated for nakshi engraving and enameled hammered brass bowls, lanterns, urli basins, and barware produced by thousands of family foundries in India's iconic Brass City.",
         "buyingTip": "Verify solid cast or heavy-gauge sheet brass by weight and resonance rather than thinly lacquered ironware.",
@@ -1436,7 +2047,9 @@
             "type": "Craft Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ganj+Bazaar+Moradabad+Uttar+Pradesh+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Moradabad brass urli decor"
       },
       {
         "name": "Agra Pietra Dura Marble Inlay",
@@ -1461,7 +2074,9 @@
             "type": "Artisan Quarter",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Taj+Ganj+Marble+Inlay+Agra+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Firozabad Glass & Khurja Pottery",
@@ -1486,6 +2101,109 @@
             "type": "Historic Glass Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sadar+Bazaar+Firozabad+Uttar+Pradesh+India"
           }
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
+      },
+      {
+        "name": "Bhadohi Hand-Knotted Carpets & Rugs",
+        "category": "Textiles",
+        "giTagged": true,
+        "popularOnline": true,
+        "onlineQuery": "Bhadohi hand knotted wool carpet rug",
+        "exportHighlight": "World-Leading Carpet Export — USA, Germany & UK",
+        "priceRange": "₹3,500 – ₹1,50,000+",
+        "trails": [
+          "global-exports",
+          "amazon-bestsellers"
+        ],
+        "description": "Woven across South Asia's largest carpet belt (Bhadohi–Mirzapur–Varanasi), GI-tagged hand-knotted wool and silk-blend rugs supply over 60% of India's rug exports worldwide.",
+        "buyingTip": "Fold a corner back to verify individual knotted tufts on the cotton foundation and request natural wool dye clarity.",
+        "places": [
+          {
+            "name": "Bhadohi Carpet Market (Station Road)",
+            "type": "Carpet Export Hub",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bhadohi+Carpet+Market+Uttar+Pradesh+India"
+          }
+        ]
+      },
+      {
+        "name": "Kalanamak Aromatic Black-Husk Rice",
+        "category": "Spices & Food",
+        "giTagged": true,
+        "popularOnline": true,
+        "onlineQuery": "Kalanamak GI rice Siddharthnagar organic",
+        "exportHighlight": "Heirloom Grain Export — Singapore, Nepal & EU",
+        "priceRange": "₹280 – ₹620 / kg",
+        "trails": [
+          "spice-tea",
+          "global-exports",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "An ancient Buddha-era GI-tagged heirloom rice grown in Siddharthnagar with glossy ebony husks and soft white grains radiating sweet jasmine fragrance and high micronutrient density.",
+        "buyingTip": "Buy certified GI origin packs from Siddharthnagar/Gorakhpur farmer producer organizations (FPOs).",
+        "places": [
+          {
+            "name": "Golghar Market (Gorakhpur)",
+            "type": "Local Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Golghar+Market+Gorakhpur+Uttar+Pradesh+India"
+          }
+        ]
+      },
+      {
+        "name": "Agra Petha & Mathura Peda",
+        "category": "Spices & Food",
+        "giTagged": false,
+        "popularOnline": true,
+        "onlineQuery": "Agra Panchhi petha Mathura peda",
+        "exportHighlight": "",
+        "priceRange": "₹220 – ₹680 / box",
+        "trails": [
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Translucent candied ash-gourd cubes flavored with saffron, rose, or paan in Agra, alongside caramelized slow-reduced cardamom milk pedas from Mathura's historic sweet lanes.",
+        "buyingTip": "Choose firm translucent plain or kesar petha sealed hygienically in travel tins for longest shelf life.",
+        "places": [
+          {
+            "name": "Sadar Bazaar (Agra)",
+            "type": "Historic Bazaar",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sadar+Bazaar+Agra+Uttar+Pradesh+India"
+          },
+          {
+            "name": "Holi Gate Market (Mathura)",
+            "type": "Historic Sweet Street",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Holi+Gate+Market+Mathura+India"
+          }
+        ]
+      },
+      {
+        "name": "Gorakhpur Terracotta & Saharanpur Woodwork",
+        "category": "Handicrafts",
+        "giTagged": true,
+        "popularOnline": true,
+        "onlineQuery": "Saharanpur wooden carving box Gorakhpur terracotta",
+        "exportHighlight": "Artisan Decor Export — EU & Middle East",
+        "priceRange": "₹450 – ₹12,000",
+        "trails": [
+          "metal-stone",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Sculptural hand-molded GI terracotta horses and elephants fired from local river clay in Gorakhpur alongside intricately carved seasoned sheesham wood screens, trays, and chests from Saharanpur.",
+        "buyingTip": "Confirm solid seasoned sheesham wood grain on Saharanpur pieces and natural kiln-red unglazed texture on Gorakhpur clay.",
+        "places": [
+          {
+            "name": "Aurangabad Terracotta Village (Gorakhpur)",
+            "type": "Craft Village",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Aurangabad+Terracotta+Village+Gorakhpur+India"
+          },
+          {
+            "name": "Lakkar Bazaar (Saharanpur)",
+            "type": "Woodcarving Hub",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Wood+Carving+Market+Saharanpur+Uttar+Pradesh+India"
+          }
         ]
       }
     ]
@@ -1508,7 +2226,9 @@
       "Makrana marble & Jodhpur sandstone",
       "Jaipur blue pottery & Thewa gold-glass art",
       "Mustard, cumin, Mathania chili & guar gum",
-      "Bikaneri bhujia & camel leatherwork"
+      "Bikaneri bhujia & camel leatherwork",
+      "Sojat natural henna (mehndi)",
+      "Pushkar Damask rose water & gulkand"
     ],
     "exports": [
       {
@@ -1547,7 +2267,8 @@
         "trails": [
           "metal-stone",
           "global-exports",
-          "travel-gifts"
+          "travel-gifts",
+          "amazon-bestsellers"
         ],
         "description": "A luminous non-clay ceramic made from ground quartz stone, fuller's earth, glass, and gum—hand-painted in cobalt, turquoise, and saffron floral motifs and low-fired to a crisp glossy glaze.",
         "buyingTip": "True Jaipur blue pottery is noticeably heavier and smoother than painted terracotta, with a slightly matte-white quartz underside at the unglazed foot ring.",
@@ -1567,7 +2288,9 @@
             "type": "Craft Village",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kot+Jewar+Blue+Pottery+Village+Jaipur+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Jaipur blue pottery ceramic GI"
       },
       {
         "name": "Bagru & Sanganer Block Prints",
@@ -1578,7 +2301,8 @@
         "trails": [
           "block-dye",
           "global-exports",
-          "travel-gifts"
+          "travel-gifts",
+          "amazon-bestsellers"
         ],
         "description": "Hand-carved teakwood blocks dipped in natural indigo, madder root, pomegranate rind, and iron-rust paste are stamped rhythmically onto crisp mulmul cotton, quilts (razai), and table linens.",
         "buyingTip": "Inspect repeated motifs up close: genuine hand block printing reveals tiny alignment overlaps and gentle ink bleeding on the reverse side of fine cotton.",
@@ -1598,7 +2322,9 @@
             "type": "Iconic Bazaar",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bapu+Bazaar+Jaipur+Rajasthan+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Bagru Sanganer block print cotton"
       },
       {
         "name": "Kota Doria Sarees",
@@ -1608,7 +2334,8 @@
         "priceRange": "₹1,200 – ₹12,000",
         "trails": [
           "silk-route",
-          "travel-gifts"
+          "travel-gifts",
+          "amazon-bestsellers"
         ],
         "description": "Feather-light handwoven cotton-silk sarees distinguished by airy transparent square checks called khat—cotton provides crisp structure while silk lends subtle luminous drape for desert summers.",
         "buyingTip": "Hold the fabric to natural light to verify crisp square woven khat grids rather than printed checks, and check for the official Kota Doria GI label.",
@@ -1623,7 +2350,9 @@
             "type": "Government Emporium",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Rajasthali+Emporium+MI+Road+Jaipur+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Kota Doria saree GI"
       },
       {
         "name": "Thewa Gold-on-Glass Jewelry",
@@ -1647,7 +2376,9 @@
             "type": "Heritage Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hathi+Pol+Bazaar+Udaipur+Rajasthan+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Meenakari & Polki Jewelry",
@@ -1672,7 +2403,9 @@
             "type": "Walled City Bazaar",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sardar+Market+Clock+Tower+Jodhpur+Rajasthan+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Bikaneri Bhujia & Mathania Chili",
@@ -1683,7 +2416,8 @@
         "trails": [
           "spice-tea",
           "global-exports",
-          "travel-gifts"
+          "travel-gifts",
+          "amazon-bestsellers"
         ],
         "description": "Crisp savory moth-bean noodles seasoned with desert spices (GI-tagged in Bikaner), paired with glossy sun-ripened Mathania red chilies prized for rich crimson color with balanced warmth.",
         "buyingTip": "Authentic Bikaneri bhujia uses dew-bean (moth) flour rather than plain gram flour, giving it a finer crisp snap and lighter nutty taste.",
@@ -1697,6 +2431,77 @@
             "name": "MV Spices (Clock Tower, Jodhpur)",
             "type": "Spice Shop",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=MV+Spices+Clock+Tower+Jodhpur+Rajasthan+India"
+          }
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Bikaneri bhujia GI Mathania chili"
+      },
+      {
+        "name": "Sojat Mehndi (Natural Henna)",
+        "category": "Beauty & Wellness",
+        "giTagged": true,
+        "popularOnline": true,
+        "onlineQuery": "Sojat GI organic henna powder mehndi",
+        "exportHighlight": "Global Natural Dye Export — Middle East, USA & EU",
+        "priceRange": "₹180 – ₹580 / 500g",
+        "trails": [
+          "block-dye",
+          "global-exports",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Cultivated across Pali district's lime-rich desert soil, GI-tagged Sojat henna boasts extraordinarily high lawsone pigment concentration for deep mahogany skin stains and chemical-free hair conditioning.",
+        "buyingTip": "Pure triple-sifted Sojat henna smells fresh like green hay and turns warm dark orange-brown naturally—never jet black (avoid PPD additives).",
+        "places": [
+          {
+            "name": "Sojat City Henna Mandi (Pali)",
+            "type": "Asia's Largest Henna Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sojat+City+Mehndi+Mandi+Pali+Rajasthan+India"
+          }
+        ]
+      },
+      {
+        "name": "Jaipur Razai (Feather-Light Cotton Quilts)",
+        "category": "Textiles",
+        "giTagged": false,
+        "popularOnline": true,
+        "onlineQuery": "Jaipuri cotton razai hand block print quilt",
+        "exportHighlight": "Home Decor Export — USA, UK & Japan",
+        "priceRange": "₹1,400 – ₹4,800",
+        "trails": [
+          "block-dye",
+          "amazon-bestsellers"
+        ],
+        "description": "Iconic hand-block-printed mulmul or voile quilts stuffed with ultra-fine carded desi cotton floss that trap comforting winter warmth while weighing remarkably little.",
+        "buyingTip": "Authentic Jaipuri razais feel cloud-soft with clean hand-tacked cotton tufting (tagai) and pure breathable cotton shells.",
+        "places": [
+          {
+            "name": "Bapu Bazaar & Johari Bazaar (Jaipur)",
+            "type": "Iconic Bazaar",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bapu+Bazaar+Jaipur+Rajasthan+India"
+          }
+        ]
+      },
+      {
+        "name": "Pushkar Damask Rose Water & Gulkand",
+        "category": "Beauty & Wellness",
+        "giTagged": false,
+        "popularOnline": true,
+        "onlineQuery": "Pushkar organic rose water gulkand",
+        "exportHighlight": "",
+        "priceRange": "₹220 – ₹780",
+        "trails": [
+          "spice-tea",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Steam-distilled from pink Rosa damascena petals harvested at dawn across Pushkar's desert orchards—producing pure edible rose hydrosol and slow-sun-cooked cooling gulkand preserves.",
+        "buyingTip": "Pure steam-distilled rose water is completely clear (not pink!) and lists only Rosa damascena distillate as its ingredient.",
+        "places": [
+          {
+            "name": "Pushkar Main Bazaar",
+            "type": "Historic Town Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Main+Bazaar+Pushkar+Rajasthan+India"
           }
         ]
       }
@@ -1719,7 +2524,9 @@
       "Patola, Ajrakh, Bandhani & Tangaliya textiles",
       "Cotton, groundnuts, cumin (jeera) & castor oil",
       "Gir Kesar mangoes & roasted farsan",
-      "Ceramics (Morbi) & Rogan painting"
+      "Ceramics (Morbi) & Rogan painting",
+      "Unjha Isabgol (psyllium husk) & fennel",
+      "Gir A2 Bilona cow ghee"
     ],
     "exports": [
       {
@@ -1771,7 +2578,9 @@
             "type": "Government Emporium",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gurjari+Emporium+Ashram+Road+Ahmedabad+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Kutch Ajrakh Block Prints",
@@ -1782,7 +2591,8 @@
         "trails": [
           "block-dye",
           "global-exports",
-          "travel-gifts"
+          "travel-gifts",
+          "amazon-bestsellers"
         ],
         "description": "A meticulous 14-to-16-step natural-dye resist printing tradition practiced by Khatri artisans in Ajrakhpur and Bhujodi, layering deep indigo, madder crimson, black, and ivory into hypnotic star mandalas.",
         "buyingTip": "Authentic Ajrakh is printed cleanly on both sides with soft vegetable dyes smelling faintly of indigo and myrobalan.",
@@ -1802,7 +2612,9 @@
             "type": "Evening Bazaar",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Law+Garden+Market+Ahmedabad+Gujarat+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Kutch ajrakh block print stole GI"
       },
       {
         "name": "Jamnagar Bandhani Tie-Dye",
@@ -1812,7 +2624,8 @@
         "priceRange": "₹900 – ₹15,000",
         "trails": [
           "block-dye",
-          "travel-gifts"
+          "travel-gifts",
+          "amazon-bestsellers"
         ],
         "description": "Thousands of pinpoint silk and cotton knots tied by women artisans' fingernails before immersion in vibrant saffron, crimson, and peacock-indigo vats create constellations of crisp square and circular dots.",
         "buyingTip": "Genuine hand-tied bandhani shows tiny puffed dimples before pressing and slight organic variation across dots, never flat printed circles.",
@@ -1827,7 +2640,9 @@
             "type": "Old City Textile Bazaar",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Rani+no+Hajiro+Ahmedabad+Gujarat+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Jamnagar bandhani dupatta GI"
       },
       {
         "name": "Rogan Art & Kutchi Mirrorwork",
@@ -1851,7 +2666,9 @@
             "type": "Craft Collective",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Shrujan+LLDC+Ajrakhpur+Bhuj+Gujarat+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Gir Kesar Mango, Unjha Cumin & Khakhra",
@@ -1862,7 +2679,8 @@
         "trails": [
           "spice-tea",
           "global-exports",
-          "travel-gifts"
+          "travel-gifts",
+          "amazon-bestsellers"
         ],
         "description": "Saffron-hued GI-tagged Gir Kesar mangoes in summer, fragrant green cumin seeds from Unjha's historic mandi, and crisp travel-ready roasted whole-wheat methi and masala khakhras year-round.",
         "buyingTip": "Vacuum-sealed fresh khakhras stay crisp for weeks in luggage; pick up whole Unjha cumin seeds for maximum essential-oil punch.",
@@ -1877,7 +2695,9 @@
             "type": "Asia's Largest Cumin Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Unjha+APMC+Market+Mehsana+Gujarat+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Unjha cumin seeds methi khakhra"
       },
       {
         "name": "Surat Diamond & Fine Jewelry",
@@ -1900,6 +2720,79 @@
             "name": "Ghod Dod Road Showrooms (Surat)",
             "type": "Jewelry District",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ghod+Dod+Road+Surat+Gujarat+India"
+          }
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
+      },
+      {
+        "name": "Gir A2 Bilona Cow Ghee",
+        "category": "Spices & Food",
+        "giTagged": false,
+        "popularOnline": true,
+        "onlineQuery": "Gujarat Gir cow A2 bilona desi ghee",
+        "exportHighlight": "Gourmet Dairy Export — Gulf, UK & USA",
+        "priceRange": "₹950 – ₹2,400 / liter",
+        "trails": [
+          "amazon-bestsellers"
+        ],
+        "description": "A flagship Indian online pantry bestseller churned from cultured curd (bilona method) of free-grazing indigenous Saurashtra Gir cattle, prized for rich nutty golden granules.",
+        "buyingTip": "Real cultured bilona ghee looks slightly grainy at room temperature with a rich warm caramel aroma, never smooth glossy yellow paste.",
+        "places": [
+          {
+            "name": "Junagadh / Gir Organic Dairy Co-ops",
+            "type": "Farm Cooperative",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Junagadh+Main+Market+Gujarat+India"
+          }
+        ]
+      },
+      {
+        "name": "Unjha Isabgol (Psyllium Husk) & Fennel Seeds",
+        "category": "Beauty & Wellness",
+        "giTagged": false,
+        "popularOnline": true,
+        "onlineQuery": "Unjha organic isabgol psyllium husk fennel",
+        "exportHighlight": "World #1 Psyllium Husk Export — USA & EU",
+        "priceRange": "₹180 – ₹620",
+        "trails": [
+          "spice-tea",
+          "global-exports",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Gujarat's Unjha-Sidhpur belt supplies the vast majority of the world's natural psyllium husk dietary fiber alongside bright sweet Lucknowi-style green fennel (variyali) seeds.",
+        "buyingTip": "Pick 98%+ pure white flakes in airtight moisture-proof jars directly from reputed Unjha cooperative packers.",
+        "places": [
+          {
+            "name": "Unjha APMC Spice Yard",
+            "type": "Global Spice Exchange",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Unjha+APMC+Market+Mehsana+Gujarat+India"
+          }
+        ]
+      },
+      {
+        "name": "Kachchh Handwoven Wool Shawls & Sankheda Wood",
+        "category": "Textiles",
+        "giTagged": true,
+        "popularOnline": true,
+        "onlineQuery": "Kutchi handloom shawl Bhujodi GI",
+        "exportHighlight": "Artisan Wool Export — Europe & Japan",
+        "priceRange": "₹1,400 – ₹12,500",
+        "trails": [
+          "amazon-bestsellers"
+        ],
+        "description": "Graphic diamond-and-dot woollen and kala-cotton shawls handwoven by Vankar artisans of Bhujodi alongside jewel-bright lacquered Sankheda woodware turned on traditional hand lathes.",
+        "buyingTip": "Check the reverse face of Bhujodi weaves for neat extra-weft floating accents and buy directly from cooperative weaver homes.",
+        "places": [
+          {
+            "name": "Bhujodi Weavers Village",
+            "type": "Weaving Village",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bhujodi+Village+Kutch+Gujarat+India"
+          },
+          {
+            "name": "Sankheda Furniture Market",
+            "type": "Craft Town",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sankheda+Furniture+Market+Chhota+Udepur+Gujarat+India"
           }
         ]
       }
@@ -1972,7 +2865,9 @@
             "type": "Town Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kilvani+Road+Market+Silvassa+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Diu Palm-Leaf Weaving & Coir Craft",
@@ -1996,7 +2891,9 @@
             "type": "Beachfront Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nagoa+Beach+Market+Diu+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Daman Coastal Textiles & Handloom Mats",
@@ -2021,7 +2918,9 @@
             "type": "Heritage Area",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Moti+Daman+Fort+Daman+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Coastal Spiced Cashews & Kokum Syrup",
@@ -2046,6 +2945,30 @@
             "type": "Rural Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Khanvel+Market+Silvassa+India"
           }
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
+      },
+      {
+        "name": "Silvassa Wild Forest Honey & Tribal Crafts",
+        "category": "Spices & Food",
+        "giTagged": false,
+        "popularOnline": true,
+        "onlineQuery": "raw multiflora wild forest honey Gujarat Dadra",
+        "exportHighlight": "",
+        "priceRange": "₹320 – ₹780",
+        "trails": [
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Raw dark-amber honey gathered from Sahyadri-foothill forests around Khanvel and Dudhni, sold alongside small-batch wooden combs and bamboo coasters from tribal self-help groups.",
+        "buyingTip": "Pick unfiltered raw forest honey bottled in glass by local tribal cooperatives rather than thin heated commercial blends.",
+        "places": [
+          {
+            "name": "Khanvel Tribal Cooperative Stalls",
+            "type": "Local Cooperative",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Khanvel+Market+Silvassa+India"
+          }
         ]
       }
     ]
@@ -2067,7 +2990,10 @@
       "Kolhapuri leather chappals & Solapur chaddars",
       "Ratnagiri Alphonso mangoes, grapes & onions",
       "Nagpur oranges, turmeric & Kolhapuri masala",
-      "Refined petroleum, jewelry & pharmaceuticals (Mumbai)"
+      "Refined petroleum, jewelry & pharmaceuticals (Mumbai)",
+      "Sangli & Waigaon turmeric (India's #1 turmeric producer)",
+      "Lonavala chikki & Mahabaleshwar strawberries",
+      "Nashik grapes, raisins & wines"
     ],
     "exports": [
       {
@@ -2084,6 +3010,11 @@
         "item": "Pharmaceuticals, Engineering & Software",
         "markets": "USA, Europe, Africa, Asia",
         "note": "Pune and Mumbai represent India's top industrial and financial export hub."
+      },
+      {
+        "item": "Sangli & Waigaon Turmeric (Haldi)",
+        "markets": "Bangladesh, UAE, USA, EU, Malaysia",
+        "note": "Maharashtra is India's #1 turmeric-producing state; Sangli alone handles ~70% of state output."
       }
     ],
     "craftHubs": [
@@ -2125,7 +3056,9 @@
             "type": "Boutique District",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kala+Ghoda+Mumbai+Maharashtra+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Kolhapuri Leather Chappals",
@@ -2135,7 +3068,8 @@
         "priceRange": "₹750 – ₹3,800",
         "trails": [
           "global-exports",
-          "travel-gifts"
+          "travel-gifts",
+          "amazon-bestsellers"
         ],
         "description": "Open-toed braided leather sandals handcrafted entirely without nails using vegetable-tanned buffalo hide cured in natural babul bark and myrobalan, finished in rich chestnut, tan, or antique oil tones.",
         "buyingTip": "Genuine GI Kolhapuris are stitched with braided leather cords (never plastic thread), smell faintly of natural bark tannin, and darken gracefully over time.",
@@ -2150,7 +3084,9 @@
             "type": "Street Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Colaba+Causeway+Mumbai+Maharashtra+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Kolhapuri leather chappal GI"
       },
       {
         "name": "Warli Tribal Paintings",
@@ -2159,7 +3095,8 @@
         "exportHighlight": "Folk Art Export — EU & North America",
         "priceRange": "₹500 – ₹12,000",
         "trails": [
-          "travel-gifts"
+          "travel-gifts",
+          "amazon-bestsellers"
         ],
         "description": "Minimalist kinetic artworks rendered in pure white rice paste over raw terracotta or indigo mud-wash grounds using simple circles, triangles, and lines to celebrate harvests, Tarpa dances, and village life.",
         "buyingTip": "Seek out authentic Dahanu and Palghar tribal artist signatures on hand-coated canvas or cow-dung-textured paper rather than glossy synthetic prints.",
@@ -2174,7 +3111,9 @@
             "type": "Historic Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Laxmi+Road+Market+Pune+Maharashtra+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Warli painting framed art"
       },
       {
         "name": "Solapur Jacquard Chaddar & Towels",
@@ -2184,7 +3123,8 @@
         "priceRange": "₹450 – ₹2,200",
         "trails": [
           "global-exports",
-          "travel-gifts"
+          "travel-gifts",
+          "amazon-bestsellers"
         ],
         "description": "Iconic reversible heavy-cotton jacquard bedsheets and plush terry towels woven in Solapur—cherished across Indian households for colorfast vibrancy, crisp texture, and decades-long durability.",
         "buyingTip": "Authentic Solapur chaddars display crisp mirrored motifs on both sides and carry a substantial, tight pure-cotton weave weight.",
@@ -2199,7 +3139,9 @@
             "type": "Textile Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hindmata+Cloth+Market+Dadar+Mumbai+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Solapur cotton chaddar GI"
       },
       {
         "name": "Ratnagiri Alphonso & Kolhapuri Masala",
@@ -2210,7 +3152,8 @@
         "trails": [
           "spice-tea",
           "global-exports",
-          "travel-gifts"
+          "travel-gifts",
+          "amazon-bestsellers"
         ],
         "description": "Coastal Maharashtra treasures ranging from GI-tagged saffron-sweet Ratnagiri Hapus mangoes in summer to smoky, fiery Kolhapuri Kanda-Lasun roasted spice blends year-round.",
         "buyingTip": "Outside mango season, pack sun-cured Alphonso pulp, kokum syrup, and small-batch roasted Goda and Kanda-Lasun masalas from Pune or Mumbai markets.",
@@ -2225,7 +3168,9 @@
             "type": "Wholesale Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mahatma+Phule+Mandai+Pune+Maharashtra+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Ratnagiri Alphonso pulp Kolhapuri masala"
       },
       {
         "name": "Himroo Shawls (Aurangabad)",
@@ -2248,6 +3193,93 @@
             "name": "Nawabpura Handloom Lane",
             "type": "Weaving Quarter",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nawabpura+Himroo+Market+Aurangabad+India"
+          }
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
+      },
+      {
+        "name": "Sangli & Waigaon Turmeric (Haldi)",
+        "category": "Spices & Food",
+        "giTagged": true,
+        "popularOnline": true,
+        "onlineQuery": "Sangli Waigaon GI turmeric powder",
+        "exportHighlight": "India's #1 Turmeric Belt — Global Exports",
+        "priceRange": "₹220 – ₹620 / 500g",
+        "trails": [
+          "spice-tea",
+          "global-exports",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Maharashtra is India's largest turmeric-producing state, anchored by two celebrated GI tags: golden-bright Sangli Rajapuri fingers (accounting for ~70% of state volume) and deep-orange Wardha Waigaon turmeric prized for high natural oil and curcumin.",
+        "buyingTip": "Test a pinch in warm water: pure Sangli or Waigaon haldi settles slowly leaving pale golden water without chalky bright neon residue.",
+        "places": [
+          {
+            "name": "Sangli Turmeric Market Yard (APMC)",
+            "type": "Major Spice Exchange",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sangli+Turmeric+Market+Yard+Maharashtra+India"
+          },
+          {
+            "name": "Mandai Market (Pune)",
+            "type": "Wholesale Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mahatma+Phule+Mandai+Pune+Maharashtra+India"
+          }
+        ]
+      },
+      {
+        "name": "Lonavala Chikki & Mahabaleshwar Strawberry",
+        "category": "Spices & Food",
+        "giTagged": true,
+        "popularOnline": true,
+        "onlineQuery": "Lonavala Maganlal chikki Mahabaleshwar strawberry jam",
+        "exportHighlight": "",
+        "priceRange": "₹180 – ₹680",
+        "trails": [
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Crunchy jaggery peanut, walnut, and cashew brittle from Lonavala's heritage sweet houses alongside intensely aromatic GI Mahabaleshwar strawberry preserves and fruit crushes.",
+        "buyingTip": "Look for crisp glossy jaggery snap without stickiness and pure whole-fruit strawberry preserves with low refined sugar.",
+        "places": [
+          {
+            "name": "Maganlal Chikki Market (Lonavala)",
+            "type": "Heritage Sweet Shop",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Maganlal+Chikki+Main+Road+Lonavala+India"
+          },
+          {
+            "name": "Mapro Garden (Panchgani / Mahabaleshwar)",
+            "type": "Fruit & Preserve Hub",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mapro+Garden+Mahabaleshwar+Maharashtra+India"
+          }
+        ]
+      },
+      {
+        "name": "Nagpur Oranges & Nashik Valley Raisins",
+        "category": "Spices & Food",
+        "giTagged": true,
+        "popularOnline": true,
+        "onlineQuery": "Nashik green raisins Nagpur orange barfi",
+        "exportHighlight": "Major Fresh Fruit Export — EU, UK & Gulf",
+        "priceRange": "₹240 – ₹850",
+        "trails": [
+          "spice-tea",
+          "global-exports",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Sweet loose-jacketed GI Nagpur mandarins and orange barfi paired with plump sun-dried Nashik green raisins and internationally acclaimed Nashik valley wines.",
+        "buyingTip": "Pick plump translucent green Nashik kishmish (raisins) that stay moist and naturally sweet without sulfur harshness.",
+        "places": [
+          {
+            "name": "Sitabuldi Market (Nagpur)",
+            "type": "Town Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sitabuldi+Market+Nagpur+Maharashtra+India"
+          },
+          {
+            "name": "Nashik Grape & Wine Valley",
+            "type": "Vineyard District",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sula+Vineyards+Nashik+Maharashtra+India"
           }
         ]
       }
@@ -2320,7 +3352,9 @@
             "type": "Ceramic Studio",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Azulejos+de+Goa+Fontainhas+Panaji+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Goan Kunbi Handloom Cotton",
@@ -2345,7 +3379,9 @@
             "type": "Seasonal Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Anjuna+Flea+Market+Goa+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Goan Bebinca & Khola Red Chili",
@@ -2370,7 +3406,9 @@
             "type": "Town Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Margao+Municipal+Market+Goa+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Roasted Goan Cashews & Recheado Paste",
@@ -2381,7 +3419,8 @@
         "trails": [
           "spice-tea",
           "global-exports",
-          "travel-gifts"
+          "travel-gifts",
+          "amazon-bestsellers"
         ],
         "description": "Sweet plump coastal cashew nuts slow-roasted in salted, peppercorn, or chili-garlic crusts alongside tangy crimson Recheado masala paste blended with palm vinegar and Kashmiri chilies.",
         "buyingTip": "Check that cashews are crisp, pale-cream, and labeled W180 or W240 (large whole grades) from recent seasonal roasting.",
@@ -2395,6 +3434,31 @@
             "name": "Calangute Spice & Cashew Stores",
             "type": "Coastal Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Calangute+Market+Goa+India"
+          }
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Goan roasted cashews W240 recheado masala"
+      },
+      {
+        "name": "Goan Kokum Agal & Mankurad Mango",
+        "category": "Spices & Food",
+        "giTagged": true,
+        "popularOnline": true,
+        "onlineQuery": "Goan kokum agal extract dried kokum petals",
+        "exportHighlight": "",
+        "priceRange": "₹200 – ₹680",
+        "trails": [
+          "spice-tea",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Cooling tart ruby-red kokum extract (agal) and sun-dried petals essential to Konkani sol kadhi and curries—paired in April–May with prized creamy saffron-orange GI Mankurad mangoes.",
+        "buyingTip": "Select unsweetened pure salt-cured kokum agal in dark glass bottles for authentic coastal flavor.",
+        "places": [
+          {
+            "name": "Mapusa Friday Market",
+            "type": "Historic Weekly Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mapusa+Municipal+Market+Goa+India"
           }
         ]
       }
@@ -2454,7 +3518,8 @@
         "priceRange": "₹2,800 – ₹32,000",
         "trails": [
           "silk-route",
-          "global-exports"
+          "global-exports",
+          "amazon-bestsellers"
         ],
         "description": "Feather-light silk-cotton weaves famed for sheer luminous texture, crisp fall, and coin, peacock, or Narmada-wave zari borders. Maheshwari sarees traditionally include reversible borders and five-stripe pallus.",
         "buyingTip": "Slide your palm beneath a single layer: genuine Chanderi silk-cotton looks diaphanous with delicate handwoven zari motifs tucked seamlessly into the warp.",
@@ -2474,7 +3539,9 @@
             "type": "Government Emporium",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mrignayani+Emporium+GTB+Complex+Bhopal+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Chanderi Maheshwari saree GI"
       },
       {
         "name": "Bagh Hand Block Prints",
@@ -2485,7 +3552,8 @@
         "trails": [
           "block-dye",
           "global-exports",
-          "travel-gifts"
+          "travel-gifts",
+          "amazon-bestsellers"
         ],
         "description": "Along the mineral-rich waters of the Baghini river, artisans stamp bamboo, floral, and Mughal lattice motifs in signature charcoal-black and madder-red vegetable dyes onto soft cottons and silk stoles.",
         "buyingTip": "Natural Bagh dye carries a faint earthy iron-and-alizarin scent when new and feels completely soft—never stiff or rubbery like pigment screenprints.",
@@ -2500,7 +3568,9 @@
             "type": "Historic Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Rajwada+Market+Indore+Madhya+Pradesh+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Bagh block print cotton stole"
       },
       {
         "name": "Gond Paintings (Pardhan Art)",
@@ -2524,7 +3594,9 @@
             "type": "Old City Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Chowk+Bazaar+Old+Bhopal+Madhya+Pradesh+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Ratlami Sev & Malwa Spices",
@@ -2534,7 +3606,8 @@
         "priceRange": "₹160 – ₹480",
         "trails": [
           "spice-tea",
-          "travel-gifts"
+          "travel-gifts",
+          "amazon-bestsellers"
         ],
         "description": "GI-tagged crunchy chickpea-flour noodles generously spiced with clove, black pepper, ajwain, and hing—famous for bright savory heat and flaky melt-in-the-mouth texture.",
         "buyingTip": "Look for authentic Ratlam-made 'laung (clove) sev' sealed fresh with distinct warm clove fragrance rather than oily generic mixes.",
@@ -2549,7 +3622,9 @@
             "type": "Historic Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Chandni+Chowk+Market+Ratlam+Madhya+Pradesh+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Ratlami laung sev GI"
       },
       {
         "name": "Bhairavgarh Batik & Bell Metal (Tikamgarh)",
@@ -2573,6 +3648,58 @@
             "name": "Mrignayani Emporium (Indore)",
             "type": "Government Emporium",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mrignayani+Emporium+Indore+Madhya+Pradesh+India"
+          }
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
+      },
+      {
+        "name": "MP Sharbati Wheat (Sehore)",
+        "category": "Spices & Food",
+        "giTagged": true,
+        "popularOnline": true,
+        "onlineQuery": "MP Sharbati wheat atta Sehore GI",
+        "exportHighlight": "Premium Grain Export — Gulf, UK & USA",
+        "priceRange": "₹280 – ₹680 / 5kg",
+        "trails": [
+          "global-exports",
+          "amazon-bestsellers"
+        ],
+        "description": "One of India's top online grocery staples: GI-tagged golden-lustered rain-fed Sehore Sharbati wheat famed for naturally sweet, whisper-soft rotis that stay plush for hours.",
+        "buyingTip": "Look for stone-ground whole-grain chakki atta packs stating Sehore/Vidisha MP origin and recent milling date.",
+        "places": [
+          {
+            "name": "Sehore Anaj Mandi",
+            "type": "Grain Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sehore+Mandi+Madhya+Pradesh+India"
+          }
+        ]
+      },
+      {
+        "name": "Morena Sesame Gajak & Indori Jeeravan Masala",
+        "category": "Spices & Food",
+        "giTagged": true,
+        "popularOnline": true,
+        "onlineQuery": "Morena GI gajak Indori jeeravan masala poha",
+        "exportHighlight": "",
+        "priceRange": "₹160 – ₹580",
+        "trails": [
+          "spice-tea",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Flaky GI-tagged Morena til-jaggery gajak alongside tangy aromatic Indori jeeravan spice mix dusted over steaming poha, sprouts, and roasted snacks across Malwa.",
+        "buyingTip": "Check that Morena gajak stays crisp and nutty with pure jaggery and light ghee rather than sticky glucose syrup.",
+        "places": [
+          {
+            "name": "Sarafa & Chappan Dukan (Indore)",
+            "type": "Iconic Food District",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Chappan+Dukan+Indore+Madhya+Pradesh+India"
+          },
+          {
+            "name": "Morena Main Bazaar",
+            "type": "Town Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Morena+Main+Market+Madhya+Pradesh+India"
           }
         ]
       }
@@ -2646,7 +3773,9 @@
             "type": "Government Emporium",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Shabari+Emporium+Raipur+Chhattisgarh+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Champa Kosa Silk",
@@ -2671,7 +3800,9 @@
             "type": "Textile Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pandri+Cloth+Market+Raipur+Chhattisgarh+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Bastar Wrought Iron Craft",
@@ -2697,7 +3828,9 @@
             "type": "Artisan Gallery",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bastar+Art+Gallery+Jagdalpur+Chhattisgarh+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Jeeraphool & Nagri Dubraj Aromatic Rice",
@@ -2721,6 +3854,31 @@
             "name": "Ambikapur Main Bazaar (Surguja)",
             "type": "Town Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ambikapur+Main+Market+Chhattisgarh+India"
+          }
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
+      },
+      {
+        "name": "Bastar Forest Honey, Tamarind & Mahua",
+        "category": "Spices & Food",
+        "giTagged": false,
+        "popularOnline": true,
+        "onlineQuery": "Bastar wild forest honey organic tamarind",
+        "exportHighlight": "",
+        "priceRange": "₹280 – ₹780",
+        "trails": [
+          "spice-tea",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Unprocessed forest honey, sweet deseeded dark Bastar tamarind, and sun-dried mahua flowers harvested sustainably by indigenous forest cooperatives across Jagdalpur and Kondagaon.",
+        "buyingTip": "Support Van Dhan Vikas Kendra cooperative packs carrying state forest-origin verification.",
+        "places": [
+          {
+            "name": "Jagdalpur Weekly Tribal Haat",
+            "type": "Tribal Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Jagdalpur+Main+Market+Bastar+Chhattisgarh+India"
           }
         ]
       }
@@ -2779,7 +3937,8 @@
         "priceRange": "₹600 – ₹35,000",
         "trails": [
           "global-exports",
-          "travel-gifts"
+          "travel-gifts",
+          "amazon-bestsellers"
         ],
         "description": "Originally painted on mud courtyard walls during weddings and harvests, Mithila paintings feature bold double-outlined fish, lotus ponds, peacocks, and sun deities drawn with bamboo twigs and natural pigments.",
         "buyingTip": "Look for Kachni (intricate line-shading), Bharni (solid color fills), or Godna styles showing subtle bamboo-nib feathering rather than digital prints.",
@@ -2799,7 +3958,9 @@
             "type": "Government Emporium",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bihar+State+Handloom+Emporium+Patna+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Madhubani painting handmade GI"
       },
       {
         "name": "Bhagalpuri Tussar Silk",
@@ -2809,7 +3970,8 @@
         "priceRange": "₹2,200 – ₹18,000",
         "trails": [
           "silk-route",
-          "global-exports"
+          "global-exports",
+          "amazon-bestsellers"
         ],
         "description": "Known as India's 'Silk City' staple, Bhagalpuri tussar is a breathable wild silk prized for its rich organic slubs, natural honey-beige sheen, and crisp textured drape ideal for sarees and summer jackets.",
         "buyingTip": "Look for the Silk Mark tag; genuine tussar yields a warm uneven golden luster and softens gradually, unlike shiny polyester-viscose imitations.",
@@ -2824,7 +3986,9 @@
             "type": "Shopping Arcade",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Maurya+Lok+Complex+Patna+Bihar+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Bhagalpuri tussar silk saree GI"
       },
       {
         "name": "Mithila Makhana (Popped Fox Nuts)",
@@ -2835,7 +3999,8 @@
         "trails": [
           "spice-tea",
           "global-exports",
-          "travel-gifts"
+          "travel-gifts",
+          "amazon-bestsellers"
         ],
         "description": "Harvested by hand from lotus ponds across Darbhanga and Madhubani, giant snow-white Mithila fox nuts are naturally gluten-free, crisp, and lightly roasted with ghee, rock salt, or black pepper.",
         "buyingTip": "Choose plump grade '5+ Suta' popped nuts with zero black seed husk chips; plain raw packs roast fresh in minutes at home.",
@@ -2850,7 +4015,9 @@
             "type": "Local Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Patna+Market+Ashok+Rajpath+Bihar+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Mithila makhana GI fox nuts"
       },
       {
         "name": "Sujani Quilts & Sikki Grass Craft",
@@ -2874,7 +4041,9 @@
             "type": "Museum Shop",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bihar+Museum+Bailey+Road+Patna+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Silao Khaja & Muzaffarpur Lac Bangles",
@@ -2898,6 +4067,60 @@
             "name": "Motijheel Market (Muzaffarpur)",
             "type": "Town Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Motijheel+Market+Muzaffarpur+Bihar+India"
+          }
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
+      },
+      {
+        "name": "Muzaffarpur Shahi Litchi Honey & Sattu",
+        "category": "Spices & Food",
+        "giTagged": true,
+        "popularOnline": true,
+        "onlineQuery": "Muzaffarpur Shahi litchi honey Bihari chana sattu",
+        "exportHighlight": "Seasonal Fruit & Honey Export — UK & Middle East",
+        "priceRange": "₹240 – ₹720",
+        "trails": [
+          "spice-tea",
+          "global-exports",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Delicate floral raw honey gathered by bees across GI-tagged Muzaffarpur Shahi litchi orchards—paired with Bihar's protein-rich roasted Bengal-gram sattu flour prized nationwide online.",
+        "buyingTip": "Choose stone-roasted pure chana sattu without filler corn/barley flours and light golden single-origin litchi honey.",
+        "places": [
+          {
+            "name": "Motijheel Market (Muzaffarpur)",
+            "type": "Town Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Motijheel+Market+Muzaffarpur+Bihar+India"
+          },
+          {
+            "name": "Patna Market (Ashok Rajpath)",
+            "type": "Historic Bazaar",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Patna+Market+Ashok+Rajpath+Bihar+India"
+          }
+        ]
+      },
+      {
+        "name": "Bhagalpuri Katarni Aromatic Rice",
+        "category": "Spices & Food",
+        "giTagged": true,
+        "popularOnline": true,
+        "onlineQuery": "Bhagalpuri GI Katarni rice chura",
+        "exportHighlight": "",
+        "priceRange": "₹220 – ₹480 / kg",
+        "trails": [
+          "spice-tea",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Short slender GI-tagged heritage rice and delicate flattened chura (poha) celebrated across Bihar for intoxicating sweet fragrance when steamed.",
+        "buyingTip": "Authentic Katarni grains are tiny and translucent; store in airtight steel tins to retain aroma.",
+        "places": [
+          {
+            "name": "Bhagalpur Grain Market",
+            "type": "Wholesale Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bhagalpur+Main+Market+Bihar+India"
           }
         ]
       }
@@ -2971,7 +4194,9 @@
             "type": "Government Emporium",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Jharcraft+Emporium+Ranchi+Jharkhand+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Kuchai Organic Tussar Silk",
@@ -2996,7 +4221,9 @@
             "type": "Town Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=GEL+Church+Complex+Ranchi+Jharkhand+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Santhali Paitkar Scroll Art",
@@ -3020,7 +4247,9 @@
             "type": "Local Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bistupur+Market+Jamshedpur+Jharkhand+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Jharkhand Lac Bangles & Wild Forest Honey",
@@ -3044,6 +4273,31 @@
             "name": "Deoghar Main Market",
             "type": "Historic Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tower+Chowk+Deoghar+Jharkhand+India"
+          }
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
+      },
+      {
+        "name": "Jharkhand Chironji Nuts & Wild Lac Crafts",
+        "category": "Spices & Food",
+        "giTagged": false,
+        "popularOnline": true,
+        "onlineQuery": "Jharkhand organic chironji charoli seeds",
+        "exportHighlight": "",
+        "priceRange": "₹480 – ₹1,450 / 250g",
+        "trails": [
+          "spice-tea",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Sweet almond-like chironji (charoli) forest kernels treasured across Indian desserts and kormas, harvested sustainably alongside Jharkhand's globally exported shellac resins.",
+        "buyingTip": "Pick plump pale-beige chironji seeds free of bitter rancid oil odor and store refrigerated after opening.",
+        "places": [
+          {
+            "name": "Upper Bazaar (Ranchi)",
+            "type": "Local Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Upper+Bazaar+Ranchi+Jharkhand+India"
           }
         ]
       }
@@ -3103,7 +4357,8 @@
         "trails": [
           "spice-tea",
           "global-exports",
-          "travel-gifts"
+          "travel-gifts",
+          "amazon-bestsellers"
         ],
         "description": "High-elevation Himalayan leaves from Darjeeling's heritage estates deliver delicate floral, honeyed spring cups (first flush) and amber muscatel-grape richness (second flush).",
         "buyingTip": "Verify the official Tea Board of India Darjeeling GI logo and buy estate-specific whole leaves (FTGFOP1 or SFTGFOP1 grade) stamped with the harvest year.",
@@ -3123,7 +4378,9 @@
             "type": "Specialty Tea Shops",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Park+Street+Kolkata+Tea+Store+West+Bengal+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Darjeeling first flush tea GI"
       },
       {
         "name": "Baluchari & Kantha Silk Sarees",
@@ -3153,7 +4410,9 @@
             "type": "Historic Saree Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gariahat+Market+Kolkata+West+Bengal+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Bankura Terracotta & Bikna Dokra",
@@ -3163,7 +4422,8 @@
         "priceRange": "₹350 – ₹12,000",
         "trails": [
           "metal-stone",
-          "travel-gifts"
+          "travel-gifts",
+          "amazon-bestsellers"
         ],
         "description": "Long-necked clay Bankura horses fired in rich sienna-terracotta stand as Bengal's emblem of folk sculpture, alongside lost-wax Dokra brass figurines crafted by artisans in Bikna and Dariapur.",
         "buyingTip": "Authentic Bikna Dokra displays delicate coiled-wax threadwork and subtle casting asymmetry; avoid smooth heavy sand-cast replicas.",
@@ -3178,7 +4438,9 @@
             "type": "State Emporium Complex",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Dakshinapan+Shopping+Center+Kolkata+West+Bengal+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Bankura terracotta horse Dokra"
       },
       {
         "name": "Shantiniketan Leather Goods",
@@ -3188,7 +4450,8 @@
         "priceRange": "₹450 – ₹4,200",
         "trails": [
           "global-exports",
-          "travel-gifts"
+          "travel-gifts",
+          "amazon-bestsellers"
         ],
         "description": "Supple vegetable-tanned goat and sheep leather embossed and hand-painted with vivid batik and alpana floral motifs into iconic clutches, sling bags, wallets, and book covers.",
         "buyingTip": "Check for rich embossed floral relief and natural soft leather grain along the interior gusset rather than shiny PVC backing.",
@@ -3203,7 +4466,9 @@
             "type": "Historic Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=New+Market+Hogg+Market+Kolkata+West+Bengal+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Shantiniketan embossed leather bag GI"
       },
       {
         "name": "Gobindobhog Rice, Nolen Gur & Sundarban Honey",
@@ -3213,7 +4478,8 @@
         "priceRange": "₹240 – ₹950",
         "trails": [
           "spice-tea",
-          "travel-gifts"
+          "travel-gifts",
+          "amazon-bestsellers"
         ],
         "description": "Short-grain aromatic Gobindobhog rice prized for buttery fragrance, caramel-deep winter date-palm jaggery (nolen gur), and wild mangrove honey collected by Sundarban mouli beekeepers.",
         "buyingTip": "Buy winter nolen gur in sealed clay or glass jars and Sundarban honey from Biswa Bangla to ensure pure traceable mangrove origin.",
@@ -3228,7 +4494,9 @@
             "type": "Government Emporium",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Biswa+Bangla+Store+Park+Street+Kolkata+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Gobindobhog rice Sundarban honey nolen gur"
       },
       {
         "name": "Bengal Jamdani & Tangail Muslin",
@@ -3251,6 +4519,53 @@
             "name": "Hindustan Park Boutiques (Kolkata)",
             "type": "Boutique District",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hindustan+Park+Kolkata+Saree+Shops+India"
+          }
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
+      },
+      {
+        "name": "Bengal Kasundi & Kachi Ghani Mustard Oil",
+        "category": "Spices & Food",
+        "giTagged": false,
+        "popularOnline": true,
+        "onlineQuery": "authentic Bengali kasundi mustard sauce kachi ghani",
+        "exportHighlight": "",
+        "priceRange": "₹190 – ₹540",
+        "trails": [
+          "spice-tea",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Fiery, sinus-clearing fermented mustard relish (kasundi) made with roasted yellow and black seeds, green mango, and warm spices—paired with pungent cold-pressed Bengali mustard oil.",
+        "buyingTip": "Authentic kasundi carries sharp bright natural mustard heat rather than heavy sweet starch thickeners.",
+        "places": [
+          {
+            "name": "New Market (Hogg Market, Kolkata)",
+            "type": "Historic Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=New+Market+Hogg+Market+Kolkata+West+Bengal+India"
+          }
+        ]
+      },
+      {
+        "name": "Joynagar Moa & Bardhaman Mihidana",
+        "category": "Spices & Food",
+        "giTagged": true,
+        "popularOnline": true,
+        "onlineQuery": "Joynagar GI moa Bardhaman mihidana",
+        "exportHighlight": "",
+        "priceRange": "₹280 – ₹780 / box",
+        "trails": [
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Winter GI-tagged puffed Kanakchur paddy confections bound with aromatic nolen gur (Joynagar Moa), alongside delicate saffron-gold GI pearls of Bardhaman Mihidana and Sitabhog.",
+        "buyingTip": "Buy winter Moa strictly between December and February when fresh date-palm jaggery is harvested.",
+        "places": [
+          {
+            "name": "Biswa Bangla Store (Park Street)",
+            "type": "Government Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Biswa+Bangla+Store+Park+Street+Kolkata+India"
           }
         ]
       }
@@ -3310,7 +4625,8 @@
         "trails": [
           "silk-route",
           "block-dye",
-          "global-exports"
+          "global-exports",
+          "amazon-bestsellers"
         ],
         "description": "Hand-tied resist-dyed yarns woven into crisp cotton and silk sarees displaying iconic conch (shankha), wheel (chakra), and flower motifs with poetic feathered edges unique to true handlooms.",
         "buyingTip": "Examine the feathered 'bleed' along motif edges on both sides—razor-sharp outlines on only one face mean printed imitation rather than real bandha.",
@@ -3325,7 +4641,9 @@
             "type": "Weaving Hub",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bargarh+Sambalpuri+Saree+Market+Odisha+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Sambalpuri ikat saree GI"
       },
       {
         "name": "Cuttack Silver Filigree (Tarakasi)",
@@ -3335,7 +4653,8 @@
         "priceRange": "₹1,200 – ₹28,000",
         "trails": [
           "metal-stone",
-          "global-exports"
+          "global-exports",
+          "amazon-bestsellers"
         ],
         "description": "Lace-like earrings, pendants, hairpins, and miniature chariots sculpted by hand-twisting gossamer threads of 90%+ pure silver into intricate open-work floral filigree without casting molds.",
         "buyingTip": "Authentic tarakasi uses ultra-fine twisted wires soldered seamlessly at intersections; verify purity hallmarks and store in anti-tarnish pouches.",
@@ -3350,7 +4669,9 @@
             "type": "Craft Village Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ekamra+Haat+Bhubaneswar+Odisha+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Cuttack silver filigree tarakasi earrings"
       },
       {
         "name": "Raghurajpur Pattachitra & Pipli Appliqué",
@@ -3375,7 +4696,9 @@
             "type": "Craft Town",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pipli+Applique+Market+Puri+Odisha+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Kandhamal Organic Turmeric (Haldi)",
@@ -3386,7 +4709,8 @@
         "trails": [
           "spice-tea",
           "global-exports",
-          "travel-gifts"
+          "travel-gifts",
+          "amazon-bestsellers"
         ],
         "description": "Grown organically without chemicals by Kondh tribal farmers on Kandhamal's forested slopes, prized for golden-orange brilliance, high oil content, and medicinal aromatic warmth.",
         "buyingTip": "Buy cooperative-certified organic pouches from Utkalika or Phulbani stalls with harvest batch dates intact.",
@@ -3401,7 +4725,9 @@
             "type": "Tribal Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Phulbani+Main+Market+Kandhamal+Odisha+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Kandhamal GI organic turmeric powder"
       },
       {
         "name": "Koraput Kalajeera Rice",
@@ -3411,7 +4737,8 @@
         "priceRange": "₹250 – ₹520 / kg",
         "trails": [
           "spice-tea",
-          "travel-gifts"
+          "travel-gifts",
+          "amazon-bestsellers"
         ],
         "description": "Revered as the 'Prince of Rice,' this glossy black-husked short-grain heirloom cultivar tended by Koraput's tribal farmers cooks into delicate, fragrant, nutrient-rich pilafs and puddings.",
         "buyingTip": "Authentic Kalajeera grains resemble tiny cumin seeds in color and release a subtle floral aroma immediately upon rinsing.",
@@ -3425,6 +4752,59 @@
             "name": "Unit 1 Haat (Bhubaneswar)",
             "type": "Central Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Unit+1+Market+Bhubaneswar+Odisha+India"
+          }
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Koraput Kalajeera black rice GI"
+      },
+      {
+        "name": "Koraput Organic Highland Coffee",
+        "category": "Tea & Coffee",
+        "giTagged": false,
+        "popularOnline": true,
+        "onlineQuery": "Koraput organic Arabica coffee beans Odisha",
+        "exportHighlight": "Emerging Specialty Coffee — EU & Middle East",
+        "priceRange": "₹380 – ₹980",
+        "trails": [
+          "spice-tea",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Shade-grown by tribal smallholders across Odisha's cool 3,000-foot Deomali hills, Koraput single-origin Arabica delivers smooth milk-chocolate, citrus, and toasted-nut cups rapidly gaining online acclaim.",
+        "buyingTip": "Select recent roast dates from cooperative labels supporting Koraput tribal grower clusters.",
+        "places": [
+          {
+            "name": "Koraput Coffee Outlet (Bhubaneswar)",
+            "type": "Specialty Roastery",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Koraput+Coffee+Bhubaneswar+Odisha+India"
+          }
+        ]
+      },
+      {
+        "name": "Odisha Rasagola & Konark Stoneware",
+        "category": "Spices & Food",
+        "giTagged": true,
+        "popularOnline": true,
+        "onlineQuery": "Odisha GI Pahala rasagola tin Konark stone carving",
+        "exportHighlight": "",
+        "priceRange": "₹240 – ₹2,800",
+        "trails": [
+          "metal-stone",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Melt-in-the-mouth warm amber-caramel GI Odisha Rasagola made from soft chhena cottage cheese—paired in Puri/Konark with finely chiselled soapstone temple carvings.",
+        "buyingTip": "Pick Pahala-origin sealed travel tins for rasagola and smooth oiled soapstone carvings free of artificial wax fill.",
+        "places": [
+          {
+            "name": "Pahala Rasagola Market (Bhubaneswar)",
+            "type": "Historic Sweet Row",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pahala+Rasagola+Market+Bhubaneswar+Odisha+India"
+          },
+          {
+            "name": "Konark Stone Carving Shops",
+            "type": "Artisan Quarter",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Konark+Stone+Carving+Market+Puri+Odisha+India"
           }
         ]
       }
@@ -3447,7 +4827,9 @@
       "Karimnagar silver filigree & Pembarthi brass",
       "Hyderabadi pearls & Charminar lac bangles",
       "Bulk pharmaceuticals, vaccines & IT services",
-      "Warangal durries, turmeric & red chilies"
+      "Warangal durries, turmeric & red chilies",
+      "Nizamabad turmeric (HQ of India's National Turmeric Board)",
+      "Gadwal & Narayanpet handloom sarees"
     ],
     "exports": [
       {
@@ -3464,6 +4846,11 @@
         "item": "Nizamabad Turmeric, Chilies & Pearls",
         "markets": "Middle East, Southeast Asia, EU",
         "note": "Southern India's historic gem trading crossroads and turmeric auction center."
+      },
+      {
+        "item": "Nizamabad Turmeric (National Turmeric Board HQ)",
+        "markets": "Bangladesh, UAE, USA, Malaysia, EU",
+        "note": "Nizamabad is India's largest primary turmeric auction hub and global spice-trade benchmark."
       }
     ],
     "craftHubs": [
@@ -3484,7 +4871,8 @@
         "trails": [
           "silk-route",
           "block-dye",
-          "global-exports"
+          "global-exports",
+          "amazon-bestsellers"
         ],
         "description": "Vibrant geometric diamonds and chevron weaves created by tying and dyeing cotton and silk yarns before weaving in Bhoodan Pochampally—plus oil-cured crimson-and-black Telia Rumal heirloom textiles.",
         "buyingTip": "Authentic Pochampally displays the signature soft feathered step along diagonal lines identically on both faces of the cloth.",
@@ -3499,7 +4887,9 @@
             "type": "Government Emporium",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Golconda+Handicrafts+Emporium+Abids+Hyderabad+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Pochampally ikat saree GI"
       },
       {
         "name": "Karimnagar Silver Filigree",
@@ -3523,7 +4913,9 @@
             "type": "Crafts Village",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Shilparamam+Crafts+Village+Hyderabad+Telangana+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Pembarthi Brass Sheet Craft",
@@ -3547,7 +4939,9 @@
             "type": "Government Emporium",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Golconda+Handicrafts+Emporium+Abids+Hyderabad+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Hyderabadi Pearls & Lac Bangles",
@@ -3571,7 +4965,9 @@
             "type": "Historic Pearl District",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Patthergatti+Pearl+Market+Hyderabad+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Nirmal Painted Woodwork & Warangal Durries",
@@ -3596,6 +4992,87 @@
             "type": "Weaving Cluster",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kothawada+Durrie+Market+Warangal+Telangana+India"
           }
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
+      },
+      {
+        "name": "Nizamabad Turmeric (National Turmeric Capital)",
+        "category": "Spices & Food",
+        "giTagged": false,
+        "popularOnline": true,
+        "onlineQuery": "Nizamabad turmeric powder whole haldi fingers",
+        "exportHighlight": "India's #1 Turmeric Auction Hub — Global Exports",
+        "priceRange": "₹200 – ₹520 / 500g",
+        "trails": [
+          "spice-tea",
+          "global-exports",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Home to India's newly established National Turmeric Board headquarters, Nizamabad produces bright golden-yellow turmeric rhizomes anchoring global commodity pricing and exports across 100+ nations.",
+        "buyingTip": "Look for dense double-polished Nizamabad finger turmeric or lab-verified lead-chromate-free organic powder.",
+        "places": [
+          {
+            "name": "Nizamabad Agricultural Market Yard",
+            "type": "India's Top Turmeric Yard",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nizamabad+Turmeric+Market+Yard+Telangana+India"
+          },
+          {
+            "name": "Begum Bazaar (Hyderabad)",
+            "type": "Historic Spice Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Begum+Bazaar+Hyderabad+Telangana+India"
+          }
+        ]
+      },
+      {
+        "name": "Gadwal & Narayanpet Handloom Sarees",
+        "category": "Textiles",
+        "giTagged": true,
+        "popularOnline": true,
+        "onlineQuery": "Gadwal GI silk cotton saree Narayanpet",
+        "exportHighlight": "",
+        "priceRange": "₹2,400 – ₹28,000",
+        "trails": [
+          "silk-route",
+          "amazon-bestsellers"
+        ],
+        "description": "Feather-light cotton bodies interlocked seamlessly with gleaming pure Kanchipuram-style silk borders (kuttu technique) so finely folded they famously fit inside a matchbox.",
+        "buyingTip": "Examine the woven border seam for genuine hand-interlocked kuttu threads rather than machine-sewn stitched trims.",
+        "places": [
+          {
+            "name": "Gadwal Weavers Cluster",
+            "type": "Weaving Town",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gadwal+Handloom+Sarees+Telangana+India"
+          },
+          {
+            "name": "Golconda Emporium (Hyderabad)",
+            "type": "Government Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Golconda+Handicrafts+Emporium+Abids+Hyderabad+India"
+          }
+        ]
+      },
+      {
+        "name": "Hyderabadi Osmania Biscuits & Irani Chai",
+        "category": "Tea & Coffee",
+        "giTagged": false,
+        "popularOnline": true,
+        "onlineQuery": "Hyderabadi Osmania biscuits Karachi bakery Irani chai",
+        "exportHighlight": "",
+        "priceRange": "₹180 – ₹520",
+        "trails": [
+          "spice-tea",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Melt-in-the-mouth sweet-salty butter biscuits paired with brisk cardamom-rich Assam-blend Irani chai leaf packs that define Hyderabad's beloved café heritage.",
+        "buyingTip": "Choose freshly sealed baker's tins or vacuum pouches to preserve the crisp crumbly edge during transit.",
+        "places": [
+          {
+            "name": "Moazzam Jahi Market (Hyderabad)",
+            "type": "Historic Bazaar",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Moazzam+Jahi+Market+Hyderabad+India"
+          }
         ]
       }
     ]
@@ -3617,7 +5094,9 @@
       "Guntur Sannam red chilies & turmeric",
       "Araku Valley organic Arabica coffee",
       "Kondapalli wood & Etikoppaka lacquer toys",
-      "Mangalagiri cotton & cultured aquaculture shrimp"
+      "Mangalagiri cotton & cultured aquaculture shrimp",
+      "Duggirala high-curcumin turmeric",
+      "Atreyapuram Pootharekulu & Uppada Jamdani silk"
     ],
     "exports": [
       {
@@ -3653,7 +5132,8 @@
         "priceRange": "₹1,400 – ₹22,000",
         "trails": [
           "block-dye",
-          "global-exports"
+          "global-exports",
+          "amazon-bestsellers"
         ],
         "description": "Narrative textiles freehand-drawn with a bamboo pen (kalam) dipped in fermented jaggery-iron black ink and colored strictly with indigo, pomegranate rind, madder root, and buffalo milk mordant.",
         "buyingTip": "True Srikalahasti Kalamkari carries a soft earthy herbal fragrance when newly finished and shows delicate organic pen variations.",
@@ -3673,7 +5153,9 @@
             "type": "Craft Village",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pedana+Kalamkari+Village+Machilipatnam+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Srikalahasti hand painted Kalamkari"
       },
       {
         "name": "Kondapalli & Etikoppaka Toys",
@@ -3682,7 +5164,8 @@
         "exportHighlight": "Eco-Toy Export — EU & North America",
         "priceRange": "₹320 – ₹4,500",
         "trails": [
-          "travel-gifts"
+          "travel-gifts",
+          "amazon-bestsellers"
         ],
         "description": "Feather-light hand-carved Kondapalli figurines crafted from soft poniki wood alongside glossy turned-wood Etikoppaka toys colored purely with natural vegetable lac dyes derived from seeds, roots, and leaves.",
         "buyingTip": "Genuine Etikoppaka toys are safe even for toddlers because natural lac finishes stay non-toxic, smooth, and warmly lustrous.",
@@ -3697,7 +5180,9 @@
             "type": "Craft Village",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Etikoppaka+Toys+Village+Anakapalli+Andhra+Pradesh+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Etikoppaka wooden lacquer toys GI"
       },
       {
         "name": "Araku Valley Organic Coffee",
@@ -3708,7 +5193,8 @@
         "trails": [
           "spice-tea",
           "global-exports",
-          "travel-gifts"
+          "travel-gifts",
+          "amazon-bestsellers"
         ],
         "description": "Shade-grown biodynamic Arabica cultivated by indigenous farming communities across the misty Eastern Ghats, delivering velvety chocolate, citrus peel, and warm caramel notes.",
         "buyingTip": "Look for whole-bean or medium-roast single-estate packs bearing the Araku cooperative seal and roast date.",
@@ -3723,7 +5209,9 @@
             "type": "Government Emporium",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lepakshi+Emporium+MG+Road+Vijayawada+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Araku Valley organic coffee beans GI"
       },
       {
         "name": "Guntur Sannam Chili & Pickles",
@@ -3734,7 +5222,8 @@
         "trails": [
           "spice-tea",
           "global-exports",
-          "travel-gifts"
+          "travel-gifts",
+          "amazon-bestsellers"
         ],
         "description": "World-famous crimson chilies radiating bold fiery heat, vibrant natural color, and savory sharpness—alongside tangy Andhra gongura (sorrel leaf) and avakaya mango pickles.",
         "buyingTip": "Buy whole sun-cured Guntur pods with firm shiny red skin and store in cool airtight jars to retain pungency.",
@@ -3749,7 +5238,9 @@
             "type": "Local Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Besant+Road+Market+Vijayawada+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Guntur Sannam red chili whole GI"
       },
       {
         "name": "Mangalagiri Handloom Cotton",
@@ -3773,6 +5264,76 @@
             "type": "Government Emporium",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lepakshi+Emporium+Tirupati+Andhra+Pradesh+India"
           }
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
+      },
+      {
+        "name": "Atreyapuram Pootharekulu (Paper Sweet)",
+        "category": "Spices & Food",
+        "giTagged": true,
+        "popularOnline": true,
+        "onlineQuery": "Atreyapuram GI pootharekulu jaggery dry fruit",
+        "exportHighlight": "",
+        "priceRange": "₹280 – ₹680 / box",
+        "trails": [
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Whisper-thin translucent rice-starch wafers layered meticulously with melted ghee, palm jaggery, roasted cashews, and pistachios in Godavari villages.",
+        "buyingTip": "Authentic GI Pootharekulu uses fragile hand-spread rice sheets (reku) sealed in cushioned boxes.",
+        "places": [
+          {
+            "name": "Atreyapuram Village Sweet Shops",
+            "type": "Craft Sweet Village",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Atreyapuram+Pootharekulu+East+Godavari+India"
+          }
+        ]
+      },
+      {
+        "name": "Duggirala Turmeric & Andhra Gongura Pickle",
+        "category": "Spices & Food",
+        "giTagged": false,
+        "popularOnline": true,
+        "onlineQuery": "Andhra gongura pickle Duggirala turmeric powder",
+        "exportHighlight": "Diaspora Pantry Export — USA, UK & Gulf",
+        "priceRange": "₹220 – ₹580",
+        "trails": [
+          "spice-tea",
+          "global-exports",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Robust high-curcumin Guntur-belt Duggirala turmeric fingers paired with iconic tangy-fiery sour sorrel-leaf Gongura pickle cured with sesame oil and garlic.",
+        "buyingTip": "Buy oil-topped glass-jarred pickles made with cold-pressed sesame (gingelly) oil for authentic Andhra savoriness.",
+        "places": [
+          {
+            "name": "Duggirala Turmeric Yard (Guntur)",
+            "type": "Spice Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Duggirala+Turmeric+Market+Guntur+Andhra+Pradesh+India"
+          }
+        ]
+      },
+      {
+        "name": "Uppada Jamdani Silk Sarees",
+        "category": "Textiles",
+        "giTagged": true,
+        "popularOnline": true,
+        "onlineQuery": "Uppada GI jamdani silk saree",
+        "exportHighlight": "",
+        "priceRange": "₹6,500 – ₹48,000",
+        "trails": [
+          "silk-route",
+          "amazon-bestsellers"
+        ],
+        "description": "Weightless luminous pure silk sarees woven on handlooms along the Kakinada coast featuring intricate geometric gold zari motifs floated delicately by two weavers working in tandem.",
+        "buyingTip": "Verify Silk Mark India certification and inspect both sides for fine clipped handloom motifs.",
+        "places": [
+          {
+            "name": "Uppada Handloom Village (Kakinada)",
+            "type": "Weaving Village",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Uppada+Silk+Sarees+Kakinada+Andhra+Pradesh+India"
+          }
         ]
       }
     ]
@@ -3794,7 +5355,9 @@
       "Chikmagalur & Coorg Arabica coffee",
       "Sandalwood oil, soaps & Bidriware silver-inlay",
       "Channapatna wooden lacquer toys & Byadagi chili",
-      "Software services, aerospace & biotech (Bengaluru)"
+      "Software services, aerospace & biotech (Bengaluru)",
+      "Chamarajanagar & Mysore turmeric",
+      "Ilkal sarees, Kasuti embroidery & Dharwad peda"
     ],
     "exports": [
       {
@@ -3831,7 +5394,8 @@
         "priceRange": "₹8,500 – ₹95,000",
         "trails": [
           "silk-route",
-          "global-exports"
+          "global-exports",
+          "amazon-bestsellers"
         ],
         "description": "Woven from pure crepe-de-chine mulberry silk and real gold-and-silver zari by the century-old Karnataka Silk Industries Corporation (KSIC), famed for liquid drape, jewel tones, and minimalist temple borders.",
         "buyingTip": "Every authentic KSIC Mysore Silk saree carries a unique woven serial number in the pallu and comes inside a hologram-sealed box with Silk Mark certification.",
@@ -3846,7 +5410,9 @@
             "type": "Government Emporium",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cauvery+Handicrafts+Emporium+MG+Road+Bengaluru+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "KSIC Mysore silk saree GI"
       },
       {
         "name": "Chikmagalur & Coorg Arabica Coffee",
@@ -3857,7 +5423,8 @@
         "trails": [
           "spice-tea",
           "global-exports",
-          "travel-gifts"
+          "travel-gifts",
+          "amazon-bestsellers"
         ],
         "description": "India's birthplace of coffee produces shade-grown Arabica and Peaberry beans beneath silver oak and pepper vines, yielding velvety chocolate, caramel, and toasted-almond brews.",
         "buyingTip": "For classic filter kaapi choose an 80:20 coffee-to-chicory dark grind; for pour-over pick 100% pure whole-bean Chikmagalur Arabica roasted within the past month.",
@@ -3872,7 +5439,9 @@
             "type": "Estate Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Madikeri+Coffee+Market+Coorg+Karnataka+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Chikmagalur Coorg Arabica filter coffee"
       },
       {
         "name": "Mysore Sandalwood Soap & Oil",
@@ -3883,7 +5452,8 @@
         "trails": [
           "spice-tea",
           "global-exports",
-          "travel-gifts"
+          "travel-gifts",
+          "amazon-bestsellers"
         ],
         "description": "Crafted from sustainably managed Karnataka Santalum album heartwood oil, authentic Mysore sandalwood soaps, pure hydrosols, and hand-rolled agarbatti carry a creamy grounding woody perfume.",
         "buyingTip": "Purchase pure sandalwood oil and carved wood strictly from government-licensed Cauvery emporiums providing forestry clearance certificates.",
@@ -3898,7 +5468,9 @@
             "type": "Historic Bazaar",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Devaraja+Market+Mysuru+Karnataka+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Mysore Sandal soap GI sandalwood"
       },
       {
         "name": "Channapatna Lacquerware Toys",
@@ -3908,7 +5480,8 @@
         "priceRange": "₹280 – ₹3,500",
         "trails": [
           "travel-gifts",
-          "global-exports"
+          "global-exports",
+          "amazon-bestsellers"
         ],
         "description": "Candy-bright spinning tops, nesting dolls, and kitchenware lathe-turned from soft ivory-wood and coated solely in glossy natural shellac mixed with vegetable dyes like turmeric and indigo.",
         "buyingTip": "Rub a wooden toy briskly with your palm—genuine vegetable lac feels warm, silky, and non-tacky with subtle concentric lathe rings visible beneath the sheen.",
@@ -3923,7 +5496,9 @@
             "type": "Government Emporium",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cauvery+Handicrafts+Emporium+Mysuru+Karnataka+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Channapatna wooden toys GI"
       },
       {
         "name": "Bidriware Silver-Inlay Metalwork",
@@ -3947,7 +5522,9 @@
             "type": "Government Emporium",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cauvery+Handicrafts+Emporium+MG+Road+Bengaluru+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Byadagi Wrinkled Red Chili",
@@ -3958,7 +5535,8 @@
         "trails": [
           "spice-tea",
           "global-exports",
-          "travel-gifts"
+          "travel-gifts",
+          "amazon-bestsellers"
         ],
         "description": "Deep-crimson crinkled chilies celebrated for vivid ruby pigment and mellow smoky sweetness rather than scorching heat—the secret behind rich South Indian sambar and chutney colors.",
         "buyingTip": "Real Byadagi pods wrinkle deeply like raisins and crumble lightly with a sweet sun-dried aroma.",
@@ -3972,6 +5550,63 @@
             "name": "Byadagi Chili Yard (Haveri)",
             "type": "Spice Exchange",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Byadagi+Chilli+Market+Haveri+Karnataka+India"
+          }
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Byadagi whole red chili GI"
+      },
+      {
+        "name": "Ilkal Sarees & Kasuti Embroidery",
+        "category": "Textiles",
+        "giTagged": true,
+        "popularOnline": true,
+        "onlineQuery": "Ilkal GI cotton silk saree Kasuti embroidery",
+        "exportHighlight": "",
+        "priceRange": "₹1,600 – ₹12,000",
+        "trails": [
+          "silk-route",
+          "amazon-bestsellers"
+        ],
+        "description": "Boldly checked northern Karnataka cotton-silk weaves joined via the iconic looped tope-teni technique, accented with sacred geometric chikki-paras motifs in counted Kasuti cross-stitch.",
+        "buyingTip": "True Kasuti stitch has identical neat motif clarity on both faces of the fabric with zero tangled back knots.",
+        "places": [
+          {
+            "name": "Ilkal Handloom Bazaar (Bagalkot)",
+            "type": "Weaving Hub",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ilkal+Saree+Market+Bagalkot+Karnataka+India"
+          },
+          {
+            "name": "Cauvery Emporium (Bengaluru)",
+            "type": "Government Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cauvery+Handicrafts+Emporium+MG+Road+Bengaluru+India"
+          }
+        ]
+      },
+      {
+        "name": "Coorg Wild Honey & Dharwad Peda",
+        "category": "Spices & Food",
+        "giTagged": true,
+        "popularOnline": true,
+        "onlineQuery": "Coorg raw forest honey Dharwad GI peda",
+        "exportHighlight": "",
+        "priceRange": "₹280 – ₹880",
+        "trails": [
+          "spice-tea",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Dense aromatic multiflora wild honey gathered in Kodagu coffee forests alongside beloved GI-tagged caramelized dark-sugar milk pedas from Dharwad's century-old halwais.",
+        "buyingTip": "Buy sealed Coorg honey directly from Madikeri beekeeping cooperatives to avoid sugary syrups.",
+        "places": [
+          {
+            "name": "Madikeri Market (Coorg)",
+            "type": "Plantation Town Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Madikeri+Coffee+Market+Coorg+Karnataka+India"
+          },
+          {
+            "name": "Line Bazaar (Dharwad)",
+            "type": "Historic Sweet Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Dharwad+Peda+Market+Karnataka+India"
           }
         ]
       }
@@ -3994,7 +5629,10 @@
       "Swamimalai Chola bronzes & Thanjavur plates",
       "Nilgiri frost tea & Madurai Sungudi cotton",
       "Chettinad cotton & Athangudi floor tiles",
-      "Automobiles, leather footwear & electronics"
+      "Automobiles, leather footwear & electronics",
+      "Erode Turmeric (Erode Manjal — India's #2 turmeric hub)",
+      "Kodaikanal Malai Poondu (hill garlic) & Virudhunagar chilies",
+      "Kovilpatti Kadalai Mittai & Palani Panchamirtham"
     ],
     "exports": [
       {
@@ -4011,6 +5649,11 @@
         "item": "Finished Leather Shoes, Silk & Nilgiri Tea",
         "markets": "Germany, UK, Italy, Russia, Japan",
         "note": "Vellore-Ambur leather clusters and Ooty high-elevation teas ship worldwide."
+      },
+      {
+        "item": "GI Erode Turmeric (Erode Manjal)",
+        "markets": "Germany, Netherlands, Iran, Malaysia, Saudi Arabia",
+        "note": "Erode hosts India's second-largest turmeric exchange with high 2.5–3.9% curcumin rhizomes."
       }
     ],
     "craftHubs": [
@@ -4031,7 +5674,8 @@
         "priceRange": "₹12,000 – ₹1,80,000+",
         "trails": [
           "silk-route",
-          "global-exports"
+          "global-exports",
+          "amazon-bestsellers"
         ],
         "description": "Heavy regal mulberry silk sarees woven on three-shuttle pit looms with pure silver-core gold zari depicting temple towers, rudraksha beads, peacocks, and mythical yalis.",
         "buyingTip": "Inspect the korvai join where the contrast border meets the body—authentic Kanjivaram interlocks both threads seamlessly; verify GI tag and Silk Mark.",
@@ -4046,7 +5690,9 @@
             "type": "Government Emporium",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Co-optex+Handloom+Showroom+Egmore+Chennai+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Kanchipuram silk saree GI"
       },
       {
         "name": "Swamimalai Chola Bronzes",
@@ -4070,7 +5716,9 @@
             "type": "Government Emporium",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Poompuhar+Emporium+Anna+Salai+Chennai+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Thanjavur Art Plates",
@@ -4094,7 +5742,9 @@
             "type": "Historic Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=South+Main+Street+Thanjavur+Tamil+Nadu+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Madurai Sungudi Tie-Dye Cotton",
@@ -4119,7 +5769,9 @@
             "type": "Government Emporium",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Co-optex+Showroom+Madurai+Tamil+Nadu+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Nilgiri Frost Tea & Brass Filter Sets",
@@ -4130,7 +5782,8 @@
         "trails": [
           "spice-tea",
           "global-exports",
-          "travel-gifts"
+          "travel-gifts",
+          "amazon-bestsellers"
         ],
         "description": "High-altitude Ooty and Coonoor orthodox teas prized for bright citrus-eucalyptus briskness and zero bitterness—wonderful iced or paired with a traditional Kumbakonam degree coffee filter.",
         "buyingTip": "Ask specifically for winter 'frost tea' leaves harvested between December and February for the most perfumed, delicate Nilgiri cup.",
@@ -4145,7 +5798,9 @@
             "type": "Historic Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mylapore+Tank+Market+Chennai+Tamil+Nadu+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Nilgiri frost tea South Indian brass coffee filter"
       },
       {
         "name": "Chettinad Cotton & Athangudi Tiles",
@@ -4168,6 +5823,114 @@
             "name": "Athangudi Tile Factory Road",
             "type": "Craft Village",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Athangudi+Tiles+Village+Sivaganga+Tamil+Nadu+India"
+          }
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
+      },
+      {
+        "name": "Erode Turmeric (Erode Manjal)",
+        "category": "Spices & Food",
+        "giTagged": true,
+        "popularOnline": true,
+        "onlineQuery": "Erode GI turmeric powder manjal curcumin",
+        "exportHighlight": "India's #2 Turmeric Hub — EU, Middle East & Asia",
+        "priceRange": "₹220 – ₹580 / 500g",
+        "trails": [
+          "spice-tea",
+          "global-exports",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Awarded its official GI tag in 2019, golden-yellow Erode Manjal (2.5–3.9% curcumin) covers over 30% of Tamil Nadu's turmeric acreage. Renowned for vibrant color, clean earthy aroma, and low moisture resistance to pests, Erode operates India's second-largest turmeric market after Nizamabad.",
+        "buyingTip": "Buy unpolished whole Erode fingers or certified single-origin powder with bright golden-amber hue rather than dyed bright-yellow commercial blends.",
+        "places": [
+          {
+            "name": "Erode Turmeric Market Yard (Perundurai Road)",
+            "type": "Major Spice Exchange",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Erode+Turmeric+Market+Yard+Tamil+Nadu+India"
+          },
+          {
+            "name": "Koyambedu Wholesale Spice Market (Chennai)",
+            "type": "Wholesale Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Koyambedu+Wholesale+Market+Chennai+India"
+          }
+        ]
+      },
+      {
+        "name": "Kovilpatti Kadalai Mittai",
+        "category": "Spices & Food",
+        "giTagged": true,
+        "popularOnline": true,
+        "onlineQuery": "Kovilpatti GI kadalai mittai peanut chikki",
+        "exportHighlight": "",
+        "priceRange": "₹160 – ₹450 / box",
+        "trails": [
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "A crunchy GI-tagged southern Tamil Nadu peanut-and-organic-jaggery brittle crafted using naturally sweet Thamirabarani river water and lightly roasted groundnuts.",
+        "buyingTip": "Authentic Kovilpatti mittai snaps cleanly with glossy caramelized jaggery and zero bitter burnt peanuts.",
+        "places": [
+          {
+            "name": "Kovilpatti Main Bazaar",
+            "type": "Heritage Sweet Town",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kovilpatti+Kadalai+Mittai+Market+Thoothukudi+India"
+          }
+        ]
+      },
+      {
+        "name": "Kodaikanal Malai Poondu & Palani Panchamirtham",
+        "category": "Spices & Food",
+        "giTagged": true,
+        "popularOnline": true,
+        "onlineQuery": "Kodaikanal malai poondu hill garlic Palani panchamirtham",
+        "exportHighlight": "",
+        "priceRange": "₹260 – ₹780",
+        "trails": [
+          "spice-tea",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Potent purple-skinned GI-tagged Kodaikanal hill garlic revered for medicinal oil density and long shelf life, alongside iconic GI-tagged five-nectar Palani temple panchamirtham.",
+        "buyingTip": "True Malai Poondu cloves are compact, creamy-firm, and intensely aromatic compared to large bland plains garlic.",
+        "places": [
+          {
+            "name": "Kodaikanal Anna Salai Market",
+            "type": "Hill Station Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Anna+Salai+Market+Kodaikanal+Tamil+Nadu+India"
+          },
+          {
+            "name": "Palani Temple Road Stores",
+            "type": "Heritage Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Palani+Murugan+Temple+Market+Tamil+Nadu+India"
+          }
+        ]
+      },
+      {
+        "name": "Nagercoil Temple Jewelry & Madurai Malli",
+        "category": "Jewelry",
+        "giTagged": true,
+        "popularOnline": true,
+        "onlineQuery": "Nagercoil temple jewelry Kemp stone necklace",
+        "exportHighlight": "Diaspora Bridal Export — USA, UK & Singapore",
+        "priceRange": "₹1,400 – ₹35,000",
+        "trails": [
+          "metal-stone",
+          "amazon-bestsellers"
+        ],
+        "description": "Hand-set red and emerald kemp-stone classical Bharatanatyam jewelry forged by Vadasery goldsmiths in Nagercoil—evoking Chola sculpture alongside fragrant GI Madurai jasmine garlands.",
+        "buyingTip": "Original Vadasery temple pieces feature thick hand-bezel silver-gilt backs rather than glued foil stones.",
+        "places": [
+          {
+            "name": "Vadasery Jewelry Lane (Nagercoil)",
+            "type": "Artisan Quarter",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Vadasery+Temple+Jewellery+Nagercoil+Tamil+Nadu+India"
+          },
+          {
+            "name": "Mattuthavani Flower Market (Madurai)",
+            "type": "Historic Jasmine Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mattuthavani+Flower+Market+Madurai+India"
           }
         ]
       }
@@ -4224,7 +5987,8 @@
         "priceRange": "₹220 – ₹1,800",
         "trails": [
           "global-exports",
-          "travel-gifts"
+          "travel-gifts",
+          "amazon-bestsellers"
         ],
         "description": "Recycled cotton-rag notebooks, pressed-flower lampshades, block-printed journals, and marbled art sheets crafted sustainably with deckled edges and tactile organic grain.",
         "buyingTip": "Select acid-free cotton-rag sheets with natural deckle edges for watercolor painting, calligraphy, or bespoke wedding stationery.",
@@ -4239,7 +6003,9 @@
             "type": "Craft Complex",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Auroville+Visitors+Centre+Puducherry+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Auroville handmade cotton paper journal"
       },
       {
         "name": "Studio Pottery & Glazed Stoneware",
@@ -4263,7 +6029,9 @@
             "type": "Boutique Quarter",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=White+Town+Puducherry+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Botanical Incense & Essential Oils",
@@ -4274,7 +6042,8 @@
         "trails": [
           "spice-tea",
           "global-exports",
-          "travel-gifts"
+          "travel-gifts",
+          "amazon-bestsellers"
         ],
         "description": "Clean-burning hand-rolled incense sticks and botanical massage oils infused with lemongrass, vetiver, frangipani, frankincense, and sandalwood—completely free from charcoal toxins.",
         "buyingTip": "Smell unlit sticks for soft natural resin and flower oils; sharp synthetic perfume notes usually indicate dipped artificial fragrances.",
@@ -4289,7 +6058,9 @@
             "type": "Town Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mission+Street+Market+Puducherry+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Maroma Auroville natural incense"
       },
       {
         "name": "Villupuram-Border Terracotta & Organic Chocolate",
@@ -4314,6 +6085,31 @@
             "type": "Central Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Goubert+Market+Puducherry+India"
           }
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
+      },
+      {
+        "name": "White Town Block-Printed Linens & Coffee",
+        "category": "Textiles",
+        "giTagged": false,
+        "popularOnline": true,
+        "onlineQuery": "Auroville handmade cotton table runner linen",
+        "exportHighlight": "",
+        "priceRange": "₹480 – ₹2,800",
+        "trails": [
+          "block-dye",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Minimalist hand-blocked cotton table runners, napkins, and breezy resort tunics crafted by sustainable Pondicherry ateliers pairing natural dyes with modern coastal geometry.",
+        "buyingTip": "Look for unbleached organic cotton weave textures and natural azo-free dye stamps.",
+        "places": [
+          {
+            "name": "White Town Design Boutiques",
+            "type": "Boutique Quarter",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=White+Town+Puducherry+India"
+          }
         ]
       }
     ]
@@ -4335,7 +6131,9 @@
       "Kasavu & Balaramapuram handloom cottons",
       "Aranmula Kannadi mirrors & coir products",
       "Natural rubber, cashews & Marayoor jaggery",
-      "Wayanad Robusta coffee & Ayurvedic oils"
+      "Wayanad Robusta coffee & Ayurvedic oils",
+      "Alleppey finger turmeric (5%+ curcumin) & Alleppey green cardamom",
+      "Nendran banana chips & Palakka heritage jewelry"
     ],
     "exports": [
       {
@@ -4352,6 +6150,11 @@
         "item": "Marine Seafood, Cashews & Ayurvedic Products",
         "markets": "Japan, USA, EU, Middle East",
         "note": "Global demand for classical Kerala Ayurvedic formulations continues rapid growth."
+      },
+      {
+        "item": "Alleppey Green Cardamom & High-Curcumin Turmeric",
+        "markets": "Middle East, USA, EU, Japan",
+        "note": "Alleppey finger turmeric is globally coveted for deep orange-gold curcumin grades (5%+)."
       }
     ],
     "craftHubs": [
@@ -4372,7 +6175,8 @@
         "trails": [
           "spice-tea",
           "global-exports",
-          "travel-gifts"
+          "travel-gifts",
+          "amazon-bestsellers"
         ],
         "description": "Sun-cured vine-ripened peppercorns grown along Kerala's historic Spice Coast, prized worldwide for plump berries brimming with bright citrus, pine, and warm complex heat—plus Idukki green cardamom.",
         "buyingTip": "Choose dense dark-brown Tellicherry Extra Bold (TGSEB) peppercorns that feel oily-rich when crushed; avoid dusty pale-grey hollow husks.",
@@ -4387,7 +6191,9 @@
             "type": "Plantation Town Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kumily+Spice+Market+Thekkady+Kerala+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Tellicherry extra bold black pepper GI"
       },
       {
         "name": "Kasavu & Balaramapuram Handlooms",
@@ -4396,7 +6202,8 @@
         "exportHighlight": "Heritage Cotton Export — Gulf & Global Diaspora",
         "priceRange": "₹1,200 – ₹12,000",
         "trails": [
-          "travel-gifts"
+          "travel-gifts",
+          "amazon-bestsellers"
         ],
         "description": "Unbleached ivory-cream handspun cotton sarees, mundus, and table runners framed by gleaming gold-kasavu borders—embodying Kerala's understated tropical elegance.",
         "buyingTip": "Authentic handloom Kasavu reveals slightly uneven warp slubs and softer breathable borders, unlike stiff crisp powerloom cloth.",
@@ -4411,7 +6218,9 @@
             "type": "Government Emporium",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kairali+Handicrafts+Emporium+MG+Road+Kochi+Kerala+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Kerala kasavu cotton saree GI"
       },
       {
         "name": "Aranmula Kannadi Metal Mirror",
@@ -4435,7 +6244,9 @@
             "type": "Government Emporium",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=SMSM+Institute+Handicrafts+Emporium+Thiruvananthapuram+Kerala+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Wayanad Robusta Coffee & Marayoor Jaggery",
@@ -4446,7 +6257,8 @@
         "trails": [
           "spice-tea",
           "global-exports",
-          "travel-gifts"
+          "travel-gifts",
+          "amazon-bestsellers"
         ],
         "description": "Full-bodied, silky-crema GI Wayanad Robusta beans prized by European espresso roasters—paired with mineral-rich handcrafted GI Marayoor sugarcane jaggery free of chemical bleaches.",
         "buyingTip": "Authentic Marayoor jaggery glows deep chocolate-gold and tastes gently caramel-sweet without salty harshness.",
@@ -4461,7 +6273,9 @@
             "type": "Growers' Cooperative",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Marayoor+Jaggery+Market+Idukki+Kerala+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Wayanad Robusta coffee Marayoor jaggery GI"
       },
       {
         "name": "Ayurvedic Herbal Oils & Coir Mats",
@@ -4471,7 +6285,8 @@
         "priceRange": "₹250 – ₹2,400",
         "trails": [
           "global-exports",
-          "travel-gifts"
+          "travel-gifts",
+          "amazon-bestsellers"
         ],
         "description": "Time-honored Kerala wellness staples including kumkumadi saffron elixirs, cold-pressed virgin coconut oil, and vetiver bath scrubs—plus sustainable woven coir mats from Alappuzha.",
         "buyingTip": "Choose certified GMP-licensed classical pharmacies (such as Arya Vaidya Sala) that disclose full botanical ingredient lists and batch dates.",
@@ -4485,6 +6300,59 @@
             "name": "Alappuzha Coir Emporium",
             "type": "Government Coir Store",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Alappuzha+Coir+Board+Showroom+Kerala+India"
+          }
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Kerala kumkumadi oil virgin coconut oil"
+      },
+      {
+        "name": "Alleppey Green Cardamom & Finger Turmeric",
+        "category": "Spices & Food",
+        "giTagged": true,
+        "popularOnline": true,
+        "onlineQuery": "Alleppey green cardamom bold Alleppey finger turmeric",
+        "exportHighlight": "World-Class Spice Export — Gulf, USA & EU",
+        "priceRange": "₹320 – ₹1,450",
+        "trails": [
+          "spice-tea",
+          "global-exports",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "GI-tagged Idukki/Alleppey green cardamom pods bursting with sweet eucalyptus perfume, paired with globally renowned deep-orange Alleppey finger turmeric prized for 5%+ curcumin richness.",
+        "buyingTip": "Choose plump 8mm+ bright-green cardamom pods that spring back when pinched rather than pale brittle bleached pods.",
+        "places": [
+          {
+            "name": "Vandanmedu Cardamom Auction (Idukki)",
+            "type": "Spice Auction",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Vandanmedu+Cardamom+Market+Idukki+Kerala+India"
+          },
+          {
+            "name": "Jew Town Spice Warehouses (Kochi)",
+            "type": "Historic Spice Port",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Jew+Town+Spice+Market+Mattancherry+Kochi+Kerala+India"
+          }
+        ]
+      },
+      {
+        "name": "Kerala Nendran Banana & Jackfruit Chips",
+        "category": "Spices & Food",
+        "giTagged": false,
+        "popularOnline": true,
+        "onlineQuery": "Kerala Nendran banana chips pure coconut oil",
+        "exportHighlight": "Snack Export — Gulf, UK & USA",
+        "priceRange": "₹180 – ₹480 / 400g",
+        "trails": [
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Paper-thin savory slices of heirloom Nendran plantains and sweet ripe jackfruit crisped golden solely in pure cold-pressed coconut oil with a whisper of turmeric and sea salt.",
+        "buyingTip": "Check the ingredient label strictly for pure coconut oil (never palmolein oil) and crisp dry golden chips with zero greasy residue.",
+        "places": [
+          {
+            "name": "Chalai Bazaar (Thiruvananthapuram)",
+            "type": "Historic Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Chalai+Bazaar+Thiruvananthapuram+Kerala+India"
           }
         ]
       }
@@ -4542,7 +6410,8 @@
         "priceRange": "₹320 – ₹880 / bottle",
         "trails": [
           "global-exports",
-          "travel-gifts"
+          "travel-gifts",
+          "amazon-bestsellers"
         ],
         "description": "Cold-pressed from fresh wholly organic coral-island coconut milk without chemical refining or heat, yielding a crystal-clear sweet-scented oil prized for culinary dressings, hair masks, and natural skincare.",
         "buyingTip": "Pure unrefined oil solidifies snow-white below 24°C and melts instantaneously in warm palms with a clean fresh-coconut scent.",
@@ -4557,7 +6426,9 @@
             "type": "Island Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Agatti+Island+Market+Lakshadweep+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Lakshadweep organic virgin coconut oil"
       },
       {
         "name": "Masmin (Smoked Tuna Flakes)",
@@ -4568,7 +6439,8 @@
         "trails": [
           "spice-tea",
           "global-exports",
-          "travel-gifts"
+          "travel-gifts",
+          "amazon-bestsellers"
         ],
         "description": "Similar in umami depth to Japanese katsuobushi, Lakshadweep's sustainably pole-caught skipjack tuna is steamed in seawater, smoked over coconut husks, and sun-cured into aromatic savory fillets for island curries.",
         "buyingTip": "Pick firm, dry dark-amber vacuum-sealed fillets from cooperative counters—keep dry and crumble sparingly into broths, stir-fries, and coconut chutneys.",
@@ -4583,7 +6455,9 @@
             "type": "Local Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kavaratti+Jetty+Market+Lakshadweep+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Lakshadweep masmin smoked tuna"
       },
       {
         "name": "Island Coconut-Husk Coir & Tortoise-Free Crafts",
@@ -4607,7 +6481,9 @@
             "type": "Island Emporium",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kavaratti+Marine+Museum+Lakshadweep+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Coconut Palm Vinegar & Neera Jaggery",
@@ -4632,7 +6508,9 @@
             "type": "Local Cooperative",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kavaratti+Lakshadweep+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       }
     ]
   },
@@ -4702,7 +6580,9 @@
             "type": "Central Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Aberdeen+Bazaar+Port+Blair+Andaman+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Island Cloves, Nutmeg & Cinnamon",
@@ -4712,7 +6592,8 @@
         "priceRange": "₹240 – ₹850",
         "trails": [
           "spice-tea",
-          "travel-gifts"
+          "travel-gifts",
+          "amazon-bestsellers"
         ],
         "description": "Sun-grown in volcanic soils along South Andaman plantations, aromatic whole cloves, wild crimson mace blades, and thick sweet cinnamon quills burst with intense island essential oils.",
         "buyingTip": "Pinch a single clove bud lightly—fresh island cloves ooze a tiny visible speck of fragrant oil onto your fingernail.",
@@ -4727,7 +6608,9 @@
             "type": "Island Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Havelock+Island+Market+Andaman+and+Nicobar+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Andaman whole cloves nutmeg cinnamon"
       },
       {
         "name": "Cold-Pressed Virgin Coconut Oil",
@@ -4751,7 +6634,9 @@
             "type": "Island Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Neil+Island+Market+Andaman+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Nicobari Pandanus Woven Mats",
@@ -4775,7 +6660,9 @@
             "type": "Local Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bathu+Basti+Market+Port+Blair+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       }
     ]
   },
@@ -4796,7 +6683,9 @@
       "Temi Estate organic orthodox tea",
       "Dalle Khursani fiery cherry chilies",
       "Lepcha backstrap weaves & thangka scrolls",
-      "Organic ginger, turmeric & mandarin oranges"
+      "Organic ginger, turmeric & mandarin oranges",
+      "High-altitude Sea Buckthorn berries (North Sikkim)",
+      "Traditional Yak Churpi cheese"
     ],
     "exports": [
       {
@@ -4832,7 +6721,8 @@
         "trails": [
           "spice-tea",
           "global-exports",
-          "travel-gifts"
+          "travel-gifts",
+          "amazon-bestsellers"
         ],
         "description": "Harvested from Sikkim's sole historic estate cascading down cloud-kissed slopes near Namchi, 100% certified organic Temi tea offers crisp golden-amber cups with spring blossom and sweet peach notes.",
         "buyingTip": "Look for authentic silver-foil tins labeled 'Temi Tea Estate — Government of Sikkim' and choose first-flush leaves for delicate floral aroma.",
@@ -4847,7 +6737,9 @@
             "type": "Town Promenade",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=MG+Marg+Gangtok+Sikkim+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Temi organic Sikkim tea"
       },
       {
         "name": "Dalle Khursani & Large Cardamom",
@@ -4858,7 +6750,8 @@
         "trails": [
           "spice-tea",
           "global-exports",
-          "travel-gifts"
+          "travel-gifts",
+          "amazon-bestsellers"
         ],
         "description": "Round cherry-red GI Dalle chilies packing intense fruity heat alongside smoky, camphor-sweet Himalayan large cardamom pods (badi elaichi) grown organically beneath alpine alder shade trees.",
         "buyingTip": "Pick small-batch glass jars from Gangtok's organic stalls showing visible whole round chilies, and plump unbroken dark-brown cardamom pods.",
@@ -4873,7 +6766,9 @@
             "type": "Produce Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sikkim+Organic+Market+Gangtok+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Sikkim dalle khursani pickle large cardamom"
       },
       {
         "name": "Lepcha Weaves & Thangka Scrolls",
@@ -4897,7 +6792,9 @@
             "type": "Town Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Central+Park+Market+Namchi+Sikkim+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Sikkimese Hand-Knotted Carpets",
@@ -4921,6 +6818,58 @@
             "type": "Mountain Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pelling+Market+West+Sikkim+India"
           }
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
+      },
+      {
+        "name": "North Sikkim Sea Buckthorn Berry Tea & Pulp",
+        "category": "Beauty & Wellness",
+        "giTagged": false,
+        "popularOnline": true,
+        "onlineQuery": "Sikkim Himalayan sea buckthorn herbal tea berry pulp",
+        "exportHighlight": "",
+        "priceRange": "₹320 – ₹980",
+        "trails": [
+          "spice-tea",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Wild high-altitude sea buckthorn grows naturally across North Sikkim's Lachung and Lachen valleys above 2,700 m, harvested into bright citrusy vitamin-C herbal teas and small-batch organic berry pulps.",
+        "buyingTip": "Look for organic cooperative tea infusions combining dried sea buckthorn leaves and berries without artificial citrus flavorings.",
+        "places": [
+          {
+            "name": "Sikkim Organic Market (Gangtok)",
+            "type": "Produce Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sikkim+Organic+Market+Gangtok+India"
+          },
+          {
+            "name": "Lachung Village Stalls",
+            "type": "Mountain Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lachung+Market+North+Sikkim+India"
+          }
+        ]
+      },
+      {
+        "name": "Sikkim Hard Churpi (Smoked Yak Cheese)",
+        "category": "Spices & Food",
+        "giTagged": false,
+        "popularOnline": true,
+        "onlineQuery": "Himalayan hard churpi yak cheese snack",
+        "exportHighlight": "",
+        "priceRange": "₹260 – ₹680",
+        "trails": [
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Traditional sun- and smoke-cured protein-rich yak-milk cheese cubes crafted across Sikkim's alpine pastures—a savory long-lasting chew loved by trekkers and travelers.",
+        "buyingTip": "Pick dry creamy-ivory cubes packed cleanly in breathable kraft pouches from Gangtok's Lal Bazaar.",
+        "places": [
+          {
+            "name": "Lal Bazaar (Gangtok)",
+            "type": "Local Farmers' Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lal+Bazaar+Gangtok+Sikkim+India"
+          }
         ]
       }
     ]
@@ -4942,7 +6891,10 @@
       "Monpa sukso bark paper & woollen carpets",
       "Organic kiwi, oranges, large cardamom & ginger",
       "Smoked bamboo & cane basketry",
-      "Yak cheese (churpi) & forest honey"
+      "Yak cheese (churpi) & forest honey",
+      "Tawang wild Sea Buckthorn berries",
+      "Singpho Phalap bamboo-smoked tea",
+      "Idu Mishmi weaves & Wakro oranges"
     ],
     "exports": [
       {
@@ -4992,7 +6944,9 @@
             "type": "Tribal Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hapoli+Market+Ziro+Arunachal+Pradesh+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Monpa Handmade Paper & Carpets",
@@ -5017,7 +6971,9 @@
             "type": "Craft Cooperative",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bomdila+Craft+Centre+Arunachal+Pradesh+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Cane & Bamboo Basketry",
@@ -5041,7 +6997,9 @@
             "type": "Craft Centre",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pasighat+Main+Market+Arunachal+Pradesh+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Ziro Organic Kiwi Preserves & Yak Churpi",
@@ -5065,6 +7023,57 @@
             "name": "Dirang Market (West Kameng)",
             "type": "Mountain Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Dirang+Market+Arunachal+Pradesh+India"
+          }
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
+      },
+      {
+        "name": "Tawang Sea Buckthorn & Singpho Phalap Tea",
+        "category": "Tea & Coffee",
+        "giTagged": false,
+        "popularOnline": true,
+        "onlineQuery": "Singpho phalap smoked bamboo tea Arunachal sea buckthorn",
+        "exportHighlight": "",
+        "priceRange": "₹350 – ₹1,200",
+        "trails": [
+          "spice-tea",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Two remarkable alpine finds: wild sea buckthorn berries thriving in Tawang's high valleys (2,500–4,000 m), alongside historic smoky bamboo-tube-fermented Singpho Phalap tea—India's oldest indigenous tea heritage.",
+        "buyingTip": "Authentic Phalap comes compressed inside charred bamboo cylinders carrying gentle campfire sweetness and zero bitterness.",
+        "places": [
+          {
+            "name": "Tawang Old Market",
+            "type": "Mountain Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Old+Market+Tawang+Arunachal+Pradesh+India"
+          },
+          {
+            "name": "Namsai / Margherita Tea Belt",
+            "type": "Indigenous Tea Cluster",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Namsai+Market+Arunachal+Pradesh+India"
+          }
+        ]
+      },
+      {
+        "name": "Idu Mishmi Textiles & Wakro Oranges",
+        "category": "Textiles",
+        "giTagged": true,
+        "popularOnline": false,
+        "onlineQuery": "",
+        "exportHighlight": "",
+        "priceRange": "₹1,800 – ₹12,500",
+        "trails": [
+          "travel-gifts"
+        ],
+        "description": "Iconic GI-tagged handwoven cotton coats and shoulder bags displaying crisp diamond lattices in crimson, indigo, and saffron created by Idu Mishmi women of Dibang Valley.",
+        "buyingTip": "Buy directly from registered Roing cooperative craft centers to honor authentic heritage motifs.",
+        "places": [
+          {
+            "name": "Roing Craft Centre (Lower Dibang Valley)",
+            "type": "Craft Cooperative",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Roing+Main+Market+Arunachal+Pradesh+India"
           }
         ]
       }
@@ -5123,7 +7132,8 @@
         "priceRange": "₹3,500 – ₹95,000+",
         "trails": [
           "silk-route",
-          "global-exports"
+          "global-exports",
+          "amazon-bestsellers"
         ],
         "description": "Woven exclusively in Assam, Muga is the world's only naturally shimmering golden silk—paired with warm, cruelty-free Eri 'peace silk' spun into breathable shawls and contemporary jackets.",
         "buyingTip": "Visit Sualkuchi's weaving lanes or Pragjyotika Emporium and check official Muga GI & Silk Mark labels; real Muga radiates antique gold gleam, never brassy yellow dye.",
@@ -5138,7 +7148,9 @@
             "type": "Government Emporium",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pragjyotika+Assam+Emporium+Ambari+Guwahati+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Assam Muga Eri silk stole GI"
       },
       {
         "name": "Assam Orthodox & Second Flush Tea",
@@ -5149,7 +7161,8 @@
         "trails": [
           "spice-tea",
           "global-exports",
-          "travel-gifts"
+          "travel-gifts",
+          "amazon-bestsellers"
         ],
         "description": "Single-estate teas from the Brahmaputra valley renowned for full-bodied brisk amber infusions brimming with sweet malty notes, honeyed golden tips, and rich breakfast depth.",
         "buyingTip": "Choose 'tippy' whole-leaf Orthodox TGFOP or FTGFOP grades for sipping plain; fine CTC granules shine in spiced chai with milk.",
@@ -5164,7 +7177,9 @@
             "type": "Tea Town",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Jorhat+Tea+Market+Assam+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Assam orthodox second flush tea GI"
       },
       {
         "name": "Sarthebari Bell Metal (Xorai & Bati)",
@@ -5188,7 +7203,9 @@
             "type": "Regional Craft Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=NEDFi+Haat+Ambari+Guwahati+Assam+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Jaapi Bamboo Hats & Assamese Gamosa",
@@ -5212,7 +7229,9 @@
             "type": "Historic Bazaar",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Fancy+Bazaar+Guwahati+Assam+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Joha Aromatic Rice & Kaji Nemu",
@@ -5222,7 +7241,8 @@
         "priceRange": "₹220 – ₹560",
         "trails": [
           "spice-tea",
-          "travel-gifts"
+          "travel-gifts",
+          "amazon-bestsellers"
         ],
         "description": "Fragrant non-sticky GI winter rice prized for delicate buttered-popcorn aroma alongside Assam's elongated seedless Kaji Nemu lemon brimming with intensely perfumed zest.",
         "buyingTip": "Buy sealed Joha rice packs from Guwahati organic stores and try dehydrated Kaji Nemu peel powder for easy travel packing.",
@@ -5236,6 +7256,55 @@
             "name": "Uzan Bazaar Market",
             "type": "Historic Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Uzan+Bazaar+Guwahati+Assam+India"
+          }
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Assam Joha aromatic rice GI"
+      },
+      {
+        "name": "Karbi Anglong Organic Ginger & Tezpur Litchi",
+        "category": "Spices & Food",
+        "giTagged": true,
+        "popularOnline": true,
+        "onlineQuery": "Karbi Anglong organic ginger powder Assam GI",
+        "exportHighlight": "Organic Spice Export — EU & Middle East",
+        "priceRange": "₹220 – ₹580",
+        "trails": [
+          "spice-tea",
+          "global-exports",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Intensely pungent low-fiber GI Karbi Anglong ginger (Nadia variety) dried and stone-milled into fragrant golden powder bursting with warming essential oils.",
+        "buyingTip": "Choose single-origin cooperative dry ginger powder labeled organic Nadia/Karbi Anglong rather than bland bleached flakes.",
+        "places": [
+          {
+            "name": "Diphu Organic Market (Karbi Anglong)",
+            "type": "Growers' Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Diphu+Main+Market+Karbi+Anglong+Assam+India"
+          }
+        ]
+      },
+      {
+        "name": "Majuli Bamboo Masks & Assamese Jewelry",
+        "category": "Handicrafts",
+        "giTagged": true,
+        "popularOnline": true,
+        "onlineQuery": "Majuli clay bamboo mask Assam Assamese gohona",
+        "exportHighlight": "",
+        "priceRange": "₹650 – ₹6,500",
+        "trails": [
+          "metal-stone",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Expressive GI-tagged theatrical masks handcrafted by monks of Majuli island's Samaguri Satra from split bamboo, river clay, and natural vegetable pigments.",
+        "buyingTip": "Purchase directly from Samaguri Satra artisans on Majuli or NEDFi Haat in Guwahati for authentic miniature display masks.",
+        "places": [
+          {
+            "name": "Samaguri Satra Mask Workshops (Majuli)",
+            "type": "Monastic Craft Atelier",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Samaguri+Satra+Majuli+Assam+India"
           }
         ]
       }
@@ -5308,7 +7377,9 @@
             "type": "Heritage Craft Village",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kisama+Heritage+Village+Kohima+Nagaland+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Naga Mircha (Bhut Jolokia)",
@@ -5319,7 +7390,8 @@
         "trails": [
           "spice-tea",
           "global-exports",
-          "travel-gifts"
+          "travel-gifts",
+          "amazon-bestsellers"
         ],
         "description": "One of the world's fiercest heirloom chilies, grown in Nagaland's misty hills and prized for smoky citrus-sweet aroma underneath its legendary heat. Sold smoked whole, powdered, or pickled.",
         "buyingTip": "Buy whole sun- or smoke-dried pods in airtight pouches; a single tiny flake transforms an entire stew or chutney.",
@@ -5334,7 +7406,9 @@
             "type": "Produce Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Super+Market+Kohima+Nagaland+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Naga Mircha bhut jolokia dried GI"
       },
       {
         "name": "Carnelian & Glass Tribal Necklaces",
@@ -5358,7 +7432,9 @@
             "type": "Heritage Village",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Khonoma+Village+Kohima+Nagaland+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Nagaland Highland Arabica & Tree Tomato",
@@ -5383,6 +7459,31 @@
             "name": "Mokokchung Main Market",
             "type": "Local Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Main+Market+Mokokchung+Nagaland+India"
+          }
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
+      },
+      {
+        "name": "Axone (Fermented Soybean) & Smoked Bamboo Shoot",
+        "category": "Spices & Food",
+        "giTagged": false,
+        "popularOnline": true,
+        "onlineQuery": "Nagaland axone fermented soybean smoked bamboo shoot",
+        "exportHighlight": "",
+        "priceRange": "₹220 – ₹540",
+        "trails": [
+          "spice-tea",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Essential umami building blocks of Naga kitchens: deeply savory leaf-wrapped fermented soybeans (axone) and tangy fermented bamboo shoots sold dried or pickled in airtight jars.",
+        "buyingTip": "For air travel, choose vacuum-sealed dry axone cakes or leakproof glass-jarred bamboo shoot pickles.",
+        "places": [
+          {
+            "name": "Super Market (Kohima)",
+            "type": "Produce Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Super+Market+Kohima+Nagaland+India"
           }
         ]
       }
@@ -5441,7 +7542,8 @@
         "trails": [
           "spice-tea",
           "global-exports",
-          "travel-gifts"
+          "travel-gifts",
+          "amazon-bestsellers"
         ],
         "description": "Cultivated organically across the Jaintia Hills, Lakadong is treasured worldwide for its extraordinary 7–12% curcumin content—glowing deep saffron-orange with a vivid peppery floral aroma.",
         "buyingTip": "Look for authentic lab-tested jars stating curcumin percentage and West Jaintia Hills origin; store out of direct sunlight to protect pigment.",
@@ -5456,7 +7558,9 @@
             "type": "Central Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Police+Bazaar+Shillong+Meghalaya+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Lakadong GI organic turmeric 7% curcumin"
       },
       {
         "name": "Khasi Ryndia Peace Silk",
@@ -5482,7 +7586,9 @@
             "type": "Government Emporium",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Meghalaya+Handloom+Emporium+Police+Bazaar+Shillong+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Wild Khasi Forest Honey & Cane Craft",
@@ -5507,7 +7613,9 @@
             "type": "Regional Emporium",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Purbashree+Emporium+Police+Bazaar+Shillong+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Garo Dakmanda Handloom & Cinnamon",
@@ -5530,6 +7638,31 @@
             "name": "Laitumkhrah Craft Shops (Shillong)",
             "type": "Boutique Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Laitumkhrah+Market+Shillong+Meghalaya+India"
+          }
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
+      },
+      {
+        "name": "Khasi Mandarin & Sohiong Berry Preserves",
+        "category": "Spices & Food",
+        "giTagged": true,
+        "popularOnline": true,
+        "onlineQuery": "Meghalaya sohiong berry preserve Khasi mandarin",
+        "exportHighlight": "",
+        "priceRange": "₹240 – ₹620",
+        "trails": [
+          "spice-tea",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Sweet bright GI Khasi mandarin marmalades alongside deep-violet astringent Sohiong wild cherry jams and cordials unique to Shillong's cloud hills.",
+        "buyingTip": "Select small-batch organic cooperative glass jars from Police Bazaar or Iewduh stalls.",
+        "places": [
+          {
+            "name": "Iewduh (Bara Bazaar, Shillong)",
+            "type": "Historic Tribal Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Iewduh+Bara+Bazaar+Shillong+Meghalaya+India"
           }
         ]
       }
@@ -5588,7 +7721,8 @@
         "trails": [
           "metal-stone",
           "global-exports",
-          "travel-gifts"
+          "travel-gifts",
+          "amazon-bestsellers"
         ],
         "description": "Hand-molded without a potter's wheel by Tangkhul Naga artisans from black serpentinite rock and clay, rubbed with local leaves over open fires to yield matte charcoal teapots and platters.",
         "buyingTip": "Authentic Longpi pieces have subtle organic hand-beaten contours and tightly wrapped cane handles that insulate heat cleanly for serving tea.",
@@ -5603,7 +7737,9 @@
             "type": "Craft Village",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Longpi+Black+Pottery+Village+Ukhrul+Manipur+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Longpi black pottery kettle mug Manipur"
       },
       {
         "name": "Chak-Hao Aromatic Black Rice",
@@ -5614,7 +7750,8 @@
         "trails": [
           "spice-tea",
           "global-exports",
-          "travel-gifts"
+          "travel-gifts",
+          "amazon-bestsellers"
         ],
         "description": "A prized heirloom glutinous rice glowing deep indigo-violet when cooked, rich in anthocyanins and a nutty floral fragrance traditionally prepared into festive kheer puddings.",
         "buyingTip": "Real Chak-Hao grains are deep ebony-purple outside with a white starchy heart inside and release a subtle toasted-nut scent during simmering.",
@@ -5629,7 +7766,9 @@
             "type": "Commercial Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Paona+Bazaar+Imphal+Manipur+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Manipur Chak Hao black rice GI"
       },
       {
         "name": "Shaphee Lanphee & Wangkhei Phee",
@@ -5653,7 +7792,9 @@
             "type": "Women's Cooperative Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ima+Keithel+Imphal+Manipur+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Kouna Water-Reed Baskets & Hathei Chili",
@@ -5678,6 +7819,31 @@
             "name": "Ukhrul Town Market",
             "type": "Hill Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ukhrul+Main+Market+Manipur+India"
+          }
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
+      },
+      {
+        "name": "Kachai Lemon & Tamenglong Orange Preserves",
+        "category": "Spices & Food",
+        "giTagged": true,
+        "popularOnline": true,
+        "onlineQuery": "Manipur Kachai lemon pickle Tamenglong orange",
+        "exportHighlight": "",
+        "priceRange": "₹220 – ₹580",
+        "trails": [
+          "spice-tea",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Extraordinarily juicy GI-tagged Kachai lemons packed with 51% ascorbic acid juice alongside bright fragrant GI Tamenglong mandarin preserves.",
+        "buyingTip": "Check women-led Imphal market cooperatives for additive-free pickled Kachai lemon jars.",
+        "places": [
+          {
+            "name": "Ima Keithel Market (Imphal)",
+            "type": "Women's Historic Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ima+Keithel+Market+Imphal+Manipur+India"
           }
         ]
       }
@@ -5751,7 +7917,9 @@
             "type": "Central Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Battala+Market+Agartala+Tripura+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Risa & Pachra Tribal Textiles",
@@ -5775,7 +7943,9 @@
             "type": "Town Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kaman+Chowmuhani+Agartala+Tripura+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Queen Pineapple Preserves & Honey",
@@ -5786,7 +7956,8 @@
         "trails": [
           "spice-tea",
           "global-exports",
-          "travel-gifts"
+          "travel-gifts",
+          "amazon-bestsellers"
         ],
         "description": "Tripura's miniature golden Queen pineapple is celebrated for extraordinarily sweet fragrance and minimal fiber; local producers bottle it into jams, spiced chutneys, and dehydrated rings.",
         "buyingTip": "Check jars for pure Queen pineapple puree and low added sugar—the natural aroma is richly honeyed and bright golden-yellow.",
@@ -5801,7 +7972,9 @@
             "type": "Artisan Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Heritage+Park+Agartala+Tripura+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Tripura Queen pineapple preserve GI"
       },
       {
         "name": "Tripura Agarwood & Natural Oud Oil",
@@ -5824,6 +7997,31 @@
             "name": "Purbasha Emporium (Agartala)",
             "type": "Government Emporium",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Purbasha+Emporium+Agartala+Tripura+India"
+          }
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
+      },
+      {
+        "name": "Matabari Pera & Bamboo Shoot Pickle",
+        "category": "Spices & Food",
+        "giTagged": true,
+        "popularOnline": true,
+        "onlineQuery": "Tripura fermented bamboo shoot pickle muiya",
+        "exportHighlight": "",
+        "priceRange": "₹220 – ₹540",
+        "trails": [
+          "spice-tea",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Sacred caramelized GI Matabari milk-fudge pera from Tripura Sundari temple town alongside tangy fermented muiya bamboo shoot pickles.",
+        "buyingTip": "Choose hygienically sealed bamboo shoot jars from local Agartala SHG stalls for easy travel.",
+        "places": [
+          {
+            "name": "Tripura Sundari Temple Market (Udaipur)",
+            "type": "Heritage Sweet Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tripura+Sundari+Temple+Udaipur+Tripura+India"
           }
         ]
       }
@@ -5895,7 +8093,9 @@
             "type": "Government Emporium",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=ZOHANCO+Emporium+Aizawl+Mizoram+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Mizo Bird's Eye Chili",
@@ -5906,7 +8106,8 @@
         "trails": [
           "spice-tea",
           "global-exports",
-          "travel-gifts"
+          "travel-gifts",
+          "amazon-bestsellers"
         ],
         "description": "Fiery miniature hill chilies prized for vibrant color, bright citrus pungency, and crisp clean heat. Sold sun-dried whole, ground into seasoning flasks, or steeped into village chutneys.",
         "buyingTip": "Buy freshly dried whole bright-red pods from morning market stalls—they retain crisp aromatic punch far longer than dusty pre-ground spice jars.",
@@ -5921,7 +8122,9 @@
             "type": "Local Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Chanmari+Market+Lunglei+Mizoram+India"
           }
-        ]
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Mizo birds eye chili dried GI"
       },
       {
         "name": "Khumbeu Ceremonial Bamboo Hats",
@@ -5945,7 +8148,9 @@
             "type": "Artisan Showroom",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=ZOHANCO+Showroom+Dawrpui+Aizawl+India"
           }
-        ]
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
       },
       {
         "name": "Mizo Organic Passion Fruit & Ginger Tea",
@@ -5969,6 +8174,31 @@
             "name": "New Market (Aizawl)",
             "type": "Local Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=New+Market+Aizawl+Mizoram+India"
+          }
+        ],
+        "popularOnline": false,
+        "onlineQuery": ""
+      },
+      {
+        "name": "Smoked Bamboo Kitchenware & Mizo Ginger",
+        "category": "Spices & Food",
+        "giTagged": true,
+        "popularOnline": true,
+        "onlineQuery": "Mizo GI organic ginger powder smoked bamboo",
+        "exportHighlight": "",
+        "priceRange": "₹220 – ₹980",
+        "trails": [
+          "spice-tea",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Intensely fragrant organic GI Mizo ginger dried cleanly into warming spice powders, paired with handcrafted smoke-cured bamboo mugs, trays, and rice steamers.",
+        "buyingTip": "Look for ZOHANCO-certified kitchenware and sealed hill ginger pouches from Aizawl cooperatives.",
+        "places": [
+          {
+            "name": "Bara Bazaar (Aizawl)",
+            "type": "Central Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bara+Bazaar+Dawrpui+Aizawl+Mizoram+India"
           }
         ]
       }
