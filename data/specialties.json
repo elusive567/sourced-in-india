@@ -3576,6 +3576,66 @@
         ],
         "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Dosehri.JPG/960px-Dosehri.JPG",
         "imageAlt": "Malihabad Dussehri Mango — Uttar Pradesh"
+      },
+      {
+        "name": "Banarasi Paan",
+        "originCity": "Varanasi",
+        "category": "Food",
+        "giTagged": true,
+        "popularOnline": false,
+        "onlineQuery": "",
+        "exportHighlight": "",
+        "priceRange": "₹30 – ₹350 / pack",
+        "bestSeason": "Year-round",
+        "trails": [
+          "travel-gifts"
+        ],
+        "description": "Silky, melt-in-the-mouth Maghai betel leaves folded with rose-petal gulkand, fennel, cardamom, kattha, and dry fruits—Varanasi's GI-tagged (2023) cultural icon.",
+        "buyingTip": "Ask for tobacco-free Meetha or Panchmeva Banarasi Paan; dry-packed sweet gulkand paan boxes keep fresh for 3–5 days in cool weather.",
+        "places": [
+          {
+            "name": "Keshav Tambul Bhandar (Lanka, Varanasi)",
+            "type": "Iconic Paan Shop",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Keshav%20Tambul%20Bhandar%20Lanka%20Varanasi%20Uttar%20Pradesh%20India"
+          },
+          {
+            "name": "Deepak Tambul Bhandar (Godowlia, Varanasi)",
+            "type": "Iconic Paan Shop",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Deepak%20Tambul%20Bhandar%20Godowlia%20Varanasi%20Uttar%20Pradesh%20India"
+          }
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Banarasi_Ice_Paan_-_Kolkata_2016-02-02_0449.JPG/960px-Banarasi_Ice_Paan_-_Kolkata_2016-02-02_0449.JPG",
+        "imageAlt": "Banarasi Paan — Uttar Pradesh"
+      },
+      {
+        "name": "Prayagraj Surkha Guava",
+        "originCity": "Prayagraj",
+        "category": "Food",
+        "giTagged": true,
+        "popularOnline": false,
+        "onlineQuery": "",
+        "exportHighlight": "",
+        "priceRange": "₹120 – ₹300 / kg",
+        "bestSeason": "Nov – Feb (Winter Harvest)",
+        "trails": [
+          "small-town-gems"
+        ],
+        "description": "Deep-pink-fleshed GI-tagged Allahabad guava celebrated for its intense sweet-tart aroma, thin rosy skin, and winter-chilled crispness.",
+        "buyingTip": "Peak sweetness arrives after December frosts—buy firm pale-green fruits with a rosy blush from Kaushambi and Civil Lines orchards.",
+        "places": [
+          {
+            "name": "Mundera Fruit Mandi (Prayagraj)",
+            "type": "Wholesale Mandi",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mundera%20Mandi%20Prayagraj%20Uttar%20Pradesh%20India"
+          },
+          {
+            "name": "Civil Lines Fruit Stalls (Prayagraj)",
+            "type": "Local Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Civil%20Lines%20Market%20Prayagraj%20Uttar%20Pradesh%20India"
+          }
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Goiaba_vermelha.jpg/960px-Goiaba_vermelha.jpg",
+        "imageAlt": "Prayagraj Surkha Guava — Uttar Pradesh"
       }
     ]
   },
@@ -4275,6 +4335,37 @@
         ],
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/51/Shisha_embroidery.png",
         "imageAlt": "Barmer Appliqué Wall Hangings — Rajasthan"
+      },
+      {
+        "name": "Jaipur Malai Ghewar",
+        "originCity": "Jaipur",
+        "category": "Food",
+        "giTagged": false,
+        "popularOnline": true,
+        "onlineQuery": "Jaipur LMB Malai Ghewar",
+        "exportHighlight": "",
+        "priceRange": "₹450 – ₹1,100 / kg",
+        "bestSeason": "Jul – Sep (Teej & Rakhi Monsoon)",
+        "trails": [
+          "travel-gifts",
+          "amazon-bestsellers"
+        ],
+        "description": "Iconic Rajasthani honeycomb-disc pastry fried in pure desi ghee, dipped in saffron syrup, and crowned with thick rabri malai, pistachios, and silver vark.",
+        "buyingTip": "If travelling more than 24 hours, buy plain unsweetened or sugar-glazed ghewar discs packed in tin boxes and add fresh malai at home.",
+        "places": [
+          {
+            "name": "Laxmi Misthan Bhandar (Johari Bazaar, Jaipur)",
+            "type": "Heritage Sweet Shop",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Laxmi%20Misthan%20Bhandar%20Johari%20Bazaar%20Jaipur%20Rajasthan%20India"
+          },
+          {
+            "name": "Rawat Mishtan Bhandar (Jaipur)",
+            "type": "Heritage Sweet Shop",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Rawat%20Mishtan%20Bhandar%20Jaipur%20Rajasthan%20India"
+          }
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Ghevar_with_Malai_Topping.jpg/960px-Ghevar_with_Malai_Topping.jpg",
+        "imageAlt": "Jaipur Malai Ghewar — Rajasthan"
       }
     ]
   },
@@ -4824,6 +4915,37 @@
         ],
         "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Pithora_Painting_Rathava_Community_Clothing_Gujrat.jpg/960px-Pithora_Painting_Rathava_Community_Clothing_Gujrat.jpg",
         "imageAlt": "Chhota Udepur Pithora Art — Gujarat"
+      },
+      {
+        "name": "Ambaji Mohanthal Prasad",
+        "originCity": "Ambaji",
+        "category": "Food",
+        "giTagged": true,
+        "popularOnline": true,
+        "onlineQuery": "Ambaji Mohanthal prasad",
+        "exportHighlight": "",
+        "priceRange": "₹120 – ₹450 / box",
+        "bestSeason": "Year-round (Navratri Peak)",
+        "trails": [
+          "small-town-gems",
+          "travel-gifts"
+        ],
+        "description": "Fudgy roasted gram-flour (besan) barfi slow-cooked in pure ghee with cardamom and pistachios, served as sacred prasad at Ambaji Shakti Peetha; GI-tagged in October 2026.",
+        "buyingTip": "Buy official yellow-box temple-trust packets directly at the Ambaji Temple prasad counters—they travel well for 10–14 days without refrigeration.",
+        "places": [
+          {
+            "name": "Ambaji Temple Prasad Counter (Banaskantha)",
+            "type": "Temple Counter",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ambaji%20Temple%20Prasad%20Counter%20Banaskantha%20Gujarat%20India"
+          },
+          {
+            "name": "Ambaji Bazaar Sweet Shops",
+            "type": "Town Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ambaji%20Bazaar%20Gujarat%20India"
+          }
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Mohanthal1.jpg/960px-Mohanthal1.jpg",
+        "imageAlt": "Ambaji Mohanthal Prasad — Gujarat"
       }
     ]
   },
@@ -5683,6 +5805,37 @@
         ],
         "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Yogi_with_headgear_Khidrapur.jpg/960px-Yogi_with_headgear_Khidrapur.jpg",
         "imageAlt": "Puneri Heritage Pagadi — Maharashtra"
+      },
+      {
+        "name": "Pune Spiced Bakarwadi",
+        "originCity": "Pune",
+        "category": "Food",
+        "giTagged": false,
+        "popularOnline": true,
+        "onlineQuery": "Chitale Bandhu Pune Bakarwadi",
+        "exportHighlight": "Savory Snack Export — Worldwide",
+        "priceRange": "₹140 – ₹320 / 250g",
+        "bestSeason": "Year-round",
+        "trails": [
+          "travel-gifts",
+          "amazon-bestsellers"
+        ],
+        "description": "Addictively crisp spiral pinwheels of gram-flour dough stuffed with sweet-tangy-spicy roasted coconut, sesame, poppy seed, and tamarind masala—Pune's most iconic packable snack.",
+        "buyingTip": "Pick fresh batch-dated packets directly from Chitale Bandhu Mithaiwale on Bajirao Road or Deccan Gymkhana; mini-bakarwadi packs stay crispest in luggage.",
+        "places": [
+          {
+            "name": "Chitale Bandhu Mithaiwale (Bajirao Road, Pune)",
+            "type": "Heritage Sweet Shop",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Chitale%20Bandhu%20Mithaiwale%20Bajirao%20Road%20Pune%20Maharashtra%20India"
+          },
+          {
+            "name": "Chitale Bandhu (Deccan Gymkhana, Pune)",
+            "type": "Flagship Store",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Chitale%20Bandhu%20Deccan%20Gymkhana%20Pune%20Maharashtra%20India"
+          }
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Bhakarwadi.JPG/960px-Bhakarwadi.JPG",
+        "imageAlt": "Pune Spiced Bakarwadi — Maharashtra"
       }
     ]
   },
@@ -5991,6 +6144,68 @@
         "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Cashew_apples.jpg/960px-Cashew_apples.jpg",
         "imageAlt": "Goan Cashew Feni — Goa",
         "originCity": "Panaji"
+      },
+      {
+        "name": "Goan Khaje",
+        "originCity": "Mapusa",
+        "category": "Food",
+        "giTagged": true,
+        "popularOnline": false,
+        "onlineQuery": "",
+        "exportHighlight": "",
+        "priceRange": "₹140 – ₹320 / 500g",
+        "bestSeason": "Oct – May (Zatra Festival Season)",
+        "trails": [
+          "small-town-gems",
+          "travel-gifts"
+        ],
+        "description": "Crunchy finger-shaped gram-flour sticks coated in ginger-scented melted jaggery and toasted sesame seeds, sold at every Goan temple zatra and church feast; GI-tagged in 2020.",
+        "buyingTip": "Look for evenly glazed glossy dark-jaggery sticks with fresh ginger aroma at Mapusa Friday Market—avoid soggy humidity-exposed batches.",
+        "places": [
+          {
+            "name": "Mapusa Friday Market (Goa)",
+            "type": "Weekly Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mapusa%20Friday%20Market%20Goa%20India"
+          },
+          {
+            "name": "Panaji Municipal Market (Goa)",
+            "type": "Town Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Municipal%20Market%20Panaji%20Goa%20India"
+          }
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Shankarpali_sweets_mithai_Western_India_2012.jpg/960px-Shankarpali_sweets_mithai_Western_India_2012.jpg",
+        "imageAlt": "Goan Khaje — Goa"
+      },
+      {
+        "name": "Goan Harmal Chili",
+        "originCity": "Harmal",
+        "category": "Spices",
+        "giTagged": true,
+        "popularOnline": false,
+        "onlineQuery": "",
+        "exportHighlight": "",
+        "priceRange": "₹280 – ₹650 / 250g",
+        "bestSeason": "Mar – Jun (Sun-Dried Harvest)",
+        "trails": [
+          "spice-tea",
+          "small-town-gems"
+        ],
+        "description": "Rare GI-tagged (2020) crimson red chili cultivated solely along the coastal slopes of Harmal (Arambol) in North Goa, valued for its vibrant color and rich, rounded medium heat.",
+        "buyingTip": "Buy whole sun-dried pods strung in bundles from Pernem or Mapusa market farmers rather than loose chili powder.",
+        "places": [
+          {
+            "name": "Mapusa Friday Market Spice Stalls",
+            "type": "Weekly Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mapusa%20Friday%20Market%20Goa%20India"
+          },
+          {
+            "name": "Harmal (Arambol) Local Village Market",
+            "type": "Village Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Arambol%20Harmal%20Market%20North%20Goa%20India"
+          }
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Bhiwapur_Chilli_-_Red_Ripened.jpg/960px-Bhiwapur_Chilli_-_Red_Ripened.jpg",
+        "imageAlt": "Goan Harmal Chili — Goa"
       }
     ]
   },
@@ -6481,6 +6696,36 @@
         ],
         "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Camel_toy-2-selvapuram-coimbatore-India.jpg/960px-Camel_toy-2-selvapuram-coimbatore-India.jpg",
         "imageAlt": "Indore Stuffed Leather Toys — Madhya Pradesh"
+      },
+      {
+        "name": "Mandu Khurasani Imli",
+        "originCity": "Mandu",
+        "category": "Food",
+        "giTagged": true,
+        "popularOnline": false,
+        "onlineQuery": "",
+        "exportHighlight": "",
+        "priceRange": "₹150 – ₹450 / kg",
+        "bestSeason": "Mar – Jun (Baobab Fruit Harvest)",
+        "trails": [
+          "small-town-gems"
+        ],
+        "description": "Exotic sweet-and-tangy white pulp of 600-year-old African baobab trees flourishing around historic Mandu fort, packed with vitamin C; awarded Madhya Pradesh's GI tag in June 2026.",
+        "buyingTip": "Sold locally around Jahaz Mahal as dried velvety pods, tangy pulp powder, or refreshing sherbet concentrate—pick dry rattle-free pods.",
+        "places": [
+          {
+            "name": "Mandu Jahaz Mahal Bazaar (Dhar)",
+            "type": "Heritage Bazaar",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Jahaz%20Mahal%20Mandu%20Dhar%20Madhya%20Pradesh%20India"
+          },
+          {
+            "name": "Mandu Tribal Produce Stalls",
+            "type": "Local Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mandu%20Market%20Madhya%20Pradesh%20India"
+          }
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Baobab_Fruit_from_Botswana.jpg/960px-Baobab_Fruit_from_Botswana.jpg",
+        "imageAlt": "Mandu Khurasani Imli — Madhya Pradesh"
       }
     ]
   },
@@ -7994,6 +8239,129 @@
         ],
         "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Mango_round_about.JPG/960px-Mango_round_about.JPG",
         "imageAlt": "Malda Fazli Summer Mango — West Bengal"
+      },
+      {
+        "name": "Banglar Rasogolla",
+        "originCity": "Kolkata",
+        "category": "Food",
+        "giTagged": true,
+        "popularOnline": true,
+        "onlineQuery": "KC Das Banglar Rasogolla tin",
+        "exportHighlight": "Canned Heritage Dessert — Global Diaspora",
+        "priceRange": "₹180 – ₹450 / tin",
+        "bestSeason": "Year-round",
+        "trails": [
+          "travel-gifts",
+          "amazon-bestsellers"
+        ],
+        "description": "Spongy, snow-white chhena cheese dumplings poached in light sugar syrup, pioneered by Nobin Chandra Das in 1868 and awarded West Bengal's 2017 GI tag.",
+        "buyingTip": "Buy vacuum-sealed tins from heritage Kolkata sweetmakers like K.C. Das or Chittaranjan Mistanna Bhandar for travel; fresh earthen-pot batches should be eaten within 48 hours.",
+        "places": [
+          {
+            "name": "K.C. Das (Esplanade, Kolkata)",
+            "type": "Heritage Sweet Shop",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=K.C.%20Das%20Esplanade%20Kolkata%20India"
+          },
+          {
+            "name": "Chittaranjan Mistanna Bhandar (Sovabazar)",
+            "type": "Heritage Sweet Shop",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Chittaranjan%20Mistanna%20Bhandar%20Sovabazar%20Kolkata%20India"
+          }
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Rasgulla.jpg/960px-Rasgulla.jpg",
+        "imageAlt": "Banglar Rasogolla — West Bengal"
+      },
+      {
+        "name": "Nolen Gur Sandesh",
+        "originCity": "Kolkata",
+        "category": "Food",
+        "giTagged": true,
+        "popularOnline": true,
+        "onlineQuery": "Nolen Gur Sandesh Kolkata",
+        "exportHighlight": "",
+        "priceRange": "₹280 – ₹650 / box",
+        "bestSeason": "Nov – Feb (Winter Gur Harvest)",
+        "trails": [
+          "travel-gifts"
+        ],
+        "description": "Velvety fresh chhena fudge infused with winter date-palm jaggery (nolen gur) for a smoky caramel aroma; awarded West Bengal's prestigious GI tag in April 2025.",
+        "buyingTip": "Authentic nolen gur sandesh has a warm amber hue and subtle smoky palm scent—buy dry kora-pak varieties if carrying home on a flight.",
+        "places": [
+          {
+            "name": "Balaram Mullick & Radharaman Mullick (Bhowanipore)",
+            "type": "Heritage Sweet Shop",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Balaram%20Mullick%20Radharaman%20Mullick%20Bhowanipore%20Kolkata%20India"
+          },
+          {
+            "name": "Girish Chandra Dey & Nakur Chandra Nandy (Hedua)",
+            "type": "Heritage Sweet Shop",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Girish%20Chandra%20Dey%20Nakur%20Chandra%20Nandy%20Hedua%20Kolkata%20India"
+          }
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Sandesh_3.jpg/960px-Sandesh_3.jpg",
+        "imageAlt": "Nolen Gur Sandesh — West Bengal"
+      },
+      {
+        "name": "Chandannagar Jolbhora Sandesh",
+        "originCity": "Chandannagar",
+        "category": "Food",
+        "giTagged": true,
+        "popularOnline": false,
+        "onlineQuery": "",
+        "exportHighlight": "",
+        "priceRange": "₹250 – ₹550 / box",
+        "bestSeason": "Nov – Feb (Nolen Gur Core)",
+        "trails": [
+          "small-town-gems",
+          "travel-gifts"
+        ],
+        "description": "Signature chhena sweet of Chandannagar sculpted like a talshansh palm fruit with a hidden liquid core of rose water or liquid nolen gur; GI-tagged in June 2026.",
+        "buyingTip": "Created in 1818 by Surya Kumar Modak in Chandannagar—eat gently in one bite so the liquid jaggery core does not burst out.",
+        "places": [
+          {
+            "name": "Surya Kumar Modak (Chandannagar)",
+            "type": "Origin Sweet Shop",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Surya%20Kumar%20Modak%20Chandannagar%20West%20Bengal%20India"
+          },
+          {
+            "name": "Nalin Chandra Das & Sons (Kolkata)",
+            "type": "Heritage Sweet Shop",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nalin%20Chandra%20Das%20Sons%20Kolkata%20India"
+          }
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Jolbhora_Sondesh.jpg/960px-Jolbhora_Sondesh.jpg",
+        "imageAlt": "Chandannagar Jolbhora Sandesh — West Bengal"
+      },
+      {
+        "name": "Bardhaman Sitabhog",
+        "originCity": "Bardhaman",
+        "category": "Food",
+        "giTagged": true,
+        "popularOnline": true,
+        "onlineQuery": "Bardhaman Sitabhog sweet",
+        "exportHighlight": "",
+        "priceRange": "₹220 – ₹480 / 500g",
+        "bestSeason": "Year-round (Festive Peak Oct)",
+        "trails": [
+          "small-town-gems",
+          "travel-gifts"
+        ],
+        "description": "Delicate white vermicelli-like strands of chhena and Gobindobhog rice flour tossed with tiny nikuti gulab jamuns; awarded a GI tag alongside Mihidana in 2017.",
+        "buyingTip": "Genuine Sitabhog stays fluffy and never sticky or clumped—look for makers along B.C. Road in Bardhaman using pure Gobindobhog rice flour.",
+        "places": [
+          {
+            "name": "Ganesh Sweet House (B.C. Road, Bardhaman)",
+            "type": "Heritage Sweet Shop",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ganesh%20Sweet%20House%20BC%20Road%20Bardhaman%20West%20Bengal%20India"
+          },
+          {
+            "name": "Bardhaman Station Mithai Market",
+            "type": "Town Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bardhaman%20Junction%20Railway%20Station%20Market%20West%20Bengal%20India"
+          }
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Sitabhog_-_Saktigarh_2014-06-29_5579.JPG/960px-Sitabhog_-_Saktigarh_2014-06-29_5579.JPG",
+        "imageAlt": "Bardhaman Sitabhog — West Bengal"
       }
     ]
   },
@@ -8465,6 +8833,98 @@
         ],
         "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Cogon_woven_products_October_4_2026_Cadiz_City_Negros_Occidental_02.jpg/960px-Cogon_woven_products_October_4_2026_Cadiz_City_Negros_Occidental_02.jpg",
         "imageAlt": "Odisha Golden Grass (Kaincha) Craft — Odisha"
+      },
+      {
+        "name": "Bhadrak Palua Ladu",
+        "originCity": "Bhadrak",
+        "category": "Food",
+        "giTagged": true,
+        "popularOnline": false,
+        "onlineQuery": "",
+        "exportHighlight": "",
+        "priceRange": "₹200 – ₹450 / 500g",
+        "bestSeason": "Year-round",
+        "trails": [
+          "small-town-gems",
+          "travel-gifts"
+        ],
+        "description": "Century-old melt-in-the-mouth laddu from Bhadrak crafted with fine arrowroot starch (palua), semolina, desi ghee, and cardamom; awarded Odisha's GI tag in December 2026.",
+        "buyingTip": "Unlike dense besan laddus, authentic Palua Ladu feels feather-light and dissolves cleanly on the palate with a mild cardamom finish.",
+        "places": [
+          {
+            "name": "Bhadrak Old Bazaar Sweet Shops",
+            "type": "Town Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bhadrak%20Old%20Bazaar%20Odisha%20India"
+          },
+          {
+            "name": "Charampa Mithai Market (Bhadrak)",
+            "type": "Local Sweet Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Charampa%20Market%20Bhadrak%20Odisha%20India"
+          }
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Rava_Laddu.jpg/960px-Rava_Laddu.jpg",
+        "imageAlt": "Bhadrak Palua Ladu — Odisha"
+      },
+      {
+        "name": "Dhenkanal Magji Laddu",
+        "originCity": "Dhenkanal",
+        "category": "Food",
+        "giTagged": true,
+        "popularOnline": false,
+        "onlineQuery": "",
+        "exportHighlight": "",
+        "priceRange": "₹240 – ₹500 / 500g",
+        "bestSeason": "Year-round",
+        "trails": [
+          "small-town-gems",
+          "travel-gifts"
+        ],
+        "description": "Rich caramelized buffalo-milk chhena sweet slow-cooked with sugar and crushed cardamom from Dhenkanal district; awarded a GI tag in January 2024.",
+        "buyingTip": "Seek out Gondia and Dhenkanal town halwais who still use local buffalo-milk chhena—it gives Magji its signature grainy bite and golden-tan tint.",
+        "places": [
+          {
+            "name": "Dhenkanal Main Market Sweet Shops",
+            "type": "Town Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Dhenkanal%20Main%20Market%20Odisha%20India"
+          },
+          {
+            "name": "Gondia Sweet Makers (Dhenkanal)",
+            "type": "Artisan Sweet Cluster",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gondia%20Dhenkanal%20Odisha%20India"
+          }
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Peda_%28bright%29.JPG/960px-Peda_%28bright%29.JPG",
+        "imageAlt": "Dhenkanal Magji Laddu — Odisha"
+      },
+      {
+        "name": "Similipal Kai Chutney",
+        "originCity": "Mayurbhanj",
+        "category": "Food",
+        "giTagged": true,
+        "popularOnline": false,
+        "onlineQuery": "",
+        "exportHighlight": "",
+        "priceRange": "₹150 – ₹400 / jar",
+        "bestSeason": "Nov – Mar (Forest Harvest)",
+        "trails": [
+          "small-town-gems"
+        ],
+        "description": "Tangy tribal delicacy of Mayurbhanj ground from red weaver ants (kai) with ginger, garlic, chili, and salt—rich in protein and formic tang; GI-tagged in January 2024.",
+        "buyingTip": "Buy sealed small-batch jars at Baripada weekly haats or Odisha tribal-welfare cooperatives near Similipal Tiger Reserve.",
+        "places": [
+          {
+            "name": "Baripada Weekly Tribal Haat (Mayurbhanj)",
+            "type": "Tribal Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Baripada%20Market%20Mayurbhanj%20Odisha%20India"
+          },
+          {
+            "name": "Jashipur Local Market (Similipal)",
+            "type": "Town Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Jashipur%20Market%20Similipal%20Odisha%20India"
+          }
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Chhapra_Chutney_made_from_Red_Ant_a_food_of_Baster_region_at_Aadi_Mahotsav_MG_8684.jpg/960px-Chhapra_Chutney_made_from_Red_Ant_a_food_of_Baster_region_at_Aadi_Mahotsav_MG_8684.jpg",
+        "imageAlt": "Similipal Kai Chutney — Odisha"
       }
     ]
   },
@@ -9447,6 +9907,101 @@
         ],
         "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Laddu_Sweet.JPG/960px-Laddu_Sweet.JPG",
         "imageAlt": "Tirupati Temple Srivari Laddu — Andhra Pradesh"
+      },
+      {
+        "name": "Machilipatnam Bandar Laddu",
+        "originCity": "Machilipatnam",
+        "category": "Food",
+        "giTagged": true,
+        "popularOnline": true,
+        "onlineQuery": "Machilipatnam Bandar Laddu GI",
+        "exportHighlight": "",
+        "priceRange": "₹280 – ₹620 / 500g",
+        "bestSeason": "Year-round (Festive Peak Aug – Jan)",
+        "trails": [
+          "small-town-gems",
+          "travel-gifts",
+          "amazon-bestsellers"
+        ],
+        "description": "Dense, caramel-brown GI-tagged besan laddu (thokkudu laddu) hand-pounded for hours in a stone mortar with melted Anakapalle jaggery syrup, ghee, and cashews.",
+        "buyingTip": "Genuine Bandar Laddu is dark amber—never bright yellow—with a smooth, dense, fudge-like bite and a half-cashew pressed on top.",
+        "places": [
+          {
+            "name": "Tatha Rao Sweets (Machilipatnam)",
+            "type": "Heritage Sweet Shop",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tatha%20Rao%20Sweets%20Machilipatnam%20Andhra%20Pradesh%20India"
+          },
+          {
+            "name": "Koneru Centre Sweet Shops (Machilipatnam)",
+            "type": "Town Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Koneru%20Centre%20Machilipatnam%20Andhra%20Pradesh%20India"
+          }
+        ],
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Bandar_Laddu.jpg",
+        "imageAlt": "Machilipatnam Bandar Laddu — Andhra Pradesh"
+      },
+      {
+        "name": "Narasapur Crochet Lace",
+        "originCity": "Narasapur",
+        "category": "Textiles",
+        "giTagged": true,
+        "popularOnline": true,
+        "onlineQuery": "Narasapur handmade crochet lace",
+        "exportHighlight": "Handcrafted Lace — Europe, USA & UK",
+        "priceRange": "₹350 – ₹4,500",
+        "bestSeason": "Year-round",
+        "trails": [
+          "global-exports",
+          "small-town-gems",
+          "travel-gifts"
+        ],
+        "description": "Intricate 19th-century cotton crochet doilies, table runners, cushion covers, and lace apparel hand-hooked by women artisans across West Godavari; GI-tagged in March 2024.",
+        "buyingTip": "Check for fine mercerized cotton thread and tight, uniform picot edging—avoid stiff machine-stamped synthetic lace sold at highway stalls.",
+        "places": [
+          {
+            "name": "Narasapur International Lace Trade Centre",
+            "type": "Artisan Trade Centre",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=International%20Lace%20Trade%20Centre%20Narasapur%20Andhra%20Pradesh%20India"
+          },
+          {
+            "name": "Lepakshi Handicrafts Emporium (Vijayawada)",
+            "type": "State Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lepakshi%20Handicrafts%20Emporium%20Vijayawada%20Andhra%20Pradesh%20India"
+          }
+        ],
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Irish_crochet.jpg",
+        "imageAlt": "Narasapur Crochet Lace — Andhra Pradesh"
+      },
+      {
+        "name": "Banganapalle Mango",
+        "originCity": "Banaganapalle",
+        "category": "Food",
+        "giTagged": true,
+        "popularOnline": true,
+        "onlineQuery": "Banganapalle Benishan GI mangoes",
+        "exportHighlight": "Fruit Export — Middle East, UK & USA",
+        "priceRange": "₹350 – ₹900 / dozen",
+        "bestSeason": "Apr – Jun (Summer Harvest)",
+        "trails": [
+          "global-exports",
+          "small-town-gems"
+        ],
+        "description": "Large, golden-yellow GI-tagged Andhra mango prized for its completely fibreless, firm, honey-sweet pulp and edible thin skin; known locally as Benishan.",
+        "buyingTip": "Choose plump, uniformly golden fruits with a subtle floral aroma near the stem and zero chalky carbide spots.",
+        "places": [
+          {
+            "name": "Banaganapalle Mango Mandi (Nandyal)",
+            "type": "Wholesale Mandi",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Banaganapalle%20Mango%20Market%20Nandyal%20Andhra%20Pradesh%20India"
+          },
+          {
+            "name": "Nuzvid Mango Wholesale Market",
+            "type": "Fruit Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nuzvid%20Mango%20Market%20Andhra%20Pradesh%20India"
+          }
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Guntur_Mango.jpg/960px-Guntur_Mango.jpg",
+        "imageAlt": "Banganapalle Mango — Andhra Pradesh"
       }
     ]
   },
@@ -10080,6 +10635,37 @@
         ],
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Blue_khadi_kurta.jpg",
         "imageAlt": "Melukote Handspun Khadi Cotton — Karnataka"
+      },
+      {
+        "name": "Royal Mysore Pak",
+        "originCity": "Mysuru",
+        "category": "Food",
+        "giTagged": false,
+        "popularOnline": true,
+        "onlineQuery": "Mysuru Guru Sweet Mart Mysore Pak",
+        "exportHighlight": "",
+        "priceRange": "₹320 – ₹780 / 500g",
+        "bestSeason": "Year-round (Dasara Peak)",
+        "trails": [
+          "travel-gifts",
+          "amazon-bestsellers"
+        ],
+        "description": "Invented in the royal Mysore Palace kitchens by chef Kakasura Madappa using just roasted gram flour, sugar syrup, and generous hot desi ghee.",
+        "buyingTip": "Visit Guru Sweet Mart on Sayyaji Rao Road (run by Madappa's descendants) for traditional porous-ghee Mysore Pak, or World of Mysore Pak for soft ghee-drenched slabs.",
+        "places": [
+          {
+            "name": "Guru Sweet Mart (Sayyaji Rao Road, Mysuru)",
+            "type": "Origin Sweet Shop",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Guru%20Sweet%20Mart%20Sayyaji%20Rao%20Road%20Mysuru%20Karnataka%20India"
+          },
+          {
+            "name": "World of Mysore Pak (Mysuru)",
+            "type": "Experience Store",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=World%20of%20Mysore%20Pak%20Mysuru%20Karnataka%20India"
+          }
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Mysore_pak.jpg/960px-Mysore_pak.jpg",
+        "imageAlt": "Royal Mysore Pak — Karnataka"
       }
     ]
   },
@@ -10685,6 +11271,38 @@
         ],
         "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Thanjavur_art_from_south_India.jpg/960px-Thanjavur_art_from_south_India.jpg",
         "imageAlt": "Thanjavur Gold-Leaf Paintings — Tamil Nadu"
+      },
+      {
+        "name": "Yercaud Highland Arabica Coffee",
+        "originCity": "Yercaud",
+        "category": "Coffee",
+        "giTagged": false,
+        "popularOnline": true,
+        "onlineQuery": "Yercaud Shevaroy Hills Arabica coffee",
+        "exportHighlight": "Single-Origin Estate Arabica",
+        "priceRange": "₹380 – ₹900 / 250g",
+        "bestSeason": "Dec – Mar (Estate Harvest)",
+        "trails": [
+          "spice-tea",
+          "small-town-gems",
+          "amazon-bestsellers"
+        ],
+        "description": "Shade-grown Arabica coffee cultivated under silver oak, pepper, and orange canopies in the Shevaroy Hills around Yercaud (GI application filed by the Coffee Board in Dec 2026).",
+        "buyingTip": "Buy 100% pure medium-roast Arabica beans or peaberry directly from Shevaroy Hills estate outlets rather than chicory-heavy tourist blends.",
+        "places": [
+          {
+            "name": "Yercaud Coffee Estate Outlets (Shevaroy Hills)",
+            "type": "Estate Store",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yercaud%20Coffee%20Estate%20Outlet%20Tamil%20Nadu%20India"
+          },
+          {
+            "name": "Salem Town Coffee Roasters",
+            "type": "Roastery",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Coffee%20Roasters%20Salem%20Tamil%20Nadu%20India"
+          }
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Roasted_coffee_beans_on_the_surface._01.jpg/960px-Roasted_coffee_beans_on_the_surface._01.jpg",
+        "imageAlt": "Yercaud Highland Arabica Coffee — Tamil Nadu"
       }
     ]
   },
@@ -11477,6 +12095,37 @@
         ],
         "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Tea_Estate_Munnar.jpg/960px-Tea_Estate_Munnar.jpg",
         "imageAlt": "Munnar Highland Orthodox Tea — Kerala"
+      },
+      {
+        "name": "Vazhakulam Mauritius Pineapple",
+        "originCity": "Vazhakulam",
+        "category": "Food",
+        "giTagged": true,
+        "popularOnline": false,
+        "onlineQuery": "",
+        "exportHighlight": "Fresh Fruit Export — Gulf & Domestic",
+        "priceRange": "₹80 – ₹220 / piece",
+        "bestSeason": "Mar – Jun & Oct – Dec",
+        "trails": [
+          "small-town-gems",
+          "global-exports"
+        ],
+        "description": "Conical, golden-yellow GI-tagged Mauritius pineapple grown in Kerala's 'Pineapple City' of Vazhakulam, celebrated for its crisp non-fibrous flesh and crisp honey-sweet juice.",
+        "buyingTip": "Pick medium-sized conical fruits with bright golden-yellow eyes at Vazhakulam Agro Market—they ripen evenly without biting tongue acidity.",
+        "places": [
+          {
+            "name": "Vazhakulam Pineapple Market (Muvattupuzha, Ernakulam)",
+            "type": "Agro Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Vazhakulam%20Pineapple%20Market%20Ernakulam%20Kerala%20India"
+          },
+          {
+            "name": "Ernakulam Broadway Fruit Market",
+            "type": "City Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Broadway%20Market%20Ernakulam%20Kochi%20Kerala%20India"
+          }
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Pineapple_Market%2C_%E0%B4%95%E0%B5%88%E0%B4%A4%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B4%95%E0%B5%8D%E0%B4%95_%E0%B4%9A%E0%B4%A8%E0%B5%8D%E0%B4%A4%2C_%E0%B4%95%E0%B4%A8%E0%B5%8D%E0%B4%A8%E0%B4%BE%E0%B4%B0%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B4%95%E0%B5%8D%E0%B4%95_%E0%B4%9A%E0%B4%A8%E0%B5%8D%E0%B4%A4.JPG/960px-Pineapple_Market%2C_%E0%B4%95%E0%B5%88%E0%B4%A4%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B4%95%E0%B5%8D%E0%B4%95_%E0%B4%9A%E0%B4%A8%E0%B5%8D%E0%B4%A4%2C_%E0%B4%95%E0%B4%A8%E0%B5%8D%E0%B4%A8%E0%B4%BE%E0%B4%B0%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B4%95%E0%B5%8D%E0%B4%95_%E0%B4%9A%E0%B4%A8%E0%B5%8D%E0%B4%A4.JPG",
+        "imageAlt": "Vazhakulam Mauritius Pineapple — Kerala"
       }
     ]
   },
@@ -12928,6 +13577,36 @@
         "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/British_Museum_The_Islamic_world_Necklace_Kundan_India_21022019_7703.jpg/960px-British_Museum_The_Islamic_world_Necklace_Kundan_India_21022019_7703.jpg",
         "imageAlt": "Axomiya Gohona (Traditional Jewelry) — Assam",
         "originCity": "Itanagar"
+      },
+      {
+        "name": "Dimasa Judima Rice Wine",
+        "originCity": "Dima Hasao",
+        "category": "Food",
+        "giTagged": true,
+        "popularOnline": false,
+        "onlineQuery": "",
+        "exportHighlight": "",
+        "priceRange": "₹250 – ₹650 / bottle",
+        "bestSeason": "Year-round (Bushu Dima Festival Jan)",
+        "trails": [
+          "small-town-gems"
+        ],
+        "description": "Northeast India's first GI-tagged traditional brew (2021)—a sweet, amber sticky-rice wine fermented by the Dimasa community of Dima Hasao using wild thembra bark herbs.",
+        "buyingTip": "Sample and buy locally in Haflong (Dima Hasao) from licensed community brewers; verify state liquor transport limits before flying.",
+        "places": [
+          {
+            "name": "Haflong Local Market (Dima Hasao)",
+            "type": "Hill Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Haflong%20Market%20Dima%20Hasao%20Assam%20India"
+          },
+          {
+            "name": "Dimasa Heritage Village (Haflong)",
+            "type": "Cultural Village",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Dimasa%20Heritage%20Haflong%20Assam%20India"
+          }
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Judima_Rice_Wine.jpg/960px-Judima_Rice_Wine.jpg",
+        "imageAlt": "Dimasa Judima Rice Wine — Assam"
       }
     ]
   },

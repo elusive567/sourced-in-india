@@ -2,7 +2,7 @@
 
 An interactive, client-side **36-state & UT regional craft, GI, produce, and global export atlas** for India built with **plain HTML, CSS, and vanilla JavaScript** — zero external frameworks, build steps, or backend services.
 
-Explore **all 28 Indian states and 8 union territories** on a real interactive SVG map of India, dive into **427 individual specialties** (**244 GI-tagged** and **183 non-GI regional icons**) across **9 clean single-word categories** (`Textiles`, `Handicrafts`, `Spices`, `Food`, `Tea`, `Coffee`, `Jewelry`, `Beauty`, `Wellness`), complete with **town/village origin labels (`originCity`)**, **960px Wikimedia Commons photography**, click-to-zoom lightbox, harvest seasons, global export dossiers, curated Craft Trails including **Small-Town Gems** & **Online & Amazon Picks**, **Budget & Sort controls**, **Shareable URL deep links**, an essential **Buyer's Field Guide**, and a persistent shopping checklist with **Trip Budget Estimator**.
+Explore **all 28 Indian states and 8 union territories** on a real interactive SVG map of India, dive into **449 individual specialties** (**262 GI-tagged** and **187 non-GI regional icons**) across **9 clean single-word categories** (`Textiles`, `Handicrafts`, `Spices`, `Food`, `Tea`, `Coffee`, `Jewelry`, `Beauty`, `Wellness`), complete with **town/village origin labels (`originCity`)**, **960px Wikimedia Commons photography**, click-to-zoom lightbox, harvest seasons, global export dossiers, curated Craft Trails including **Small-Town Gems** & **Online & Amazon Picks**, **Budget & Sort controls**, **Shareable URL deep links**, an essential **Buyer's Field Guide**, and a persistent shopping checklist with **Trip Budget Estimator**.
 
 ## Features
 
@@ -26,7 +26,7 @@ sourced-in-india/
 ├── styles.css            # Dark obsidian & saffron editorial design system & gallery layouts
 ├── app.js                # Vanilla JS atlas logic, SVG map, Buyer's Guide, budget, sort & URL sync
 ├── data/
-│   ├── specialties.json  # All 36 states & UTs, produces, exports & 427 specialties w/ originCity
+│   ├── specialties.json  # All 36 states & UTs, produces, exports & 449 specialties w/ originCity
 │   └── india-map.json    # Compact SVG boundary paths & UT callout anchors (36 territories)
 ├── .gitlab-ci.yml        # GitLab Pages static deployment pipeline
 └── README.md             # Setup & data contribution guide
