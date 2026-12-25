@@ -1258,12 +1258,19 @@
         </details>`
       : '';
 
+    const descText = specialty.description || '';
+    const isLongDesc = descText.length > 82;
+    const descHtml = `<div class="specialty-desc-wrap">
+          <p class="specialty-description${isLongDesc ? ' is-expandable' : ''}"${isLongDesc ? ' data-desc-toggle title="Click to read full description"' : ''}>${escapeHtml(descText)}</p>
+          ${isLongDesc ? '<button type="button" class="desc-more-btn" data-desc-toggle aria-expanded="false">Read more ▾</button>' : ''}
+        </div>`;
+
     return `<article class="specialty-card${isMatched ? '' : ' is-non-match'}">
       ${mediaHtml}
       <div class="specialty-body">
         <h3 class="specialty-name">${escapeHtml(specialty.name)}</h3>
         ${metaLineHtml}
-        <p class="specialty-description">${escapeHtml(specialty.description)}</p>
+        ${descHtml}
         ${tipHtml}
         <div class="places-strip">
           <span class="places-strip-label">Shop:</span>
@@ -2278,6 +2285,24 @@
         const stateObj = state.statesData.find((s) => s.id === saveBtn.dataset.saveState);
         const spec = stateObj?.specialties.find((sp) => sp.name === saveBtn.dataset.saveName);
         if (stateObj && spec) toggleShoppingItem(stateObj, spec);
+        return;
+      }
+
+      const descTrigger = event.target.closest('[data-desc-toggle]');
+      if (descTrigger) {
+        if (descTrigger.tagName !== 'BUTTON' && window.getSelection()?.toString()) {
+          return;
+        }
+        const wrap = descTrigger.closest('.specialty-desc-wrap');
+        const p = wrap?.querySelector('.specialty-description');
+        const btn = wrap?.querySelector('.desc-more-btn');
+        if (p) {
+          const expanded = p.classList.toggle('is-expanded');
+          if (btn) {
+            btn.setAttribute('aria-expanded', String(expanded));
+            btn.textContent = expanded ? 'Show less ▴' : 'Read more ▾';
+          }
+        }
         return;
       }
 
