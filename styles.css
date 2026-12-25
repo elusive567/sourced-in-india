@@ -40,29 +40,29 @@
   --online-ink: #93C5FD;
 
   /* Dark-mode regional mineral pigments */
-  --reg-north-fill: #2B3E54;
-  --reg-north-border: #4E6E91;
-  --reg-north-dot: #74A3D4;
+  --reg-north-fill: #21426B;
+  --reg-north-border: #4B7FBF;
+  --reg-north-dot: #60A5FA;
 
-  --reg-west-fill: #5B3025;
-  --reg-west-border: #9E533E;
-  --reg-west-dot: #E26D45;
+  --reg-west-fill: #6B3124;
+  --reg-west-border: #B55842;
+  --reg-west-dot: #F07A54;
 
-  --reg-central-fill: #544020;
-  --reg-central-border: #9B763B;
-  --reg-central-dot: #E2AE55;
+  --reg-central-fill: #634B1A;
+  --reg-central-border: #B28832;
+  --reg-central-dot: #F4C152;
 
-  --reg-east-fill: #542B38;
-  --reg-east-border: #964E64;
-  --reg-east-dot: #D97894;
+  --reg-east-fill: #662642;
+  --reg-east-border: #B34B78;
+  --reg-east-dot: #F472A8;
 
-  --reg-south-fill: #22453A;
-  --reg-south-border: #42826E;
-  --reg-south-dot: #5BB89A;
+  --reg-south-fill: #1D523E;
+  --reg-south-border: #3D9473;
+  --reg-south-dot: #34D399;
 
-  --reg-northeast-fill: #1F444B;
-  --reg-northeast-border: #3C7F8A;
-  --reg-northeast-dot: #54B6C4;
+  --reg-northeast-fill: #462C6E;
+  --reg-northeast-border: #8358C2;
+  --reg-northeast-dot: #B78BFA;
 
   /* GI Density Choropleth (obsidian slate -> luminous saffron-terracotta) */
   --choro-0: #1F2630;

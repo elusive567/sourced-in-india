@@ -58,12 +58,12 @@
   ];
 
   const REGION_META = {
-    North: { className: 'region-north', dotColor: '#74A3D4', fill: '#2B3E54' },
-    West: { className: 'region-west', dotColor: '#E26D45', fill: '#5B3025' },
-    Central: { className: 'region-central', dotColor: '#E2AE55', fill: '#544020' },
-    East: { className: 'region-east', dotColor: '#D97894', fill: '#542B38' },
-    South: { className: 'region-south', dotColor: '#5BB89A', fill: '#22453A' },
-    Northeast: { className: 'region-northeast', dotColor: '#54B6C4', fill: '#1F444B' },
+    North: { className: 'region-north', dotColor: '#60A5FA', fill: '#21426B' },
+    West: { className: 'region-west', dotColor: '#F07A54', fill: '#6B3124' },
+    Central: { className: 'region-central', dotColor: '#F4C152', fill: '#634B1A' },
+    East: { className: 'region-east', dotColor: '#F472A8', fill: '#662642' },
+    South: { className: 'region-south', dotColor: '#34D399', fill: '#1D523E' },
+    Northeast: { className: 'region-northeast', dotColor: '#B78BFA', fill: '#462C6E' },
   };
 
   const CHORO_COLORS = ['#1F2630', '#4A3126', '#7A3E27', '#B54F2D', '#E26D45'];
