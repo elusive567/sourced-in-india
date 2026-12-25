@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sourced in India — Regional Shopping &amp; Craft Atlas</title>
+  <meta name="description" content="Explore India's regional specialties, GI-tagged textiles, handicrafts, spices, teas, jewelry, and authentic markets across 33 states and union territories.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23FBF7F0' stroke='%23C25232' stroke-width='2'/%3E%3Cpath d='M16 6L26 16L16 26L6 16Z' fill='%23C25232'/%3E%3Ccircle cx='16' cy='16' r='3.5' fill='%23FBF7F0'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="blockprint-rule" aria-hidden="true"></div>
+    <div class="container header-inner">
+      <div class="brand-lockup">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="2" y="2" width="32" height="32" rx="6" fill="#FBF7F0" stroke="#C25232" stroke-width="1.5"/>
+            <path d="M18 7.5L28.5 18L18 28.5L7.5 18L18 7.5Z" fill="#C25232"/>
+            <path d="M18 12.2L23.8 18L18 23.8L12.2 18L18 12.2Z" stroke="#FBF7F0" stroke-width="1.4"/>
+            <circle cx="18" cy="18" r="2" fill="#FBF7F0"/>
+          </svg>
+        </span>
+        <div>
+          <h1 class="brand-title">Sourced in India</h1>
+          <p class="brand-subtitle">A Regional Atlas of Artisans, Markets &amp; GI Heritage</p>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <p class="catalog-stats" id="catalogStats">Loading regional atlas…</p>
+        <button type="button" class="btn-shopping-list" id="openDrawerBtn" aria-haspopup="dialog" aria-controls="shoppingDrawer" aria-expanded="false">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/>
+            <path d="M3 6h18"/>
+            <path d="M16 10a4 4 0 0 1-8 0"/>
+          </svg>
+          <span>My Shopping List</span>
+          <span class="count-badge" id="shoppingCountBadge">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section class="controls-bar" aria-label="Search and filter specialties">
+      <div class="search-row">
+        <div class="search-field">
+          <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"/>
+            <path d="m21 21-4.3-4.3"/>
+          </svg>
+          <input
+            type="search"
+            id="searchInput"
+            class="search-input"
+            placeholder="Search states, crafts, spices, silk, or markets (e.g. silk, Jaipur, saffron)…"
+            autocomplete="off"
+            aria-label="Search states, specialties, descriptions, or markets"
+          >
+          <button type="button" class="search-clear" id="clearSearchBtn" hidden aria-label="Clear search">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 6 6 18"/>
+              <path d="m6 6 12 12"/>
+            </svg>
+          </button>
+        </div>
+
+        <div class="filter-status-group">
+          <span class="filter-summary" id="filterSummary" aria-live="polite"></span>
+          <button type="button" class="btn-link-reset" id="resetFiltersBtn" hidden>Reset filters</button>
+        </div>
+      </div>
+
+      <div class="filter-row">
+        <span class="filter-label">Region</span>
+        <div class="pill-group" id="regionFilters" role="group" aria-label="Filter by region"></div>
+      </div>
+
+      <div class="filter-row filter-row--categories">
+        <span class="filter-label">Category</span>
+        <div class="chip-group" id="categoryFilters" role="group" aria-label="Filter by category"></div>
+        <button type="button" class="chip chip--gi" id="giOnlyToggle" aria-pressed="false">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="8" r="6"/>
+            <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/>
+          </svg>
+          <span>GI-Tagged Only</span>
+        </button>
+      </div>
+    </section>
+
+    <div class="error-banner" id="loadError" role="alert" hidden></div>
+
+    <div class="workspace" id="workspace">
+      <section class="explorer-panel" aria-label="Browse Indian states and union territories">
+        <div class="explorer-header">
+          <div>
+            <h2 class="section-heading">Explore by State</h2>
+            <p class="section-subnote" id="explorerHint">Select any tile on the stylized map to inspect its craft heritage</p>
+          </div>
+
+          <div class="view-toggle" role="group" aria-label="Switch between map and list views">
+            <button type="button" class="toggle-btn is-active" id="viewMapBtn" aria-pressed="true">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="3" width="7" height="7" rx="1"/>
+                <rect x="14" y="3" width="7" height="7" rx="1"/>
+                <rect x="3" y="14" width="7" height="7" rx="1"/>
+                <rect x="14" y="14" width="7" height="7" rx="1"/>
+              </svg>
+              <span>Map</span>
+            </button>
+            <button type="button" class="toggle-btn" id="viewListBtn" aria-pressed="false">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="8" y1="6" x2="21" y2="6"/>
+                <line x1="8" y1="12" x2="21" y2="12"/>
+                <line x1="8" y1="18" x2="21" y2="18"/>
+                <circle cx="4" cy="6" r="1"/>
+                <circle cx="4" cy="12" r="1"/>
+                <circle cx="4" cy="18" r="1"/>
+              </svg>
+              <span>State List</span>
+            </button>
+          </div>
+        </div>
+
+        <div id="mapView" class="map-view">
+          <div class="tile-map-frame">
+            <div class="tile-map" id="tileMap" role="grid" aria-label="Stylized 9 by 9 map of Indian states and union territories"></div>
+          </div>
+          <div class="map-legend" id="mapLegend" aria-label="Region color key"></div>
+        </div>
+
+        <div id="listView" class="list-view" hidden>
+          <ul class="state-list" id="stateList" aria-label="Alphabetical list of states and union territories"></ul>
+        </div>
+      </section>
+
+      <section class="detail-panel" id="detailPanel" aria-live="polite">
+        <div class="match-strip" id="matchStrip" hidden>
+          <span class="match-strip-label" id="matchStripLabel">Matching states:</span>
+          <div class="match-strip-chips" id="matchStripChips"></div>
+        </div>
+        <div id="stateDetail" class="state-detail"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-note">
+        <strong>Sourced in India</strong> &mdash; An independent editorial guide celebrating India's Geographical Indication (GI) traditions, weavers' cooperatives, and historic bazaars. Always confirm hours and authenticity tags locally.
+      </p>
+      <p class="footer-meta">
+        Zero-framework static web app &middot; Data curated in <code>data/specialties.json</code>
+      </p>
+    </div>
+  </footer>
+
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside
+    class="shopping-drawer"
+    id="shoppingDrawer"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="drawerTitle"
+    aria-hidden="true"
+  >
+    <div class="drawer-header">
+      <div>
+        <h2 id="drawerTitle" class="drawer-title">My India Shopping List</h2>
+        <p class="drawer-stats" id="drawerStats">0 items saved</p>
+      </div>
+      <button type="button" class="icon-close-btn" id="closeDrawerBtn" aria-label="Close shopping list">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6 6 18"/>
+          <path d="m6 6 12 12"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="drawer-body" id="drawerBody"></div>
+
+    <div class="drawer-footer">
+      <button type="button" class="btn-primary-copy" id="copyChecklistBtn">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect width="14" height="14" x="8" y="8" rx="2" ry="2"/>
+          <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>
+        </svg>
+        <span id="copyChecklistLabel">Copy Checklist</span>
+      </button>
+      <div class="drawer-secondary-actions">
+        <button type="button" class="btn-secondary-subtle" id="clearCheckedBtn">Clear Checked</button>
+        <button type="button" class="btn-secondary-subtle btn-secondary-danger" id="clearAllBtn">Clear All</button>
+      </div>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>

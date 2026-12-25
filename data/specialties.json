@@ -1,0 +1,2526 @@
+[
+  {
+    "id": "jammu-kashmir",
+    "code": "JK",
+    "name": "Jammu & Kashmir",
+    "region": "North",
+    "tagline": "Hand-spun pashmina, walnut woodwork & crimson saffron",
+    "gridPos": { "row": 1, "col": 4 },
+    "specialties": [
+      {
+        "name": "Kani & Pashmina Shawls",
+        "category": "Textiles",
+        "giTagged": true,
+        "description": "Ultra-fine shawls woven from Changthangi cashmere goat down, hand-spun on wooden yinder wheels and patterned either with tiny wooden bobbins (kani) or needle embroidery (sozni). Authentic pieces feel feather-light yet retain extraordinary warmth.",
+        "buyingTip": "Look for the official GI hologram tag from the Craft Development Institute (CDI), Srinagar, and ask to inspect the weave under light for subtle hand-spun irregularities rather than perfectly uniform machine threads.",
+        "places": [
+          {
+            "name": "Zaina Kadal & Downtown Srinagar",
+            "type": "Historic Textile Quarter",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Zaina+Kadal+Market+Srinagar+Jammu+and+Kashmir+India"
+          },
+          {
+            "name": "Kashmir Government Arts Emporium",
+            "type": "Government Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kashmir+Government+Arts+Emporium+Residency+Road+Srinagar+India"
+          },
+          {
+            "name": "Kanihama Craft Village",
+            "type": "Craft Village",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kanihama+Handloom+Village+Budgam+Kashmir+India"
+          }
+        ]
+      },
+      {
+        "name": "Pampore Mongra Saffron",
+        "category": "Spices & Food",
+        "giTagged": true,
+        "description": "Harvested each autumn from the karewa clay plateaus near Pampore, Kashmiri saffron is prized for its deep crimson stigmas, intense floral aroma, and high crocin concentration. Mongra grade contains only the potent red tips with zero yellow style attached.",
+        "buyingTip": "Test a strand in warm water: real saffron releases a bright golden-yellow tint slowly over 10–15 minutes while keeping its deep red color, whereas dyed fakes bleed instant dark red.",
+        "places": [
+          {
+            "name": "India International Kashmir Saffron Trade Centre (Pampore)",
+            "type": "Spice Exchange",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kashmir+Saffron+Trade+Centre+Pampore+India"
+          },
+          {
+            "name": "Lethpora Saffron Market",
+            "type": "Growers' Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lethpora+Saffron+Market+Pulwama+Kashmir+India"
+          }
+        ]
+      },
+      {
+        "name": "Walnut Wood Carving",
+        "category": "Handicrafts",
+        "giTagged": true,
+        "description": "Seasoned Kashmiri walnut wood is chiselled into intricate chinar leaf, lotus, and lattice motifs for jewel boxes, folding tables, and trays. The natural dark grain polishes to a rich satin luster using traditional beeswax and linseed oil finishes.",
+        "buyingTip": "Check that the box is carved from a single solid slab with tight dovetail joinery and a cool, dense weight; avoid stained deodar or pine imitations that smell strongly of resin.",
+        "places": [
+          {
+            "name": "Residency Road Craft Shops",
+            "type": "Artisan Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Residency+Road+Srinagar+Handicrafts+Market+India"
+          },
+          {
+            "name": "Polo View Market",
+            "type": "Heritage Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Polo+View+Market+Srinagar+Jammu+and+Kashmir+India"
+          }
+        ]
+      },
+      {
+        "name": "Kahwa Tea Blend",
+        "category": "Tea & Coffee",
+        "giTagged": false,
+        "description": "A warming ceremonial green tea infused with green cardamom, cinnamon bark, cloves, and Kashmiri rose petals, traditionally steeped in a brass samovar and served with slivered almonds and saffron.",
+        "buyingTip": "Buy loose-leaf blends in airtight tins where whole cardamom pods and dried rose petals are clearly visible, rather than sugary instant premix powders.",
+        "places": [
+          {
+            "name": "Lal Chowk Spice & Dry Fruit Market",
+            "type": "Local Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lal+Chowk+Dry+Fruit+Market+Srinagar+India"
+          },
+          {
+            "name": "Raghunath Bazaar",
+            "type": "Historic Bazaar",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Raghunath+Bazaar+Jammu+India"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ladakh",
+    "code": "LA",
+    "name": "Ladakh",
+    "region": "North",
+    "tagline": "High-altitude cashmere, turquoise silver & sea buckthorn",
+    "gridPos": { "row": 1, "col": 5 },
+    "specialties": [
+      {
+        "name": "Changthangi Pashmina Wool",
+        "category": "Textiles",
+        "giTagged": true,
+        "description": "Sourced directly from nomadic Changpa herders on the 14,000-foot Changthang plateau, Ladakhi pashmina is prized in its raw undyed ivory, taupe, and charcoal tones. Local cooperatives weave minimalist, contemporary stoles and throws.",
+        "buyingTip": "Purchase from herder-backed cooperatives to ensure fair wages and true Changthang origin; raw natural shades cost slightly less than embroidered pieces and are hardest to fake.",
+        "places": [
+          {
+            "name": "Looms of Ladakh Cooperative",
+            "type": "Artisan Cooperative",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Looms+of+Ladakh+Leh+India"
+          },
+          {
+            "name": "Leh Main Bazaar",
+            "type": "Town Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Main+Bazaar+Leh+Ladakh+India"
+          }
+        ]
+      },
+      {
+        "name": "Ladakhi Silver & Turquoise Jewelry",
+        "category": "Jewelry",
+        "giTagged": false,
+        "description": "Heirloom-style necklaces, cuffs, and perak-inspired pendants handcrafted from sterling silver inlaid with matrix turquoise, red coral, and amber beads. Bold geometric filigree reflects Himalayan Buddhist artistry.",
+        "buyingTip": "Real Tibetan-style turquoise feels slightly cool and shows organic brown-black webbing; bright uniform plastic-feeling stones are usually dyed howlite or resin.",
+        "places": [
+          {
+            "name": "Tibetan Market (Leh)",
+            "type": "Artisan Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tibetan+Market+Leh+Ladakh+India"
+          },
+          {
+            "name": "Choglamsar Craft Area",
+            "type": "Craft Community",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Choglamsar+Market+Leh+Ladakh+India"
+          }
+        ]
+      },
+      {
+        "name": "Sea Buckthorn Elixir & Oil",
+        "category": "Beauty & Wellness",
+        "giTagged": true,
+        "description": "Wild-harvested along the icy banks of the Indus and Nubra rivers, Ladakhi sea buckthorn (tsestalulu) yields vibrant amber berries rich in omega-7 fatty acids and vitamin C. It is pressed into tart tonics, herbal teas, and restorative facial oils.",
+        "buyingTip": "For skincare oil, pick cold-pressed dark amber glass bottles listing pure Hippophae rhamnoides seed or pulp oil without added mineral oils.",
+        "places": [
+          {
+            "name": "Ladakh Apricot & Seabuckthorn Co-op",
+            "type": "Local Cooperative",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Leh+Main+Bazaar+Organic+Store+Ladakh+India"
+          },
+          {
+            "name": "Diskit Market (Nubra Valley)",
+            "type": "Valley Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Diskit+Market+Nubra+Valley+Ladakh+India"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "punjab",
+    "code": "PB",
+    "name": "Punjab",
+    "region": "North",
+    "tagline": "Geometric phulkari silks, leather juttis & warm spice blends",
+    "gridPos": { "row": 2, "col": 3 },
+    "specialties": [
+      {
+        "name": "Phulkari Dupattas",
+        "category": "Textiles",
+        "giTagged": true,
+        "description": "Literally meaning 'flower work,' phulkari transforms hand-spun khaddar cotton with dense geometric satin-stitch embroidery worked from the reverse side in lustrous untwisted silk (pat) threads of marigold, vermilion, and magenta.",
+        "buyingTip": "Flip the fabric over: hand-embroidered phulkari shows neat parallel vertical or horizontal stitches on the reverse, while machine work displays tangled bobbin knots.",
+        "places": [
+          {
+            "name": "Hall Bazaar (Amritsar)",
+            "type": "Historic Bazaar",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hall+Bazaar+Amritsar+Punjab+India"
+          },
+          {
+            "name": "Phulkari Government Emporium (Patiala)",
+            "type": "Government Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Phulkari+Punjab+Government+Emporium+Patiala+India"
+          },
+          {
+            "name": "Adalat Bazaar (Patiala)",
+            "type": "Traditional Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Adalat+Bazaar+Patiala+Punjab+India"
+          }
+        ]
+      },
+      {
+        "name": "Punjabi Juttis",
+        "category": "Handicrafts",
+        "giTagged": false,
+        "description": "Symmetrical, slip-on leather shoes with flat soles and curved uppers lavishly adorned with dabka, zari, ghungroo beads, or silk threadwork. Traditionally built with zero distinction between left and right foot so they mold to the wearer.",
+        "buyingTip": "Choose genuine vegetable-tanned leather linings with double-padded insoles and hand-stitched cotton thread along the outer rim rather than glued synthetic soles.",
+        "places": [
+          {
+            "name": "Katra Jaimal Singh",
+            "type": "Heritage Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Katra+Jaimal+Singh+Market+Amritsar+Punjab+India"
+          },
+          {
+            "name": "Anardana Chowk (Patiala)",
+            "type": "Craft Bazaar",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Anardana+Chowk+Patiala+Punjab+India"
+          }
+        ]
+      },
+      {
+        "name": "Amritsari Wadiyan & Papad",
+        "category": "Spices & Food",
+        "giTagged": false,
+        "description": "Sun-dried lentil dumplings and hand-rolled crisp papads boldly seasoned with whole black pepper, asafoetida, cumin, and ajwain. A hallmark pantry staple of Amritsari home cooking.",
+        "buyingTip": "Ask for mild ('fika') vs. spiced ('teekha') batches and opt for freshly sun-cured pieces stored in breathable paper bags rather than oily plastic packets.",
+        "places": [
+          {
+            "name": "Majith Mandi (Amritsar)",
+            "type": "Wholesale Spice Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Majith+Mandi+Amritsar+Punjab+India"
+          },
+          {
+            "name": "Lawrence Road Market",
+            "type": "Food & Shopping Street",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lawrence+Road+Amritsar+Punjab+India"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "himachal-pradesh",
+    "code": "HP",
+    "name": "Himachal Pradesh",
+    "region": "North",
+    "tagline": "Himalayan valley teas, geometric weaves & miniature scrolls",
+    "gridPos": { "row": 2, "col": 4 },
+    "specialties": [
+      {
+        "name": "Kullu Shawls",
+        "category": "Textiles",
+        "giTagged": true,
+        "description": "Warm woollen shawls woven on pit and frame looms across the Kullu Valley, instantly recognizable by bold geometric patti borders inspired by Himalayan peaks, temple roofs, and local wildflowers.",
+        "buyingTip": "Handloom Kullu shawls feature bright borders interlocked seamlessly into the body weave without loose floating threads across the back.",
+        "places": [
+          {
+            "name": "Bhuttico Cooperative (Bhuntar)",
+            "type": "Weavers' Cooperative",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bhuttico+Weavers+Cooperative+Bhuntar+Kullu+India"
+          },
+          {
+            "name": "Himachal Emporium (The Mall, Shimla)",
+            "type": "Government Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Himachal+Emporium+Mall+Road+Shimla+India"
+          }
+        ]
+      },
+      {
+        "name": "Kangra Orthodox Tea",
+        "category": "Tea & Coffee",
+        "giTagged": true,
+        "description": "Grown along the misty slopes of the Dhauladhar range since the 19th century, Kangra tea produces delicate amber-gold liquors with sweet vegetal notes and a lingering muscatel-like brightness.",
+        "buyingTip": "First-flush spring green and black orthodox leaf teas offer the most complex floral aroma; check the harvest date and garden estate name on the caddy.",
+        "places": [
+          {
+            "name": "Wah Tea Estate (Palampur)",
+            "type": "Tea Estate",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Wah+Tea+Estate+Palampur+Himachal+Pradesh+India"
+          },
+          {
+            "name": "Palampur Cooperative Tea Factory",
+            "type": "Tea Cooperative",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Palampur+Cooperative+Tea+Factory+Himachal+Pradesh+India"
+          }
+        ]
+      },
+      {
+        "name": "Chamba Rumal",
+        "category": "Handicrafts",
+        "giTagged": true,
+        "description": "Intricate ceremonial handkerchiefs embroidered on fine unbleached muslin using a double-satin stitch (do-rukha) so that scenes of Krishna, floral garlands, and peacocks appear virtually identical on both sides.",
+        "buyingTip": "Verify that there is no backing fabric hiding knots—a genuine Chamba rumal displays crisp, mirror-image imagery front and back.",
+        "places": [
+          {
+            "name": "Bhuri Singh Museum Craft Shop (Chamba)",
+            "type": "Museum Shop",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bhuri+Singh+Museum+Chamba+Himachal+Pradesh+India"
+          },
+          {
+            "name": "Chamba Chowgan Bazaar",
+            "type": "Local Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Chowgan+Market+Chamba+Himachal+Pradesh+India"
+          }
+        ]
+      },
+      {
+        "name": "Wild Himalayan Apricot Oil",
+        "category": "Beauty & Wellness",
+        "giTagged": false,
+        "description": "Cold-pressed from the kernels of hardy wild chulli apricots growing across Kinnaur and Shimla hills, this silky oil absorbs effortlessly for skin, hair, and traditional winter massage.",
+        "buyingTip": "Pure chulli oil smells subtly nutty and sweet like marzipan and has a clear pale-gold hue without heavy synthetic fragrance.",
+        "places": [
+          {
+            "name": "Lower Bazaar (Shimla)",
+            "type": "Town Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lower+Bazaar+Shimla+Himachal+Pradesh+India"
+          },
+          {
+            "name": "Manali Mall Road",
+            "type": "Town Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mall+Road+Manali+Himachal+Pradesh+India"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "uttarakhand",
+    "code": "UK",
+    "name": "Uttarakhand",
+    "region": "North",
+    "tagline": "Sacred aipan art, buransh nectar & Kumaoni copperware",
+    "gridPos": { "row": 2, "col": 5 },
+    "specialties": [
+      {
+        "name": "Aipan Ritual Art",
+        "category": "Handicrafts",
+        "giTagged": true,
+        "description": "Traditional Kumaoni folk art painted in crisp white rice-flour paste (biswar) over deep terracotta-ochre (geru) grounds. Today artisans also render auspicious geometric mandalas on cotton table runners, trays, and framed prints.",
+        "buyingTip": "Look for slightly tactile hand-drawn linework with authentic motifs such as Laxmi footprints, conch shells, and floral creepers rather than glossy inkjet stickers.",
+        "places": [
+          {
+            "name": "Lala Bazaar (Almora)",
+            "type": "Historic Bazaar",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lala+Bazaar+Almora+Uttarakhand+India"
+          },
+          {
+            "name": "Mall Road (Nainital)",
+            "type": "Local Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mall+Road+Nainital+Uttarakhand+India"
+          }
+        ]
+      },
+      {
+        "name": "Buransh (Rhododendron) Squash & Tea",
+        "category": "Tea & Coffee",
+        "giTagged": false,
+        "description": "Brewed from crimson Himalayan rhododendron blossoms hand-collected in spring, buransh produces a ruby-red floral cordial and delicate herbal infusion celebrated locally for cooling refreshment.",
+        "buyingTip": "Choose small-batch cooperative bottles with high real flower extract and minimal preservatives; avoid neon-pink syrups flavored only with essence.",
+        "places": [
+          {
+            "name": "Paltan Bazaar (Dehradun)",
+            "type": "Historic Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Paltan+Bazaar+Dehradun+Uttarakhand+India"
+          },
+          {
+            "name": "Bara Bazaar (Nainital)",
+            "type": "Local Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bara+Bazaar+Mallital+Nainital+India"
+          }
+        ]
+      },
+      {
+        "name": "Bhotiya Woollen Blankets & Rugs",
+        "category": "Textiles",
+        "giTagged": true,
+        "description": "Hand-knotted dan carpets and thick thulma blankets crafted by Bhotiya weavers in the high valleys of Munsiyari and Almora using natural sheep wool dyed with walnut husks, indigo, and local roots.",
+        "buyingTip": "Natural vegetable-dyed pieces soften beautifully with age and show subtle tonal variations across the pile instead of flat neon coloring.",
+        "places": [
+          {
+            "name": "Almora Tamta & Weavers Quarter",
+            "type": "Artisan Quarter",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tamta+Mohalla+Almora+Uttarakhand+India"
+          },
+          {
+            "name": "Munsiyari Market",
+            "type": "Mountain Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Munsiyari+Market+Pithoragarh+Uttarakhand+India"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "haryana",
+    "code": "HR",
+    "name": "Haryana",
+    "region": "North",
+    "tagline": "Panipat dhurrie looms, terracotta pottery & brassware",
+    "gridPos": { "row": 3, "col": 3 },
+    "specialties": [
+      {
+        "name": "Panipat Handloom Dhurries",
+        "category": "Textiles",
+        "giTagged": false,
+        "description": "Durable flat-woven cotton dhurries, throw blankets, and khes bedspreads from Panipat—one of India's historic textile capitals—featuring graphic stripes, block motifs, and cheerful natural-cotton palettes.",
+        "buyingTip": "Feel the weight and count the weft density; tightly beaten pure-cotton dhurries lie flat without curling at the corners and reverse cleanly on both sides.",
+        "places": [
+          {
+            "name": "Pachranga Bazaar (Panipat)",
+            "type": "Textile Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pachranga+Bazaar+Panipat+Haryana+India"
+          },
+          {
+            "name": "Sadar Bazaar (Gurugram)",
+            "type": "Local Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sadar+Bazaar+Gurugram+Haryana+India"
+          }
+        ]
+      },
+      {
+        "name": "Rewari Handcrafted Brassware",
+        "category": "Handicrafts",
+        "giTagged": false,
+        "description": "Traditional tathera metalworkers in Rewari beat and spin thick sheets of brass into heirloom kalash pitchers, cooking handis, parats, and hammered serving platters that build a warm golden patina.",
+        "buyingTip": "Solid hammered brass feels markedly heavier than thin electroplated steel; tap the rim lightly—pure brass produces a long, clear resonant ring.",
+        "places": [
+          {
+            "name": "Khasapura Brass Market (Rewari)",
+            "type": "Metalware Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Khasapura+Rewari+Brass+Market+Haryana+India"
+          },
+          {
+            "name": "Surajkund Crafts Mela Ground",
+            "type": "Seasonal Crafts Fair",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Surajkund+Crafts+Mela+Faridabad+Haryana+India"
+          }
+        ]
+      },
+      {
+        "name": "Sarkanda Reed Baskets (Muddhas)",
+        "category": "Handicrafts",
+        "giTagged": false,
+        "description": "Light, sculptural stools, storage baskets, and woven trays bound from golden river reed stalks (sarkanda) and bright cotton cords by village women across rural Haryana.",
+        "buyingTip": "Check that the reed bundles are firmly bound with doubled cotton twine and free of green dampness or sharp split edges.",
+        "places": [
+          {
+            "name": "Faridabad Old Market",
+            "type": "Local Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Old+Faridabad+Market+Haryana+India"
+          },
+          {
+            "name": "Kurukshetra Sector 17 & Main Bazaar",
+            "type": "Town Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Main+Bazaar+Thanesar+Kurukshetra+Haryana+India"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "delhi",
+    "code": "DL",
+    "name": "Delhi",
+    "region": "North",
+    "tagline": "Pan-Indian emporiums, centuries-old spice lanes & kundan silver",
+    "gridPos": { "row": 3, "col": 4 },
+    "specialties": [
+      {
+        "name": "Khari Baoli Whole Spices & Dry Fruits",
+        "category": "Spices & Food",
+        "giTagged": false,
+        "description": "Operating since the Mughal era, Khari Baoli is Asia's largest wholesale spice bazaar, overflowing with sacks of green cardamom, black stone flower, Kashmiri chilies, rose petals, and saffron.",
+        "buyingTip": "Skip pre-ground pouches for maximum freshness; buy whole spices from high-turnover shops on the upper lanes and inspect green cardamom pods for plump, bright-green shells.",
+        "places": [
+          {
+            "name": "Khari Baoli Spice Market",
+            "type": "Historic Wholesale Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Khari+Baoli+Spice+Market+Old+Delhi+India"
+          },
+          {
+            "name": "Gadodia Market",
+            "type": "Spice Complex",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gadodia+Market+Khari+Baoli+Delhi+India"
+          }
+        ]
+      },
+      {
+        "name": "Curated State Crafts & Handlooms",
+        "category": "Handicrafts",
+        "giTagged": false,
+        "description": "New Delhi serves as India's finest single-city showcase for authentic regional crafts, bringing fixed-price masterworks from every state—from Dokra bronzes and Madhubani scrolls to handwoven sarees—under one roof.",
+        "buyingTip": "Start at Central Cottage Industries Emporium or Baba Kharak Singh Marg state emporiums to learn fair baseline prices and GI hallmarks before bargaining in street bazaars.",
+        "places": [
+          {
+            "name": "Dilli Haat (INA)",
+            "type": "Open-Air Craft Bazaar",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Dilli+Haat+INA+New+Delhi+India"
+          },
+          {
+            "name": "Central Cottage Industries Emporium",
+            "type": "Government Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Central+Cottage+Industries+Emporium+Janpath+New+Delhi+India"
+          },
+          {
+            "name": "State Emporiums (Baba Kharak Singh Marg)",
+            "type": "Emporium Row",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Baba+Kharak+Singh+Marg+State+Emporiums+New+Delhi+India"
+          }
+        ]
+      },
+      {
+        "name": "Old Delhi Silver & Meenakari Jewelry",
+        "category": "Jewelry",
+        "giTagged": false,
+        "description": "Tucked inside Dariba Kalan's narrow lane are fifth-generation silversmiths crafting antique-finish jhumkas, oxidized tribal chokers, and delicate enamel-backed kundan ornaments.",
+        "buyingTip": "Ask for the 925 sterling hallmark stamp on silver items and compare per-gram making charges across two or three established shops on the lane.",
+        "places": [
+          {
+            "name": "Dariba Kalan Silver Market",
+            "type": "Historic Jewelry Lane",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Dariba+Kalan+Chandni+Chowk+Delhi+India"
+          },
+          {
+            "name": "Kinari Bazaar",
+            "type": "Bridal & Trim Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kinari+Bazaar+Chandni+Chowk+Delhi+India"
+          }
+        ]
+      },
+      {
+        "name": "Rosewater & Artisanal Attars",
+        "category": "Beauty & Wellness",
+        "giTagged": false,
+        "description": "Historic perfumeries around Old Delhi carry pure sandalwood-based attars, distilled khus (vetiver), mogra jasmine oils, and fragrant floral waters bottled in hand-cut glass flacons.",
+        "buyingTip": "True alcohol-free attar stays close to the skin and evolves softly over hours rather than projecting a sharp alcoholic opening note.",
+        "places": [
+          {
+            "name": "Gulab Singh Johrimal (Dariba Kalan)",
+            "type": "Heritage Perfumery",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gulab+Singh+Johrimal+Dariba+Kalan+Delhi+India"
+          },
+          {
+            "name": "Khan Market Perfumeries",
+            "type": "Boutique Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Khan+Market+New+Delhi+India"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "uttar-pradesh",
+    "code": "UP",
+    "name": "Uttar Pradesh",
+    "region": "North",
+    "tagline": "Banarasi brocades, chikankari muslin & Kannauj earth perfumes",
+    "gridPos": { "row": 3, "col": 5 },
+    "specialties": [
+      {
+        "name": "Banarasi Silk Brocade",
+        "category": "Textiles",
+        "giTagged": true,
+        "description": "Opulent Varanasi silks woven on jacquard and pit looms with shimmering gold and silver zari forming Mughal floral vines (jaal), paisley butis, and shikargah motifs. Each heirloom saree can take weeks or months to finish.",
+        "buyingTip": "Check the back of the pallu: authentic handloom Banarasi displays floating silk weft threads between motifs, and look for the Silk Mark India tag plus a GI certificate.",
+        "places": [
+          {
+            "name": "Vishwanath Gali & Thatheri Bazaar",
+            "type": "Historic Textile Quarter",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Thatheri+Bazaar+Varanasi+Uttar+Pradesh+India"
+          },
+          {
+            "name": "Madanpura Weavers Colony",
+            "type": "Weaving Cluster",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Madanpura+Silk+Weavers+Varanasi+India"
+          },
+          {
+            "name": "Gangotri UP State Emporium (Lucknow)",
+            "type": "Government Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gangotri+UP+Handloom+Emporium+Hazratganj+Lucknow+India"
+          }
+        ]
+      },
+      {
+        "name": "Lucknowi Chikankari",
+        "category": "Textiles",
+        "giTagged": true,
+        "description": "Delicate shadow-work white-on-white or pastel hand embroidery featuring up to 32 traditional stitches—such as bakhiya, phanda, and jaali—worked across airy muslin, mulmul, chanderi, and georgette.",
+        "buyingTip": "Genuine hand-done chikankari has slight natural variation between repeated flowers and faint washable indigo block-print traces near the seam on unwashed pieces.",
+        "places": [
+          {
+            "name": "Chowk Market (Lucknow)",
+            "type": "Historic Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Chowk+Chikankari+Market+Lucknow+Uttar+Pradesh+India"
+          },
+          {
+            "name": "Janpath Market (Hazratganj)",
+            "type": "Craft Bazaar",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Janpath+Market+Hazratganj+Lucknow+India"
+          }
+        ]
+      },
+      {
+        "name": "Kannauj Attar (Mitti & Rose)",
+        "category": "Beauty & Wellness",
+        "giTagged": true,
+        "description": "Distilled over wood fires in copper deg stills and bamboo bhapka condensers, Kannauj attars capture pure botanical scents—including the legendary Mitti Attar, which bottles the fragrance of monsoon rain on baked earth—into aged sandalwood oil.",
+        "buyingTip": "Ask specifically for 'deg-bhapka' distilled oil in sandalwood base rather than cheaper DPG (dipropylene glycol) synthetic-blend roll-ons.",
+        "places": [
+          {
+            "name": "Kannauj Perfumery Quarter (Sadar Bazaar)",
+            "type": "Distillery Town",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sadar+Bazaar+Kannauj+Perfume+Market+Uttar+Pradesh+India"
+          },
+          {
+            "name": "Aminabad Attar Shops (Lucknow)",
+            "type": "Historic Bazaar",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Aminabad+Market+Lucknow+Uttar+Pradesh+India"
+          }
+        ]
+      },
+      {
+        "name": "Agra Pietra Dura Marble Inlay",
+        "category": "Handicrafts",
+        "giTagged": false,
+        "description": "Descendants of Taj Mahal artisans hand-carve tiny channels into luminous Makrana marble and inlay precision-cut semi-precious stones like lapis lazuli, malachite, jasper, and mother-of-pearl into tabletops and coasters.",
+        "buyingTip": "Shine a phone flashlight closely against a white marble piece: real translucent Makrana marble glows warmly beneath the surface, whereas opaque soapstone stays flat.",
+        "places": [
+          {
+            "name": "Sadar Bazaar (Agra)",
+            "type": "Craft Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sadar+Bazaar+Agra+Uttar+Pradesh+India"
+          },
+          {
+            "name": "Taj Ganj Marble Workshops",
+            "type": "Artisan Quarter",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Taj+Ganj+Marble+Inlay+Agra+India"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sikkim",
+    "code": "SK",
+    "name": "Sikkim",
+    "region": "Northeast",
+    "tagline": "Organic Temi estate tea, fiery dalle chili & thangka art",
+    "gridPos": { "row": 3, "col": 6 },
+    "specialties": [
+      {
+        "name": "Temi Organic Tea",
+        "category": "Tea & Coffee",
+        "giTagged": false,
+        "description": "Harvested from Sikkim's sole historic tea estate cascading down cloud-kissed slopes near Namchi, 100% certified organic Temi tea offers crisp golden-amber cups with notes of spring blossoms and sweet peach.",
+        "buyingTip": "Look for authentic silver-foil tins labeled 'Temi Tea Estate — Government of Sikkim' and choose first-flush leaves for delicate floral aroma.",
+        "places": [
+          {
+            "name": "Temi Tea Estate Factory Shop",
+            "type": "Tea Estate",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Temi+Tea+Estate+Namchi+Sikkim+India"
+          },
+          {
+            "name": "MG Marg (Gangtok)",
+            "type": "Town Promenade",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=MG+Marg+Gangtok+Sikkim+India"
+          }
+        ]
+      },
+      {
+        "name": "Dalle Khursani Chili Pickle",
+        "category": "Spices & Food",
+        "giTagged": true,
+        "description": "Tiny round cherry-red Himalayan chilies packing an intense, fruity heat preserved in mustard oil, garlic, and bamboo shoots or sold dried whole. A beloved staple across Sikkimese kitchens.",
+        "buyingTip": "Pick small-batch glass jars from Gangtok's organic stalls showing visible whole round chilies and clear mustard oil without artificial red coloring.",
+        "places": [
+          {
+            "name": "Lal Bazaar (Kanchenjunga Shopping Complex)",
+            "type": "Local Farmers' Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lal+Bazaar+Gangtok+Sikkim+India"
+          },
+          {
+            "name": "Sikkim Organic Market",
+            "type": "Produce Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sikkim+Organic+Market+Gangtok+India"
+          }
+        ]
+      },
+      {
+        "name": "Lepcha Weaves & Thangka Scrolls",
+        "category": "Handicrafts",
+        "giTagged": false,
+        "description": "Bold striped cotton textiles woven on backstrap looms by the indigenous Lepcha community alongside exquisitely detailed Buddhist thangka paintings rendered in mineral pigments on primed cotton canvas.",
+        "buyingTip": "Buy from the Directorate of Handicrafts and Handloom in Gangtok, where student and master artisans sign their pieces at transparent fixed rates.",
+        "places": [
+          {
+            "name": "Directorate of Handicrafts & Handloom",
+            "type": "Government Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Directorate+of+Handicrafts+and+Handloom+Gangtok+Sikkim+India"
+          },
+          {
+            "name": "Namchi Central Park Market",
+            "type": "Town Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Central+Park+Market+Namchi+Sikkim+India"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "arunachal-pradesh",
+    "code": "AR",
+    "name": "Arunachal Pradesh",
+    "region": "Northeast",
+    "tagline": "Tribal backstrap textiles, bamboo craft & Monpa carpets",
+    "gridPos": { "row": 3, "col": 8 },
+    "specialties": [
+      {
+        "name": "Apatani & Adi Handwoven Textiles",
+        "category": "Textiles",
+        "giTagged": true,
+        "description": "Vibrant geometric wraps, jackets, and table runners woven on portable loin looms by Apatani, Adi, and Nyishi artisans using crimson, indigo, saffron, and black cotton yarns inspired by forest flora and ancestral myths.",
+        "buyingTip": "Authentic loin-loom textiles measure narrower in width (usually 18–24 inches) with stitched panel joins—a hallmark of traditional hand weaving.",
+        "places": [
+          {
+            "name": "Government Craft Centre & Emporium (Itanagar)",
+            "type": "Government Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Government+Craft+Centre+Emporium+Itanagar+Arunachal+Pradesh+India"
+          },
+          {
+            "name": "Hapoli Market (Ziro Valley)",
+            "type": "Tribal Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hapoli+Market+Ziro+Arunachal+Pradesh+India"
+          }
+        ]
+      },
+      {
+        "name": "Cane & Bamboo Basketry",
+        "category": "Handicrafts",
+        "giTagged": false,
+        "description": "Feather-light yet extraordinarily sturdy woven hats, winnowing trays, storage vessels, and tea coasters crafted entirely from split jungle bamboo and cane without metal nails or glues.",
+        "buyingTip": "Look for even, tight rim bindings and smoke-cured golden-brown bamboo, which naturally resists moisture and insects.",
+        "places": [
+          {
+            "name": "Ganga Market (Itanagar)",
+            "type": "Town Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ganga+Market+Itanagar+Arunachal+Pradesh+India"
+          },
+          {
+            "name": "Pasighat Craft Emporium",
+            "type": "Craft Centre",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pasighat+Main+Market+Arunachal+Pradesh+India"
+          }
+        ]
+      },
+      {
+        "name": "Monpa Handmade Paper & Carpets",
+        "category": "Handicrafts",
+        "giTagged": true,
+        "description": "Textured cream paper pulped from the bark of the sukso (shugu sheng) tree in Tawang, paired with high-knot woollen Monpa dragon carpets originally woven for monasteries and high-altitude homes.",
+        "buyingTip": "Hold Monpa handmade paper up to the light to see long translucent bark fibers interlaced organically across the sheet.",
+        "places": [
+          {
+            "name": "Tawang Old Market",
+            "type": "Mountain Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Old+Market+Tawang+Arunachal+Pradesh+India"
+          },
+          {
+            "name": "Bomdila Craft Centre",
+            "type": "Craft Cooperative",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bomdila+Craft+Centre+Arunachal+Pradesh+India"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rajasthan",
+    "code": "RJ",
+    "name": "Rajasthan",
+    "region": "West",
+    "tagline": "Block-printed cottons, blue ceramics & royal gemstone craft",
+    "gridPos": { "row": 4, "col": 2 },
+    "specialties": [
+      {
+        "name": "Jaipur Blue Pottery",
+        "category": "Handicrafts",
+        "giTagged": true,
+        "description": "A luminous, non-clay ceramic made from ground quartz stone, fuller's earth, glass, and gum—hand-painted in cobalt, turquoise, and saffron floral motifs and low-fired to a crisp glossy glaze.",
+        "buyingTip": "True Jaipur blue pottery is noticeably heavier and smoother than painted terracotta, with a slightly matte-white quartz underside at the unglazed foot ring.",
+        "places": [
+          {
+            "name": "Kripal Kumbh (Bani Park)",
+            "type": "Artisan Studio",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kripal+Kumbh+Jaipur+Rajasthan+India"
+          },
+          {
+            "name": "Rajasthali Government Emporium",
+            "type": "Government Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Rajasthali+Emporium+MI+Road+Jaipur+India"
+          },
+          {
+            "name": "Kot Jewar Pottery Village",
+            "type": "Craft Village",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kot+Jewar+Blue+Pottery+Village+Jaipur+India"
+          }
+        ]
+      },
+      {
+        "name": "Bagru & Sanganer Block Prints",
+        "category": "Textiles",
+        "giTagged": true,
+        "description": "Hand-carved teakwood blocks dipped in natural indigo, madder root, pomegranate rind, and iron-rust paste are stamped rhythmically onto crisp mulmul cotton, quilts (razai), and table linens.",
+        "buyingTip": "Inspect repeated motifs up close: genuine hand block printing reveals tiny alignment overlaps and gentle ink bleeding on the reverse side of fine cotton.",
+        "places": [
+          {
+            "name": "Bagru Chhipa Mohalla",
+            "type": "Craft Village",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bagru+Hand+Block+Print+Village+Jaipur+India"
+          },
+          {
+            "name": "Anokhi Museum & Sanganer Workshops",
+            "type": "Heritage Village",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sanganer+Block+Printing+Market+Jaipur+India"
+          },
+          {
+            "name": "Bapu Bazaar (Jaipur)",
+            "type": "Iconic Bazaar",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bapu+Bazaar+Jaipur+Rajasthan+India"
+          }
+        ]
+      },
+      {
+        "name": "Meenakari & Polki Jewelry",
+        "category": "Jewelry",
+        "giTagged": false,
+        "description": "Jaipur's legendary goldsmithing pairs uncut flat diamonds (polki) set in pure gold foil (kundan) on the front with vivid jewel-toned vitreous enamel (meenakari) scenes hidden on the reverse side.",
+        "buyingTip": "Always check the reverse enamel for sharp feathered contours without air bubbles, and request a certified gemological invoice on precious stone purchases.",
+        "places": [
+          {
+            "name": "Johari Bazaar (Jaipur)",
+            "type": "Historic Jewelry Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Johari+Bazaar+Jaipur+Rajasthan+India"
+          },
+          {
+            "name": "Sardar Market / Clock Tower (Jodhpur)",
+            "type": "Walled City Bazaar",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sardar+Market+Clock+Tower+Jodhpur+Rajasthan+India"
+          }
+        ]
+      },
+      {
+        "name": "Mathania Red Chili & Ker Sangri",
+        "category": "Spices & Food",
+        "giTagged": false,
+        "description": "Sun-ripened desert staples including deep-crimson Mathania chilies prized for rich color with balanced warmth, alongside dried wild desert berries and beans (ker sangri) used in royal Marwari cuisine.",
+        "buyingTip": "Mathania chilies are slender, glossy, and aromatic rather than blisteringly hot; store whole pods with stems intact to preserve essential oils.",
+        "places": [
+          {
+            "name": "MV Spices (Clock Tower, Jodhpur)",
+            "type": "Spice Shop",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=MV+Spices+Clock+Tower+Jodhpur+Rajasthan+India"
+          },
+          {
+            "name": "Kote Gate Market (Bikaner)",
+            "type": "Historic Bazaar",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kote+Gate+Market+Bikaner+Rajasthan+India"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "madhya-pradesh",
+    "code": "MP",
+    "name": "Madhya Pradesh",
+    "region": "Central",
+    "tagline": "Gossamer Chanderi silks, Bagh prints & Gond storytelling",
+    "gridPos": { "row": 4, "col": 3 },
+    "specialties": [
+      {
+        "name": "Chanderi & Maheshwari Sarees",
+        "category": "Textiles",
+        "giTagged": true,
+        "description": "Feather-light silk-cotton weaves famed for their sheer luminous texture, crisp fall, and coin, peacock, or Narmada-wave zari borders. Maheshwari sarees traditionally include reversible borders and five-stripe pallus.",
+        "buyingTip": "Slide your palm beneath a single layer: genuine Chanderi silk-cotton looks diaphanous with delicate handwoven zari motifs tucked seamlessly into the warp.",
+        "places": [
+          {
+            "name": "Chanderi Handloom Park & Old Town",
+            "type": "Weaving Town",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Chanderi+Handloom+Weavers+Ashoknagar+Madhya+Pradesh+India"
+          },
+          {
+            "name": "Rehwa Society (Maheshwar)",
+            "type": "Weavers' Cooperative",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Rehwa+Society+Ahilya+Fort+Maheshwar+Madhya+Pradesh+India"
+          },
+          {
+            "name": "Mrignayani Emporium (Bhopal)",
+            "type": "Government Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mrignayani+Emporium+GTB+Complex+Bhopal+India"
+          }
+        ]
+      },
+      {
+        "name": "Bagh Hand Block Prints",
+        "category": "Textiles",
+        "giTagged": true,
+        "description": "Along the mineral-rich waters of the Baghini river, artisans stamp bamboo, floral, and Mughal lattice motifs in signature charcoal-black and madder-red vegetable dyes onto soft cottons and silk stoles.",
+        "buyingTip": "Natural Bagh dye carries a faint earthy iron-and-alizarin scent when new and feels completely soft to the touch—never stiff or rubbery like pigment screenprints.",
+        "places": [
+          {
+            "name": "Bagh Craft Village (Dhar)",
+            "type": "Craft Village",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bagh+Print+Village+Dhar+Madhya+Pradesh+India"
+          },
+          {
+            "name": "Rajwada / Sarafa Surroundings (Indore)",
+            "type": "Historic Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Rajwada+Market+Indore+Madhya+Pradesh+India"
+          }
+        ]
+      },
+      {
+        "name": "Gond Paintings & Dokra Brass",
+        "category": "Handicrafts",
+        "giTagged": true,
+        "description": "Vibrant contemporary folk paintings created by Pardhan Gond artists using rhythmic signature dots, dashes, and wave patterns to depict sacred trees, birds, and forest myths in luminous color.",
+        "buyingTip": "Buy directly from signed works at Bhopal's tribal museum shop or recognized artist collectives so royalties support the painter and family studio.",
+        "places": [
+          {
+            "name": "Madhya Pradesh Tribal Museum Shop",
+            "type": "Museum Shop",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Madhya+Pradesh+Tribal+Museum+Bhopal+India"
+          },
+          {
+            "name": "Chowk Bazaar (Bhopal)",
+            "type": "Old City Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Chowk+Bazaar+Old+Bhopal+Madhya+Pradesh+India"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bihar",
+    "code": "BR",
+    "name": "Bihar",
+    "region": "East",
+    "tagline": "Madhubani linework, Bhagalpuri tussar & lac bangles",
+    "gridPos": { "row": 4, "col": 4 },
+    "specialties": [
+      {
+        "name": "Madhubani (Mithila) Paintings",
+        "category": "Handicrafts",
+        "giTagged": true,
+        "description": "Originally painted on mud courtyard walls during weddings and harvests, Mithila paintings feature bold double-outlined fish, lotus ponds, peacocks, and sun deities rendered with bamboo twigs and natural pigments on handmade paper or silk.",
+        "buyingTip": "Distinguish between Kachni (intricate line-shading), Bharni (bold solid fills), and Godna styles; authentic works show slight bamboo-nib feathering rather than digital pixel edges.",
+        "places": [
+          {
+            "name": "Jitwarpur & Ranti Craft Villages",
+            "type": "Craft Village",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Jitwarpur+Village+Madhubani+Bihar+India"
+          },
+          {
+            "name": "Upendra Maharathi Shilp Anusandhan Sansthan",
+            "type": "Craft Institute & Shop",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Upendra+Maharathi+Shilp+Anusandhan+Sansthan+Patna+India"
+          },
+          {
+            "name": "Bihar Emporium (Dak Bungalow Road)",
+            "type": "Government Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bihar+State+Handloom+Emporium+Patna+India"
+          }
+        ]
+      },
+      {
+        "name": "Bhagalpuri Tussar Silk",
+        "category": "Textiles",
+        "giTagged": true,
+        "description": "Known as India's 'Silk City' staple, Bhagalpuri tussar (kosa) is a breathable wild silk prized for its rich organic slubs, natural honey-beige sheen, and crisp textured drape ideal for sarees and summer jackets.",
+        "buyingTip": "Look for the Silk Mark tag; genuine tussar yields a warm uneven golden luster and softens gradually, unlike shiny smooth polyester-viscose imitations.",
+        "places": [
+          {
+            "name": "Champanagar Weavers Colony (Bhagalpur)",
+            "type": "Weaving Cluster",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Champanagar+Tussar+Silk+Market+Bhagalpur+Bihar+India"
+          },
+          {
+            "name": "Maurya Lok Complex (Patna)",
+            "type": "Shopping Arcade",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Maurya+Lok+Complex+Patna+Bihar+India"
+          }
+        ]
+      },
+      {
+        "name": "Sujani Quilts & Sikki Grass Craft",
+        "category": "Handicrafts",
+        "giTagged": true,
+        "description": "Narrative running-stitch quilts embroidered from layered vintage saris by women artisans of Muzaffarpur, paired with golden woven baskets and ceremonial boxes coiled from riverine sikki grass.",
+        "buyingTip": "Check that Sujani story panels are stitched completely through multiple cotton layers with fine tiny running stitches rather than machine quilting.",
+        "places": [
+          {
+            "name": "Bhusura Village (Muzaffarpur)",
+            "type": "Artisan Cooperative",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Muzaffarpur+Sujani+Craft+Market+Bihar+India"
+          },
+          {
+            "name": "Patna Market (Ashok Rajpath)",
+            "type": "Historic Bazaar",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Patna+Market+Ashok+Rajpath+Bihar+India"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "west-bengal",
+    "code": "WB",
+    "name": "West Bengal",
+    "region": "East",
+    "tagline": "Darjeeling first flush, kantha stitches & Bankura terracotta",
+    "gridPos": { "row": 4, "col": 5 },
+    "specialties": [
+      {
+        "name": "Darjeeling First & Second Flush Tea",
+        "category": "Tea & Coffee",
+        "giTagged": true,
+        "description": "Dubbed the 'champagne of teas,' high-elevation Himalayan leaves from Darjeeling's heritage gardens deliver delicate floral, honeyed spring cups (first flush) and amber muscatel-grape richness (second flush).",
+        "buyingTip": "Verify the official Tea Board of India Darjeeling GI logo and buy estate-specific whole leaves (FTGFOP1 or SFTGFOP1 grade) stamped with the harvest year.",
+        "places": [
+          {
+            "name": "Nathmulls Tea Room (Darjeeling)",
+            "type": "Heritage Tea Merchant",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nathmulls+Tea+Room+Darjeeling+West+Bengal+India"
+          },
+          {
+            "name": "Happy Valley Tea Estate",
+            "type": "Tea Estate",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Happy+Valley+Tea+Estate+Darjeeling+India"
+          },
+          {
+            "name": "Flurys & Park Street Tea Boutiques",
+            "type": "Specialty Tea Shops",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Park+Street+Kolkata+Tea+Store+West+Bengal+India"
+          }
+        ]
+      },
+      {
+        "name": "Baluchari & Kantha Silk Sarees",
+        "category": "Textiles",
+        "giTagged": true,
+        "description": "Bishnupur Baluchari sarees weave miniature mythological vignettes along opulent pallus, while Shantiniketan's iconic Kantha embroidery uses rippling hand-worked running stitches to cover silk and cotton in intricate folklore.",
+        "buyingTip": "True hand-stitched Kantha produces a slightly rippled texture across the entire fabric and shows crisp parallel stitch lines on the reverse side.",
+        "places": [
+          {
+            "name": "Biswa Bangla Store (Park Street / Kolkata)",
+            "type": "Government Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Biswa+Bangla+Store+Park+Street+Kolkata+India"
+          },
+          {
+            "name": "Sonajhuri Haat (Shantiniketan)",
+            "type": "Weekend Artisan Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sonajhuri+Haat+Shantiniketan+Bolpur+West+Bengal+India"
+          },
+          {
+            "name": "Gariahat Market (Kolkata)",
+            "type": "Historic Saree Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gariahat+Market+Kolkata+West+Bengal+India"
+          }
+        ]
+      },
+      {
+        "name": "Bankura Terracotta & Dokra",
+        "category": "Handicrafts",
+        "giTagged": true,
+        "description": "Long-necked clay Bankura horses fired in rich sienna-terracotta stand as Bengal's emblem of rustic folk sculpture, alongside lost-wax Dokra brass figurines crafted by nomadic artisans in Bikna and Dariapur.",
+        "buyingTip": "Authentic Bikna Dokra shows delicate coiled-wax threadwork and slight organic casting asymmetry; avoid heavy smooth sand-cast brass replicas.",
+        "places": [
+          {
+            "name": "Panchmura Pottery Village (Bankura)",
+            "type": "Craft Village",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Panchmura+Terracotta+Village+Bankura+West+Bengal+India"
+          },
+          {
+            "name": "Dakshinapan Shopping Center (Kolkata)",
+            "type": "State Emporium Complex",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Dakshinapan+Shopping+Center+Kolkata+West+Bengal+India"
+          }
+        ]
+      },
+      {
+        "name": "Gobindobhog Rice & Nolen Gur",
+        "category": "Spices & Food",
+        "giTagged": true,
+        "description": "Short-grain aromatic Gobindobhog heirloom rice prized for its buttery fragrance in payesh and khichuri, accompanied in winter by caramel-deep liquid date-palm jaggery (nolen gur).",
+        "buyingTip": "Buy freshly tapped winter nolen gur in sealed clay or glass jars; pure palm jaggery carries a smoky floral aroma without a sugary burnt aftertaste.",
+        "places": [
+          {
+            "name": "New Market (Hogg Market, Kolkata)",
+            "type": "Historic Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=New+Market+Hogg+Market+Kolkata+West+Bengal+India"
+          },
+          {
+            "name": "Lake Market (Kolkata)",
+            "type": "Neighborhood Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lake+Market+Kolkata+West+Bengal+India"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "assam",
+    "code": "AS",
+    "name": "Assam",
+    "region": "Northeast",
+    "tagline": "Liquid-gold Muga silk, bold Assam teas & bamboo bell metal",
+    "gridPos": { "row": 4, "col": 7 },
+    "specialties": [
+      {
+        "name": "Muga & Eri Golden Silk",
+        "category": "Textiles",
+        "giTagged": true,
+        "description": "Woven exclusively in Assam, Muga is the world's only naturally shimmering golden silk—famed for growing brighter with every gentle wash—paired with warm, cruelty-free Eri 'peace silk' spun into breathable shawls and stoles.",
+        "buyingTip": "Visit Sualkuchi's weaving lanes or Pragjyotika Emporium and check for the official Muga GI & Silk Mark labels; real Muga has a warm antique-gold gleam, never brassy yellow dye.",
+        "places": [
+          {
+            "name": "Sualkuchi Silk Village",
+            "type": "Craft Village",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sualkuchi+Silk+Village+Kamrup+Assam+India"
+          },
+          {
+            "name": "Pragjyotika Assam Emporium (Guwahati)",
+            "type": "Government Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pragjyotika+Assam+Emporium+Ambari+Guwahati+India"
+          },
+          {
+            "name": "Fancy Bazaar (Guwahati)",
+            "type": "Historic Bazaar",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Fancy+Bazaar+Guwahati+Assam+India"
+          }
+        ]
+      },
+      {
+        "name": "Assam Orthodox & Second Flush Tea",
+        "category": "Tea & Coffee",
+        "giTagged": true,
+        "description": "Single-estate teas from the lush Brahmaputra valley renowned for full-bodied, brisk amber infusions loaded with sweet malty notes, honeyed golden tips, and a rich breakfast depth.",
+        "buyingTip": "Choose 'tippy' whole-leaf Orthodox TGFOP or FTGFOP grades for sipping plain; fine CTC granules are ideal for spiced chai with milk.",
+        "places": [
+          {
+            "name": "Assam Tea Traders (Pan Bazaar, Guwahati)",
+            "type": "Specialty Tea Shop",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pan+Bazaar+Tea+Market+Guwahati+Assam+India"
+          },
+          {
+            "name": "Jorhat Tea Auction & Estate Shops",
+            "type": "Tea Town",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Jorhat+Tea+Market+Assam+India"
+          }
+        ]
+      },
+      {
+        "name": "Sarthebari Bell Metal (Xorai & Bati)",
+        "category": "Handicrafts",
+        "giTagged": false,
+        "description": "Hand-beaten ceremonial offering trays (xorai), bowls, and cymbals forged from resonant bronze-tin bell metal in Sarthebari, polished to a warm golden-white glow and gifted at every Assamese celebration.",
+        "buyingTip": "Tap a genuine bell-metal xorai gently with a knuckle—it rings clear like a temple chime for several seconds.",
+        "places": [
+          {
+            "name": "Sarthebari Bell Metal Cluster",
+            "type": "Artisan Town",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sarthebari+Bell+Metal+Market+Barpeta+Assam+India"
+          },
+          {
+            "name": "NEDFi Haat (Guwahati)",
+            "type": "Regional Craft Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=NEDFi+Haat+Ambari+Guwahati+Assam+India"
+          }
+        ]
+      },
+      {
+        "name": "Jaapi Bamboo Hats & Assamese Gamosa",
+        "category": "Handicrafts",
+        "giTagged": true,
+        "description": "Conical woven bamboo and tokou-leaf sun hats traditionally decorated with crimson, emerald, and silver mirrorwork, paired with iconic white-and-red handwoven cotton gamosa towels honoring Assamese hospitality.",
+        "buyingTip": "Authentic woven gamosas feature floral motifs locked into both faces of the cotton rather than printed onto a blank white border.",
+        "places": [
+          {
+            "name": "Nalbari Jaapi Craft Market",
+            "type": "Craft Village",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nalbari+Jaapi+Village+Assam+India"
+          },
+          {
+            "name": "Pan Bazaar Handloom Shops",
+            "type": "Town Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pan+Bazaar+Guwahati+Assam+India"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nagaland",
+    "code": "NL",
+    "name": "Nagaland",
+    "region": "Northeast",
+    "tagline": "Storytelling warrior shawls, Naga Mircha & carved beadwork",
+    "gridPos": { "row": 4, "col": 8 },
+    "specialties": [
+      {
+        "name": "Chakhesang & Ao Tribal Shawls",
+        "category": "Textiles",
+        "giTagged": true,
+        "description": "Heavy cotton shawls woven on backstrap loin looms featuring dramatic crimson, charcoal, and white stripes accented with symbolic geometric motifs signifying tribe heritage, bravery, and community status.",
+        "buyingTip": "Ask the weaver which tribe the pattern belongs to—each motif carries distinct cultural lineage—and admire the tight selvedge and hand-knotted fringes.",
+        "places": [
+          {
+            "name": "Kohima Main Market & Mao Market",
+            "type": "Local Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mao+Market+Kohima+Nagaland+India"
+          },
+          {
+            "name": "Kisama Heritage Village (Hornbill Site)",
+            "type": "Heritage Craft Village",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kisama+Heritage+Village+Kohima+Nagaland+India"
+          }
+        ]
+      },
+      {
+        "name": "Naga Mircha (Bhut Jolokia)",
+        "category": "Spices & Food",
+        "giTagged": true,
+        "description": "One of the world's fiercest heirloom chilies, grown in Nagaland's misty hills and prized for a smoky, citrus-sweet aroma underneath its legendary Scoville heat. Sold smoked whole, powdered, or pickled in bamboo shoots.",
+        "buyingTip": "Buy whole sun- or smoke-dried pods in airtight pouches; a single tiny flake transforms an entire stew or chutney.",
+        "places": [
+          {
+            "name": "New Market (Dimapur)",
+            "type": "Wholesale Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=New+Market+Dimapur+Nagaland+India"
+          },
+          {
+            "name": "Super Market (Kohima)",
+            "type": "Produce Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Super+Market+Kohima+Nagaland+India"
+          }
+        ]
+      },
+      {
+        "name": "Carnelian & Glass Tribal Necklaces",
+        "category": "Jewelry",
+        "giTagged": false,
+        "description": "Multi-strand statement necklaces combining fiery orange-red carnelian stones, bone spacers, brass bells, and cobalt trade beads strung in bold ceremonial silhouettes.",
+        "buyingTip": "Real carnelian beads feel cool and show subtle smoky banding against light, whereas glass or plastic imitations warm quickly in your palm.",
+        "places": [
+          {
+            "name": "Hong Kong Market (Dimapur)",
+            "type": "Local Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hong+Kong+Market+Dimapur+Nagaland+India"
+          },
+          {
+            "name": "Khonoma Craft Shops",
+            "type": "Heritage Village",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Khonoma+Village+Kohima+Nagaland+India"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gujarat",
+    "code": "GJ",
+    "name": "Gujarat",
+    "region": "West",
+    "tagline": "Double-ikat Patola, Kutch ajrakh & mirrored embroidery",
+    "gridPos": { "row": 5, "col": 1 },
+    "specialties": [
+      {
+        "name": "Patan Patola Double-Ikat Silk",
+        "category": "Textiles",
+        "giTagged": true,
+        "description": "One of the world's rarest weaving arts: both warp and weft silk threads are individually resist-dyed with mathematical precision before weaving so geometric elephants, parrots, and florals appear identically sharp on both sides.",
+        "buyingTip": "Authentic Patan Patola is completely reversible and takes months per saree from just a handful of hereditary families; beware printed or single-ikat Rajkot replicas sold at fraction prices.",
+        "places": [
+          {
+            "name": "Patan Patola Heritage (Salvi Family)",
+            "type": "Heritage Loom & Museum",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Patan+Patola+Heritage+Museum+Patan+Gujarat+India"
+          },
+          {
+            "name": "Gurjari State Emporium (Ahmedabad)",
+            "type": "Government Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gurjari+Emporium+Ashram+Road+Ahmedabad+India"
+          }
+        ]
+      },
+      {
+        "name": "Kutch Ajrakh Block Prints",
+        "category": "Textiles",
+        "giTagged": true,
+        "description": "A meticulous 14-to-16-step natural-dye resist printing tradition practiced by Khatri artisans in Ajrakhpur and Bhujodi, layering deep indigo, madder crimson, black, and ivory into hypnotic geometric star mandalas.",
+        "buyingTip": "Authentic Ajrakh is printed cleanly on both sides with soft vegetable dyes that smell faintly of indigo and myrobalan; rub a damp white cloth on a corner—minimal slight indigo crocking is normal at first.",
+        "places": [
+          {
+            "name": "Ajrakhpur Craft Village (Bhuj)",
+            "type": "Craft Village",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ajrakhpur+Block+Print+Village+Kutch+Gujarat+India"
+          },
+          {
+            "name": "Bhujodi Weavers Village",
+            "type": "Weaving Village",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bhujodi+Village+Kutch+Gujarat+India"
+          },
+          {
+            "name": "Law Garden Craft Market (Ahmedabad)",
+            "type": "Evening Bazaar",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Law+Garden+Market+Ahmedabad+Gujarat+India"
+          }
+        ]
+      },
+      {
+        "name": "Rogan Art & Kutchi Mirrorwork",
+        "category": "Handicrafts",
+        "giTagged": true,
+        "description": "Rogan masters of Nirona stretch boiled castor-oil paste into glowing pigment threads with an iron stylus without ever touching the cloth, while neighboring women craft shimmering Rabari and Ahir mirrorwork textiles.",
+        "buyingTip": "Fold a real Rogan painting in half—the symmetrical Tree of Life design is originally transferred by pressing the wet half against clean fabric for an authentic mirror impression.",
+        "places": [
+          {
+            "name": "Nirona Village (Kutch)",
+            "type": "Artisan Village",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nirona+Rogan+Art+Village+Kutch+Gujarat+India"
+          },
+          {
+            "name": "Shrujan Living & Learning Design Centre",
+            "type": "Craft Collective",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Shrujan+LLDC+Ajrakhpur+Bhuj+Gujarat+India"
+          }
+        ]
+      },
+      {
+        "name": "Gir Kesar Mango & Khakhra",
+        "category": "Spices & Food",
+        "giTagged": true,
+        "description": "From crisp roasted whole-wheat methi and jeera khakhras to fragrant saffron-hued Gir Kesar mangoes (April–June) and artisanal preserved chutneys, Gujarat delivers unforgettable travel-ready flavors.",
+        "buyingTip": "Vacuum-sealed fresh khakhras stay crisp for weeks in luggage; pack spicy masala, roasted garlic, and fenugreek flavors straight from trusted farsan shops.",
+        "places": [
+          {
+            "name": "Manek Chowk (Ahmedabad)",
+            "type": "Historic Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Manek+Chowk+Ahmedabad+Gujarat+India"
+          },
+          {
+            "name": "Saurashtra Farsan & Sweet Markets (Rajkot)",
+            "type": "Food Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Dharmendra+Road+Market+Rajkot+Gujarat+India"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "maharashtra",
+    "code": "MH",
+    "name": "Maharashtra",
+    "region": "West",
+    "tagline": "Peacock Paithani silks, Kolhapuri leather & Alphonso mangoes",
+    "gridPos": { "row": 5, "col": 2 },
+    "specialties": [
+      {
+        "name": "Paithani Handloom Sarees",
+        "category": "Textiles",
+        "giTagged": true,
+        "description": "Known as the 'Queen of Silks,' authentic Paithani is tapestry-woven in Yeola and Paithan with pure mulberry silk and gold zari featuring iconic oblique-square borders and glowing peacock, lotus, and bangadi-mor pallus.",
+        "buyingTip": "Examine the back of the pallu: genuine interlocking tapestry Paithani looks almost identical front and back with zero loose cut threads between color shifts.",
+        "places": [
+          {
+            "name": "Yeola Paithani Weavers Cluster",
+            "type": "Weaving Town",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yeola+Paithani+Saree+Market+Nashik+Maharashtra+India"
+          },
+          {
+            "name": "Paithan Handloom Centre",
+            "type": "Heritage Centre",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Paithan+Paithani+Weaving+Centre+Aurangabad+India"
+          },
+          {
+            "name": "Kala Ghoda / Colaba Emporiums (Mumbai)",
+            "type": "Boutique District",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kala+Ghoda+Mumbai+Maharashtra+India"
+          }
+        ]
+      },
+      {
+        "name": "Kolhapuri Leather Chappals",
+        "category": "Handicrafts",
+        "giTagged": true,
+        "description": "Open-toed braided leather sandals handcrafted entirely without nails using vegetable-tanned buffalo hide cured in natural babul bark and myrobalan, finished in rich chestnut, tan, or antique oil tones.",
+        "buyingTip": "Genuine GI Kolhapuris are stitched with braided leather cords (never plastic thread), smell faintly of natural bark tannin, and darken gracefully over time.",
+        "places": [
+          {
+            "name": "Mahadwar Road Chappal Lane (Kolhapur)",
+            "type": "Artisan Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mahadwar+Road+Kolhapuri+Chappal+Market+Kolhapur+India"
+          },
+          {
+            "name": "Colaba Causeway (Mumbai)",
+            "type": "Street Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Colaba+Causeway+Mumbai+Maharashtra+India"
+          }
+        ]
+      },
+      {
+        "name": "Warli Tribal Paintings",
+        "category": "Handicrafts",
+        "giTagged": true,
+        "description": "Minimalist, kinetic artworks rendered in pure white rice paste over raw terracotta or indigo mud-wash grounds using simple circles, triangles, and lines to celebrate harvests, Tarpa dances, and rural village life.",
+        "buyingTip": "Seek out authentic Dahanu and Palghar tribal artist signatures on hand-coated canvas or cow-dung-textured paper rather than glossy synthetic prints.",
+        "places": [
+          {
+            "name": "Kala Ghoda Art & Craft Shops",
+            "type": "Art District",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Jehangir+Art+Gallery+Kala+Ghoda+Mumbai+India"
+          },
+          {
+            "name": "Tulsibaug & Laxmi Road (Pune)",
+            "type": "Historic Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Laxmi+Road+Market+Pune+Maharashtra+India"
+          }
+        ]
+      },
+      {
+        "name": "Ratnagiri Alphonso & Kolhapuri Masala",
+        "category": "Spices & Food",
+        "giTagged": true,
+        "description": "Coastal Maharashtra treasures ranging from GI-tagged saffron-sweet Ratnagiri Hapus mangoes in summer to smoky, fiery Kolhapuri Kanda-Lasun (onion-garlic) roasted spice blends year-round.",
+        "buyingTip": "For travel outside mango season, pick up sun-dried Alphonso mango pulp, kokum syrup, and small-batch roasted Goda and Kanda-Lasun masalas from Pune or Mumbai markets.",
+        "places": [
+          {
+            "name": "Crawford Market (Mumbai)",
+            "type": "Historic Produce Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Crawford+Market+Mumbai+Maharashtra+India"
+          },
+          {
+            "name": "Mandai Market (Pune)",
+            "type": "Wholesale Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mahatma+Phule+Mandai+Pune+Maharashtra+India"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "chhattisgarh",
+    "code": "CG",
+    "name": "Chhattisgarh",
+    "region": "Central",
+    "tagline": "Bastar ironwork, lost-wax Dokra & shimmering kosa silk",
+    "gridPos": { "row": 5, "col": 3 },
+    "specialties": [
+      {
+        "name": "Bastar Dhokra Bell Metal",
+        "category": "Handicrafts",
+        "giTagged": true,
+        "description": "Practiced for over 4,000 years via the lost-wax technique, Bastar artisans coil thin beeswax threads around clay cores to cast elongated deities, musicians, birds, and tribal bowls glowing in dark antique bronze.",
+        "buyingTip": "Notice the delicate horizontal ribbed wax texture and tiny hollow casting vent underneath—each piece is genuinely one-of-a-kind because the clay mold breaks during casting.",
+        "places": [
+          {
+            "name": "Kondagaon Shilpgram",
+            "type": "Artisan Village",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Shilpgram+Kondagaon+Bastar+Chhattisgarh+India"
+          },
+          {
+            "name": "Shabari Chhattisgarh Emporium (Raipur)",
+            "type": "Government Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Shabari+Emporium+Raipur+Chhattisgarh+India"
+          }
+        ]
+      },
+      {
+        "name": "Champa Kosa Silk",
+        "category": "Textiles",
+        "giTagged": false,
+        "description": "A resilient golden wild silk spun from Antheraea mylitta cocoons in Champa and Raigarh, prized for its subtle copper-champagne gleam, natural breathability, and hand-painted tribal border designs.",
+        "buyingTip": "Genuine kosa silk drapes crisp yet softens gently when worn; ask for the Silk Mark tag and compare handloom selvedge width against powerloom blends.",
+        "places": [
+          {
+            "name": "Champa Silk Weaving Cluster",
+            "type": "Weaving Town",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Champa+Kosa+Silk+Market+Chhattisgarh+India"
+          },
+          {
+            "name": "Pandri Cloth Market (Raipur)",
+            "type": "Textile Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pandri+Cloth+Market+Raipur+Chhattisgarh+India"
+          }
+        ]
+      },
+      {
+        "name": "Bastar Wrought Iron Craft",
+        "category": "Handicrafts",
+        "giTagged": true,
+        "description": "Loha Shilp blacksmiths forge raw recycled iron over charcoal hearths into spare, modernist candleholders, wall silhouettes, and stylized animal sculptures finished with matte soot-dark patina.",
+        "buyingTip": "Check that weldless joints are cleanly hammered and curved by hand, and lightly oil exposed iron after humid travel to preserve its deep charcoal luster.",
+        "places": [
+          {
+            "name": "Jagdalpur Haat & Craft Emporium",
+            "type": "Regional Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Jagdalpur+Main+Market+Bastar+Chhattisgarh+India"
+          },
+          {
+            "name": "Ekta Haat / Bastar Kala Kendra",
+            "type": "Artisan Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bastar+Art+Gallery+Jagdalpur+Chhattisgarh+India"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jharkhand",
+    "code": "JH",
+    "name": "Jharkhand",
+    "region": "East",
+    "tagline": "Sohrai earth murals, tribal Dokra & Kuchai wild silk",
+    "gridPos": { "row": 5, "col": 4 },
+    "specialties": [
+      {
+        "name": "Sohrai & Khovar Paintings",
+        "category": "Handicrafts",
+        "giTagged": true,
+        "description": "Celebrated harvest and marriage art painted by indigenous women of Hazaribagh using red ochre, black manganese, kaolin white, and yellow river clays combed into intricate peacocks, wild cattle, and botanical lattices.",
+        "buyingTip": "Look for authentic earthy matte mineral pigments on textured handmade paper or canvas, created through organizations linked directly to Hazaribagh village collectives.",
+        "places": [
+          {
+            "name": "Sanskriti Museum & Art Gallery (Hazaribagh)",
+            "type": "Museum & Craft Collective",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sanskriti+Museum+Art+Gallery+Hazaribagh+Jharkhand+India"
+          },
+          {
+            "name": "Jharcraft Emporium (Ranchi)",
+            "type": "Government Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Jharcraft+Emporium+Ranchi+Jharkhand+India"
+          }
+        ]
+      },
+      {
+        "name": "Kuchai Organic Tussar Silk",
+        "category": "Textiles",
+        "giTagged": false,
+        "description": "Eco-friendly handwoven wild tussar silk cultivated in the sal-forest belt of Saraikela-Kharsawan and woven into earthy dupattas, stoles, and crisp tailored yardage with minimal chemical bleaching.",
+        "buyingTip": "Jharcraft stores attach traceability codes linking each bolt of silk back to its rural cluster; look for subtle natural slubs and earthy neutral tones.",
+        "places": [
+          {
+            "name": "Kuchai Silk Cluster",
+            "type": "Craft Village",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kuchai+Silk+Cluster+Seraikela+Jharkhand+India"
+          },
+          {
+            "name": "Main Road Ranchi (GEL Church Complex)",
+            "type": "Town Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=GEL+Church+Complex+Ranchi+Jharkhand+India"
+          }
+        ]
+      },
+      {
+        "name": "Santhali Paitkar Scroll Art",
+        "category": "Handicrafts",
+        "giTagged": false,
+        "description": "Among eastern India's oldest narrative scroll traditions, Paitkar painters from Amadubi illustrate folk tales, dancing ensembles, and cosmic cycles with crisp ink outlines and soft natural vegetable washes.",
+        "buyingTip": "Original scrolls come on stitched cloth-backed handmade paper with natural gum finishes; gently roll rather than fold them for transport.",
+        "places": [
+          {
+            "name": "Amadubi Paitkar Village",
+            "type": "Craft Village",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Amadubi+Village+East+Singhbhum+Jharkhand+India"
+          },
+          {
+            "name": "Bistupur Market (Jamshedpur)",
+            "type": "Local Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bistupur+Market+Jamshedpur+Jharkhand+India"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "odisha",
+    "code": "OD",
+    "name": "Odisha",
+    "region": "East",
+    "tagline": "Sambalpuri ikat, silver filigree & palm-leaf pattachitra",
+    "gridPos": { "row": 5, "col": 5 },
+    "specialties": [
+      {
+        "name": "Sambalpuri Ikat (Bandha)",
+        "category": "Textiles",
+        "giTagged": true,
+        "description": "Hand-tied resist-dyed yarns woven into crisp cotton and silk sarees displaying iconic conch (shankha), wheel (chakra), and flower motifs with poetic feathered edges only achievable on a true handloom.",
+        "buyingTip": "Examine the feathered 'bleed' along motif edges on both sides of the fabric—if the outlines are razor-sharp on only one face, it is likely screen-printed rather than real bandha.",
+        "places": [
+          {
+            "name": "Boyanika State Emporium (Bhubaneswar)",
+            "type": "Government Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Boyanika+Handloom+Emporium+Unit+2+Bhubaneswar+India"
+          },
+          {
+            "name": "Bargarh Handloom Bazaar",
+            "type": "Weaving Hub",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bargarh+Sambalpuri+Saree+Market+Odisha+India"
+          },
+          {
+            "name": "Utkalika Emporium (Bhubaneswar)",
+            "type": "Government Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Utkalika+Handicrafts+Emporium+Bhubaneswar+India"
+          }
+        ]
+      },
+      {
+        "name": "Cuttack Silver Filigree (Tarakasi)",
+        "category": "Jewelry",
+        "giTagged": true,
+        "description": "Lace-like earrings, pendants, hairpins, and miniature chariots sculpted by hand-twisting gossamer threads of 90%+ pure silver into intricate open-work floral filigree without casting molds.",
+        "buyingTip": "Authentic tarakasi uses very fine twisted wires soldered seamlessly at intersections; verify purity hallmarks and keep pieces in anti-tarnish pouches.",
+        "places": [
+          {
+            "name": "Naya Sarak Silver Lane (Cuttack)",
+            "type": "Historic Jewelry Street",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Naya+Sarak+Silver+Filigree+Market+Cuttack+Odisha+India"
+          },
+          {
+            "name": "Ekamra Haat (Bhubaneswar)",
+            "type": "Craft Village Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ekamra+Haat+Bhubaneswar+Odisha+India"
+          }
+        ]
+      },
+      {
+        "name": "Raghurajpur Pattachitra Scrolls",
+        "category": "Handicrafts",
+        "giTagged": true,
+        "description": "Exquisite mythological paintings drawn in conch-shell white, lamp-soot black, and stone pigments on tamarind-paste primed cotton cloth (pata) or delicately etched onto stitched palm-leaf folios (talapatra).",
+        "buyingTip": "Visit family studios directly in Raghurajpur heritage village; fine pieces feature hairline brushstrokes around eyes, borders, and temple spires visible only up close.",
+        "places": [
+          {
+            "name": "Raghurajpur Heritage Crafts Village",
+            "type": "Craft Village",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Raghurajpur+Artist+Village+Puri+Odisha+India"
+          },
+          {
+            "name": "Pipli Appliqué Town",
+            "type": "Craft Town",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pipli+Applique+Market+Puri+Odisha+India"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "meghalaya",
+    "code": "ML",
+    "name": "Meghalaya",
+    "region": "Northeast",
+    "tagline": "Crimson Lakadong turmeric, woven ryndia silk & cloud honey",
+    "gridPos": { "row": 5, "col": 7 },
+    "specialties": [
+      {
+        "name": "Lakadong Heirloom Turmeric",
+        "category": "Spices & Food",
+        "giTagged": true,
+        "description": "Cultivated organically across the Jaintia Hills, Lakadong is treasured worldwide for its extraordinary 7–12% curcumin content—more than triple ordinary turmeric—glowing deep saffron-orange with a vivid peppery aroma.",
+        "buyingTip": "Look for authentic lab-tested jars stating curcumin percentage and origin in West Jaintia Hills; store away from sunlight to preserve the bright pigment.",
+        "places": [
+          {
+            "name": "Iewduh (Bara Bazaar, Shillong)",
+            "type": "Historic Tribal Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Iewduh+Bara+Bazaar+Shillong+Meghalaya+India"
+          },
+          {
+            "name": "Police Bazaar Craft & Spice Stalls",
+            "type": "Central Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Police+Bazaar+Shillong+Meghalaya+India"
+          }
+        ]
+      },
+      {
+        "name": "Khasi Ryndia Peace Silk",
+        "category": "Textiles",
+        "giTagged": true,
+        "description": "Soft, breathable hand-spun Eri silk dyed naturally with lac red, turmeric gold, onion skins, and indigo leaves by Khasi weavers in Ri-Bhoi, offering effortless warmth in crisp hills and cool softness in summer.",
+        "buyingTip": "Real Ryndia carries a supple, almost cottony matte drape with organic slub texture and gentle natural-dye aroma.",
+        "places": [
+          {
+            "name": "Umden-Diwon Silk Village (Ri-Bhoi)",
+            "type": "Craft Village",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Umden+Eri+Silk+Village+Ri+Bhoi+Meghalaya+India"
+          },
+          {
+            "name": "Meghalaya Handloom Emporium (Shillong)",
+            "type": "Government Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Meghalaya+Handloom+Emporium+Police+Bazaar+Shillong+India"
+          }
+        ]
+      },
+      {
+        "name": "Wild Khasi Forest Honey & Cane Craft",
+        "category": "Beauty & Wellness",
+        "giTagged": false,
+        "description": "Unfiltered dark-amber raw honey foraged by wild rock bees across Meghalaya's sacred groves, alongside delicately interlaced bamboo rain shields (knup), storage baskets, and serving trays.",
+        "buyingTip": "Raw wild honey naturally crystallizes slowly in cooler climates and carries complex floral-herbal notes rather than plain sugar sweetness.",
+        "places": [
+          {
+            "name": "Cherrapunji (Sohra) Local Market",
+            "type": "Town Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sohra+Local+Market+Cherrapunji+Meghalaya+India"
+          },
+          {
+            "name": "Purbashree Emporium (Shillong)",
+            "type": "Regional Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Purbashree+Emporium+Police+Bazaar+Shillong+India"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "manipur",
+    "code": "MN",
+    "name": "Manipur",
+    "region": "Northeast",
+    "tagline": "Jet-black Longpi pottery, Chak-Hao rice & temple-border weaves",
+    "gridPos": { "row": 5, "col": 8 },
+    "specialties": [
+      {
+        "name": "Longpi Hamlei Black Pottery",
+        "category": "Handicrafts",
+        "giTagged": false,
+        "description": "Hand-molded without a potter's wheel by Tangkhul Naga artisans from a blend of black serpentinite rock and weathered clay, rubbed with local leaves over open fires to create iconic matte charcoal teapots, kettles, and platters.",
+        "buyingTip": "Authentic Longpi pieces have subtle organic hand-beaten contours and cane-wrapped handles that insulate heat cleanly for serving tea.",
+        "places": [
+          {
+            "name": "Ima Keithel (All-Women's Market, Imphal)",
+            "type": "Historic Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ima+Keithel+Market+Imphal+Manipur+India"
+          },
+          {
+            "name": "Longpi Village Workshops (Ukhrul)",
+            "type": "Craft Village",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Longpi+Black+Pottery+Village+Ukhrul+Manipur+India"
+          }
+        ]
+      },
+      {
+        "name": "Chak-Hao Aromatic Black Rice",
+        "category": "Spices & Food",
+        "giTagged": true,
+        "description": "A prized heirloom glutinous rice glowing deep indigo-violet when cooked, rich in antioxidants and a nutty floral fragrance traditionally prepared into festive kheer puddings.",
+        "buyingTip": "Real Chak-Hao grains are deep ebony-purple on the outside with a white starchy heart inside and release a subtle toasted-nut scent during simmering.",
+        "places": [
+          {
+            "name": "Khwairamband Bazaar (Imphal)",
+            "type": "Central Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Khwairamband+Bazaar+Imphal+Manipur+India"
+          },
+          {
+            "name": "Paona Bazaar (Imphal)",
+            "type": "Commercial Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Paona+Bazaar+Imphal+Manipur+India"
+          }
+        ]
+      },
+      {
+        "name": "Shaphee Lanphee & Wangkhei Phee",
+        "category": "Textiles",
+        "giTagged": true,
+        "description": "Historic Meitei shawls and gossamer white-on-white muslin wraps decorated with delicate temple-spire and lotus motifs woven directly inside Imphal Valley households.",
+        "buyingTip": "Purchase from registered Manipur Handloom cooperatives to ensure authentic cotton yarn density and GI certification.",
+        "places": [
+          {
+            "name": "Panthoibi Manipur Emporium (Imphal)",
+            "type": "Government Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Panthoibi+Manipur+Emporium+Imphal+India"
+          },
+          {
+            "name": "Ima Keithel Textile Wing",
+            "type": "Women's Cooperative Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ima+Keithel+Imphal+Manipur+India"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "goa",
+    "code": "GA",
+    "name": "Goa",
+    "region": "West",
+    "tagline": "Hand-painted azulejos, Kunbi cottons & roasted coastal cashews",
+    "gridPos": { "row": 6, "col": 2 },
+    "specialties": [
+      {
+        "name": "Hand-Painted Azulejo Ceramic Tiles",
+        "category": "Handicrafts",
+        "giTagged": false,
+        "description": "Inspired by Indo-Portuguese heritage, Goan ceramic studios hand-paint cobalt-blue and sunny-ochre coastal scenes, hibiscus sprigs, house nameplates, and vintage tramways onto kiln-glazed stoneware tiles.",
+        "buyingTip": "Request kiln-fired high-glaze stoneware (not cold-painted resin or vinyl stickers) if you plan to mount tiles outdoors or near humidity.",
+        "places": [
+          {
+            "name": "Velha Goa Galeria (Fontainhas, Panjim)",
+            "type": "Artisan Gallery",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Velha+Goa+Galeria+Fontainhas+Panaji+Goa+India"
+          },
+          {
+            "name": "Azulejos de Goa (Fontainhas)",
+            "type": "Ceramic Studio",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Azulejos+de+Goa+Fontainhas+Panaji+India"
+          }
+        ]
+      },
+      {
+        "name": "Goan Kunbi Handloom Cotton",
+        "category": "Textiles",
+        "giTagged": true,
+        "description": "Once worn by Goa's indigenous farming community, this breathable red-and-white checkered cotton has been lovingly revived into chic sarees, wraps, scarves, and coastal resort shirts woven in natural dyes.",
+        "buyingTip": "Look for authentic dobby-woven borders with crisp indigo or madder-red checks rather than printed plaid cotton.",
+        "places": [
+          {
+            "name": "Mario Gallery & Fontainhas Boutiques",
+            "type": "Heritage Quarter",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Fontainhas+Latin+Quarter+Panaji+Goa+India"
+          },
+          {
+            "name": "Anjuna Flea & Saturday Night Markets",
+            "type": "Seasonal Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Anjuna+Flea+Market+Goa+India"
+          }
+        ]
+      },
+      {
+        "name": "Roasted Goan Cashews & Recheado Paste",
+        "category": "Spices & Food",
+        "giTagged": false,
+        "description": "Sweet, plump coastal cashew nuts slow-roasted over wood fires in salted, peppercorn, or chili-garlic crusts alongside tangy crimson Recheado masala paste blended with vinegar, Kashmiri chili, and coastal spices.",
+        "buyingTip": "Check that cashews are crisp, pale-cream, and labeled W180 or W240 (large whole grades) from recent seasonal roasting rather than oily limp bins.",
+        "places": [
+          {
+            "name": "Mapusa Friday Market",
+            "type": "Historic Weekly Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mapusa+Municipal+Market+Goa+India"
+          },
+          {
+            "name": "Panjim Municipal Market",
+            "type": "Town Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Municipal+Market+Panaji+Goa+India"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "telangana",
+    "code": "TS",
+    "name": "Telangana",
+    "region": "South",
+    "tagline": "Geometric Pochampally ikats, Hyderabadi pearls & lac bangles",
+    "gridPos": { "row": 6, "col": 3 },
+    "specialties": [
+      {
+        "name": "Pochampally Ikat & Telia Rumal",
+        "category": "Textiles",
+        "giTagged": true,
+        "description": "Vibrant geometric diamonds and chevron weaves created by precisely tying and dyeing cotton and silk yarns before weaving in Bhoodan Pochampally—plus oil-treated crimson-and-black Telia Rumal heirloom textiles.",
+        "buyingTip": "Authentic Pochampally displays the signature soft feathered step along diagonal lines on both faces of the cloth; buy directly at the weavers' cooperative park.",
+        "places": [
+          {
+            "name": "Pochampally Handloom Park",
+            "type": "Weaving Cluster",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bhoodan+Pochampally+Handloom+Park+Telangana+India"
+          },
+          {
+            "name": "Golconda Handicrafts Emporium (Hyderabad)",
+            "type": "Government Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Golconda+Handicrafts+Emporium+Abids+Hyderabad+India"
+          }
+        ]
+      },
+      {
+        "name": "Hyderabadi Freshwater Pearls & Lac Bangles",
+        "category": "Jewelry",
+        "giTagged": false,
+        "description": "Celebrated for centuries under the Nizams, Hyderabad's pearl markets curate rice, baroque, and classic round pearls alongside sparkling stone-studded lac choodis forged right behind Charminar.",
+        "buyingTip": "Real pearl nacre feels slightly gritty when rubbed gently against the edge of a fingernail and stays cool; smooth slippery glass fakes warm right up.",
+        "places": [
+          {
+            "name": "Laad Bazaar (Choodi Bazaar)",
+            "type": "Historic Bangle Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Laad+Bazaar+Charminar+Hyderabad+Telangana+India"
+          },
+          {
+            "name": "Patthergatti Pearl Market",
+            "type": "Historic Pearl District",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Patthergatti+Pearl+Market+Hyderabad+India"
+          }
+        ]
+      },
+      {
+        "name": "Bidri-Style & Silver Filigree (Karimnagar)",
+        "category": "Handicrafts",
+        "giTagged": true,
+        "description": "Karimnagar's master silversmiths fashion airy filigree bowls, keychains, and table ornaments from fine sterling wires, complemented in Hyderabad by dramatic Nirmal gold-leaf paintings and woodware.",
+        "buyingTip": "For Karimnagar filigree, check crisp symmetry and a 925 stamp; purchase signed Nirmal toys and plaques at Shilparamam or Golconda emporiums.",
+        "places": [
+          {
+            "name": "Shilparamam Crafts Village (Madhapur)",
+            "type": "Crafts Village",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Shilparamam+Crafts+Village+Hyderabad+Telangana+India"
+          },
+          {
+            "name": "Begum Bazaar (Hyderabad)",
+            "type": "Historic Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Begum+Bazaar+Hyderabad+Telangana+India"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "andhra-pradesh",
+    "code": "AP",
+    "name": "Andhra Pradesh",
+    "region": "South",
+    "tagline": "Pen-drawn Kalamkari, Kondapalli toys & fiery Guntur chili",
+    "gridPos": { "row": 6, "col": 4 },
+    "specialties": [
+      {
+        "name": "Srikalahasti Hand-Painted Kalamkari",
+        "category": "Textiles",
+        "giTagged": true,
+        "description": "Narrative textiles freehand-drawn with a sharpened bamboo pen (kalam) dipped in fermented jaggery-iron black ink and colored entirely using indigo, pomegranate rind, madder root, and buffalo milk mordant.",
+        "buyingTip": "True Srikalahasti Kalamkari carries a soft earthy herbal fragrance when newly finished and shows delicate organic pen variations—unlike flat block-stamped Machilipatnam or factory prints.",
+        "places": [
+          {
+            "name": "Srikalahasti Kalamkari Artisan Street",
+            "type": "Artisan Quarter",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Srikalahasti+Kalamkari+Shops+Tirupati+Andhra+Pradesh+India"
+          },
+          {
+            "name": "Lepakshi State Emporium (Visakhapatnam)",
+            "type": "Government Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lepakshi+Handicrafts+Emporium+Visakhapatnam+Andhra+Pradesh+India"
+          },
+          {
+            "name": "Pedana Kalamkari Village",
+            "type": "Craft Village",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pedana+Kalamkari+Village+Machilipatnam+India"
+          }
+        ]
+      },
+      {
+        "name": "Kondapalli Painted Wood Toys",
+        "category": "Handicrafts",
+        "giTagged": true,
+        "description": "Feather-light, whimsical figurines of village carts, dancers, elephants, and Dasavataram sets hand-carved from soft white poniki wood, joined with tamarind-seed paste, and painted in vivid folk hues.",
+        "buyingTip": "Pick authentic pieces directly from Kondapalli Toy Colony—real poniki wood toys feel surprisingly light yet crisply hand-painted with delicate black eyebrows and jewelry details.",
+        "places": [
+          {
+            "name": "Kondapalli Toys Colony",
+            "type": "Craft Village",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kondapalli+Toys+Colony+Vijayawada+Andhra+Pradesh+India"
+          },
+          {
+            "name": "Lepakshi Emporium (Vijayawada)",
+            "type": "Government Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lepakshi+Emporium+MG+Road+Vijayawada+India"
+          }
+        ]
+      },
+      {
+        "name": "Guntur Sannam Chili & Araku Coffee",
+        "category": "Tea & Coffee",
+        "giTagged": true,
+        "description": "From the sun-drenched spice yards of Guntur to the shade-grown organic Arabica estates tended by indigenous farmers in the Eastern Ghats' Araku Valley, Andhra delivers bold flavor with smooth cocoa finishes.",
+        "buyingTip": "Look for whole-bean or medium-roast Araku single-estate packs bearing the valley cooperative seal, and store Guntur chilies sealed away from moisture.",
+        "places": [
+          {
+            "name": "Araku Valley Coffee Museum & Shops",
+            "type": "Coffee Estate & Museum",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Araku+Coffee+Museum+Araku+Valley+Andhra+Pradesh+India"
+          },
+          {
+            "name": "Guntur Mirchi Yard",
+            "type": "Spice Exchange",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Guntur+Mirchi+Yard+Andhra+Pradesh+India"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tripura",
+    "code": "TR",
+    "name": "Tripura",
+    "region": "Northeast",
+    "tagline": "Architectural bamboo weave & bright Risa handlooms",
+    "gridPos": { "row": 6, "col": 7 },
+    "specialties": [
+      {
+        "name": "Tripura Split-Bamboo Lamps & Baskets",
+        "category": "Handicrafts",
+        "giTagged": false,
+        "description": "Renowned across India for paper-thin split bamboo engineering, Tripura artisans weave delicate geometric pendant lamps, table mats, hairpins, and woven fruit bowls celebrated for airy symmetry.",
+        "buyingTip": "Run your fingers smoothly along the woven strips—masterwork Tripura cane is finely beveled with zero splinters and treated naturally against warping.",
+        "places": [
+          {
+            "name": "Purbasha State Emporium (Agartala)",
+            "type": "Government Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Purbasha+Emporium+Agartala+Tripura+India"
+          },
+          {
+            "name": "Battala Bazaar (Agartala)",
+            "type": "Central Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Battala+Market+Agartala+Tripura+India"
+          }
+        ]
+      },
+      {
+        "name": "Risa & Pachra Tribal Textiles",
+        "category": "Textiles",
+        "giTagged": true,
+        "description": "Handwoven cotton stoles and wraps (risa) crafted by Tripuri women on waist looms, bursting with crisp crimson, emerald, saffron, and white diamond motifs symbolizing community identity.",
+        "buyingTip": "True GI-tagged risa handlooms showcase tight, tactile geometric supplementary weft patterns that stand gently proud of the ground cotton.",
+        "places": [
+          {
+            "name": "Tripura Handloom & Handicrafts Emporium",
+            "type": "Government Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tripura+Handloom+Handicrafts+Agartala+India"
+          },
+          {
+            "name": "Kaman Chowmuhani Market",
+            "type": "Town Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kaman+Chowmuhani+Agartala+Tripura+India"
+          }
+        ]
+      },
+      {
+        "name": "Queen Pineapple Preserves & Honey",
+        "category": "Spices & Food",
+        "giTagged": true,
+        "description": "Tripura's miniature golden Queen pineapple is celebrated for extraordinarily sweet fragrance and minimal fibrousness; local producers bottle it into artisan jams, spiced chutneys, and dehydrated rings.",
+        "buyingTip": "Check jars for pure Queen pineapple puree and low added sugar—the natural aroma is richly honeyed and bright golden-yellow.",
+        "places": [
+          {
+            "name": "Gol Bazaar (Agartala)",
+            "type": "Produce Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gol+Bazaar+Agartala+Tripura+India"
+          },
+          {
+            "name": "Heritage Park Craft Stalls",
+            "type": "Artisan Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Heritage+Park+Agartala+Tripura+India"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mizoram",
+    "code": "MZ",
+    "name": "Mizoram",
+    "region": "Northeast",
+    "tagline": "Geometric Puanchei weaves, Mizo chili & woven bamboo hats",
+    "gridPos": { "row": 6, "col": 8 },
+    "specialties": [
+      {
+        "name": "Puanchei & Pawndum Handloom Wraps",
+        "category": "Textiles",
+        "giTagged": true,
+        "description": "Signature Mizo ceremonial wrap skirts and scarves bursting with vivid striped bands of scarlet, indigo, black, gold, and white, woven intricately on traditional loin looms and cherished across festive dances.",
+        "buyingTip": "Examine the hand-woven joins and satin-like sheen of cotton threads; genuine GI-tagged puan cloths from Aizawl cooperatives list exact weave names like Ngotekherh or Hmaram.",
+        "places": [
+          {
+            "name": "Bara Bazaar (Dawrpui, Aizawl)",
+            "type": "Central Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bara+Bazaar+Dawrpui+Aizawl+Mizoram+India"
+          },
+          {
+            "name": "ZOHANCO Government Emporium",
+            "type": "Government Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=ZOHANCO+Emporium+Aizawl+Mizoram+India"
+          }
+        ]
+      },
+      {
+        "name": "Mizo Bird's Eye Chili",
+        "category": "Spices & Food",
+        "giTagged": true,
+        "description": "Fiery little hill chilies prized for vibrant color, bright citrus pungency, and crisp clean heat. Sold sun-dried whole, ground into seasoning flasks, or steeped into fiery village chutneys.",
+        "buyingTip": "Buy freshly dried whole bright-red pods from morning market stalls—they retain crisp aromatic punch far longer than dusty pre-ground spice jars.",
+        "places": [
+          {
+            "name": "Millennium Centre & Bara Bazaar",
+            "type": "Town Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Millennium+Centre+Aizawl+Mizoram+India"
+          },
+          {
+            "name": "Lunglei Main Market",
+            "type": "Local Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Chanmari+Market+Lunglei+Mizoram+India"
+          }
+        ]
+      },
+      {
+        "name": "Khumbeu Ceremonial Bamboo Hats",
+        "category": "Handicrafts",
+        "giTagged": false,
+        "description": "Iconic wide-brimmed bamboo hats lined smoothly with dried wild hnahthial leaves for waterproof shade—widely prized today as sculptural wall decor as well as practical rain gear.",
+        "buyingTip": "Look for tightly plaited outer cane rims and uncracked golden inner leaf lining that sits evenly without gaps.",
+        "places": [
+          {
+            "name": "Bawngkawn Market (Aizawl)",
+            "type": "Neighborhood Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bawngkawn+Market+Aizawl+Mizoram+India"
+          },
+          {
+            "name": "ZOHANCO Craft Showroom",
+            "type": "Artisan Showroom",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=ZOHANCO+Showroom+Dawrpui+Aizawl+India"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "karnataka",
+    "code": "KA",
+    "name": "Karnataka",
+    "region": "South",
+    "tagline": "Royal Mysore silk, Coorg estates & fragrant sandalwood",
+    "gridPos": { "row": 7, "col": 2 },
+    "specialties": [
+      {
+        "name": "Mysore Silk Sarees",
+        "category": "Textiles",
+        "giTagged": true,
+        "description": "Woven exclusively from pure crepe-de-chine mulberry silk and real gold-and-silver zari thread by the century-old Karnataka Silk Industries Corporation (KSIC), famed for liquid drape, jewel tones, and minimalist temple borders.",
+        "buyingTip": "Every authentic KSIC Mysore Silk saree carries a unique woven serial number in the pallu and comes in a KSIC hologram-sealed box with Silk Mark certification.",
+        "places": [
+          {
+            "name": "KSIC Mysore Silk Showroom (Mysuru)",
+            "type": "Government Silk Mill Store",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=KSIC+Mysore+Silk+Factory+Showroom+Mysuru+India"
+          },
+          {
+            "name": "Cauvery Handicrafts Emporium (MG Road, Bengaluru)",
+            "type": "Government Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cauvery+Handicrafts+Emporium+MG+Road+Bengaluru+India"
+          },
+          {
+            "name": "Chickpet Silk Market (Bengaluru)",
+            "type": "Historic Textile Quarter",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Chickpet+Silk+Market+Bengaluru+Karnataka+India"
+          }
+        ]
+      },
+      {
+        "name": "Chikmagalur & Coorg Arabica Coffee",
+        "category": "Tea & Coffee",
+        "giTagged": true,
+        "description": "India's birthplace of coffee produces shade-grown Arabica and Peaberry beans beneath silver oak and pepper vines, yielding velvety chocolate, caramel, and toasted-almond South Indian filter brews.",
+        "buyingTip": "For classic filter kaapi choose an 80:20 coffee-to-chicory medium-dark grind; for pour-over or espresso pick 100% pure whole-bean Chikmagalur Arabica roasted within the last month.",
+        "places": [
+          {
+            "name": "Kushalnagar & Madikeri Coffee Roasters (Coorg)",
+            "type": "Estate Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Madikeri+Coffee+Market+Coorg+Karnataka+India"
+          },
+          {
+            "name": "Panduranga Coffee Works (Chikmagalur)",
+            "type": "Heritage Roastery",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Panduranga+Coffee+Works+Chikmagalur+Karnataka+India"
+          }
+        ]
+      },
+      {
+        "name": "Mysore Sandalwood Soap & Incense",
+        "category": "Beauty & Wellness",
+        "giTagged": true,
+        "description": "Crafted from sustainably managed Karnataka Santalum album heartwood oil, authentic Mysore sandalwood soaps, pure hydrosols, and hand-rolled agarbatti carry a creamy, grounding woody perfume unlike synthetic substitutes.",
+        "buyingTip": "Purchase pure sandalwood oil and carved wood strictly from government-licensed Cauvery emporiums, which provide authenticity and forestry clearance certificates.",
+        "places": [
+          {
+            "name": "Government Soap Factory Outlet (Mysuru)",
+            "type": "Heritage Store",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Karnataka+Soaps+and+Detergents+Mysore+Sandal+Showroom+Bengaluru+India"
+          },
+          {
+            "name": "Devaraja Market (Mysuru)",
+            "type": "Historic Bazaar",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Devaraja+Market+Mysuru+Karnataka+India"
+          }
+        ]
+      },
+      {
+        "name": "Channapatna Lacquerware Toys",
+        "category": "Handicrafts",
+        "giTagged": true,
+        "description": "Smooth, candy-bright wooden spinning tops, nesting dolls, and kitchenware lathe-turned from soft ivory-wood (wrightia tinctoria) and coated solely in glossy natural shellac mixed with vegetable dyes like turmeric and indigo.",
+        "buyingTip": "Rub a wooden toy briskly with your palm—genuine vegetable lac feels warm, silky, and non-tacky with subtle concentric lathe rings visible beneath the sheen.",
+        "places": [
+          {
+            "name": "Channapatna Toy Town Workshops",
+            "type": "Craft Town",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Channapatna+Toy+Town+Ramanagara+Karnataka+India"
+          },
+          {
+            "name": "Cauvery Emporium (Sayyaji Rao Road, Mysuru)",
+            "type": "Government Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cauvery+Handicrafts+Emporium+Mysuru+Karnataka+India"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tamil-nadu",
+    "code": "TN",
+    "name": "Tamil Nadu",
+    "region": "South",
+    "tagline": "Kanchipuram temple silks, Chola bronzes & Chettinad tiles",
+    "gridPos": { "row": 7, "col": 3 },
+    "specialties": [
+      {
+        "name": "Kanchipuram (Kanjivaram) Silk",
+        "category": "Textiles",
+        "giTagged": true,
+        "description": "Heavy, regal mulberry silk sarees woven on three-shuttle pit looms in Kanchipuram with pure silver-core gold zari depicting temple towers, rudraksha beads, peacocks, and mythical yalis.",
+        "buyingTip": "Inspect the korvai join where the contrast border meets the body—authentic Kanjivaram interlocks both threads so cleanly it cannot pull apart easily; confirm the official GI tag and Silk Mark.",
+        "places": [
+          {
+            "name": "Kanchipuram Weavers Cooperative (Gandhi Road)",
+            "type": "Weavers' Cooperative",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gandhi+Road+Silk+Saree+Market+Kanchipuram+Tamil+Nadu+India"
+          },
+          {
+            "name": "Co-optex Showroom (Egmore, Chennai)",
+            "type": "Government Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Co-optex+Handloom+Showroom+Egmore+Chennai+India"
+          },
+          {
+            "name": "T. Nagar Saree District (Chennai)",
+            "type": "Shopping Quarter",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=T+Nagar+Silk+Market+Chennai+Tamil+Nadu+India"
+          }
+        ]
+      },
+      {
+        "name": "Swamimalai Chola Bronzes",
+        "category": "Handicrafts",
+        "giTagged": true,
+        "description": "Sculpted using the ancient Madhuchista Vidhana lost-wax method along the Kaveri river, Swamimalai icons of Nataraja, lamps, and temple vessels showcase serene classical proportions cast in solid panchaloha alloy.",
+        "buyingTip": "Buy antique-finished new bronzes with provenance invoices from Poompuhar or Swamimalai workshops; authentic historic antiques cannot be legally exported.",
+        "places": [
+          {
+            "name": "Swamimalai Bronze Foundries",
+            "type": "Artisan Village",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Swamimalai+Bronze+Statues+Workshop+Thanjavur+Tamil+Nadu+India"
+          },
+          {
+            "name": "Poompuhar State Emporium (Anna Salai, Chennai)",
+            "type": "Government Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Poompuhar+Emporium+Anna+Salai+Chennai+India"
+          }
+        ]
+      },
+      {
+        "name": "Chettinad Cotton Sarees & Athangudi Tiles",
+        "category": "Textiles",
+        "giTagged": false,
+        "description": "Boldly striped and checked Karaikudi cottons crafted to breathe effortlessly in tropical summers—often paired in Chettinad homes with handmade sun-cured Athangudi glass-molded cement floor tiles.",
+        "buyingTip": "Pure Chettinad cotton softens notably after its first gentle wash; visit Karaikudi's antique lanes to see woven swatches and vintage brassware alongside tile factories.",
+        "places": [
+          {
+            "name": "Muniyaandi / Antique Street (Karaikudi)",
+            "type": "Heritage Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Karaikudi+Antique+Market+Chettinad+Tamil+Nadu+India"
+          },
+          {
+            "name": "Athangudi Tile Factory Road",
+            "type": "Craft Village",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Athangudi+Tiles+Village+Sivaganga+Tamil+Nadu+India"
+          }
+        ]
+      },
+      {
+        "name": "Nilgiri Frost Tea & Brass Filter Sets",
+        "category": "Tea & Coffee",
+        "giTagged": true,
+        "description": "High-altitude Ooty and Coonoor orthodox teas prized for bright citrus-eucalyptus briskness and zero bitterness—equally wonderful iced or paired with a traditional stainless-or-brass Kumbakonam degree coffee filter.",
+        "buyingTip": "Ask specifically for winter 'frost tea' leaves harvested between December and February for the most perfumed, delicate Nilgiri cup.",
+        "places": [
+          {
+            "name": "Doddabetta & Ooty Tea Factory Outlets",
+            "type": "Tea Estate Shop",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tea+Factory+and+Museum+Ooty+Tamil+Nadu+India"
+          },
+          {
+            "name": "Mylapore Bazaar (Chennai)",
+            "type": "Historic Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mylapore+Tank+Market+Chennai+Tamil+Nadu+India"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "puducherry",
+    "code": "PY",
+    "name": "Puducherry",
+    "region": "South",
+    "tagline": "Botanical handmade papers, ceramic stoneware & natural incense",
+    "gridPos": { "row": 7, "col": 4 },
+    "specialties": [
+      {
+        "name": "Auroville Handmade Paper & Stationery",
+        "category": "Handicrafts",
+        "giTagged": false,
+        "description": "Recycled cotton-rag notebooks, pressed-flower lampshades, block-printed journals, and marbled art sheets crafted sustainably at Puducherry's iconic paper factories with deckled edges and tactile grain.",
+        "buyingTip": "Select acid-free cotton-rag sheets with visible natural deckle edges for watercolors, calligraphy, or heirloom wedding stationery.",
+        "places": [
+          {
+            "name": "Sri Aurobindo Handmade Paper Factory",
+            "type": "Heritage Workshop",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sri+Aurobindo+Handmade+Paper+Factory+Puducherry+India"
+          },
+          {
+            "name": "Auroville Visitor Centre Boutiques",
+            "type": "Craft Complex",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Auroville+Visitors+Centre+Puducherry+India"
+          }
+        ]
+      },
+      {
+        "name": "Studio Pottery & Glazed Stoneware",
+        "category": "Handicrafts",
+        "giTagged": false,
+        "description": "Minimalist hand-thrown mugs, bowls, pour-over drippers, and celadon-glazed vases fired by French-Indian and international ceramicists using local clay and wood-ash mineral glazes.",
+        "buyingTip": "Ask if glazes are food-safe and lead-free; most Auroville studio shops happily bubble-wrap and box tableware for checked luggage.",
+        "places": [
+          {
+            "name": "White Town Design Boutiques (Rue Romain Rolland)",
+            "type": "Boutique Quarter",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=White+Town+Puducherry+India"
+          },
+          {
+            "name": "Golden Bridge Pottery",
+            "type": "Ceramic Studio",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Golden+Bridge+Pottery+Puducherry+India"
+          }
+        ]
+      },
+      {
+        "name": "Botanical Incense & Essential Oils",
+        "category": "Beauty & Wellness",
+        "giTagged": false,
+        "description": "Clean-burning hand-rolled incense sticks and botanical massage oils infused with lemongrass, vetiver, frangipani, frankincense, and sandalwood—completely free from charcoal toxins.",
+        "buyingTip": "Smell unlit sticks for soft natural resin and flower oils; sharp synthetic perfume notes usually indicate dipped artificial fragrances.",
+        "places": [
+          {
+            "name": "Maroma Flagship Store (Auroville / White Town)",
+            "type": "Artisan Perfumery",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Maroma+Store+Mission+Street+Puducherry+India"
+          },
+          {
+            "name": "Mission Street Shops (Puducherry)",
+            "type": "Town Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mission+Street+Market+Puducherry+India"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kerala",
+    "code": "KL",
+    "name": "Kerala",
+    "region": "South",
+    "tagline": "Tellicherry pepper, Kasavu cottons & Aranmula mirrors",
+    "gridPos": { "row": 8, "col": 2 },
+    "specialties": [
+      {
+        "name": "Malabar & Tellicherry Black Pepper",
+        "category": "Spices & Food",
+        "giTagged": true,
+        "description": "Sun-cured vine-ripened peppercorns grown along Kerala's historic Spice Coast, prized worldwide for plump berries brimming with bright citrus, pine, and warm complex heat—plus fragrant Idukki green cardamom.",
+        "buyingTip": "Choose dense, dark-brown Tellicherry Extra Bold (TGSEB) peppercorns that feel oily-rich when crushed; avoid dusty pale-grey berries with hollow husks.",
+        "places": [
+          {
+            "name": "Jew Town Spice Warehouses (Mattancherry)",
+            "type": "Historic Spice Port",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Jew+Town+Spice+Market+Mattancherry+Kochi+Kerala+India"
+          },
+          {
+            "name": "Kumily Spice Market (Thekkady)",
+            "type": "Plantation Town Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kumily+Spice+Market+Thekkady+Kerala+India"
+          }
+        ]
+      },
+      {
+        "name": "Kasavu & Balaramapuram Handlooms",
+        "category": "Textiles",
+        "giTagged": true,
+        "description": "Unbleached ivory-cream handspun cotton sarees, mundus, and table runners framed by gleaming gold-kasavu borders—embodying Kerala's understated tropical elegance and century-old weaver lineages.",
+        "buyingTip": "Authentic handloom Kasavu shows slightly uneven warp slubs and softer borders that breathe effortlessly, unlike stiff crisp powerloom white-and-gold cloth.",
+        "places": [
+          {
+            "name": "Balaramapuram Handloom Street",
+            "type": "Weaving Town",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Balaramapuram+Handloom+Market+Thiruvananthapuram+Kerala+India"
+          },
+          {
+            "name": "Kairali State Handicrafts Emporium (Kochi)",
+            "type": "Government Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kairali+Handicrafts+Emporium+MG+Road+Kochi+Kerala+India"
+          }
+        ]
+      },
+      {
+        "name": "Aranmula Kannadi Metal Mirror",
+        "category": "Handicrafts",
+        "giTagged": true,
+        "description": "Forged from a secret copper-tin alloy by hereditary families in Aranmula, this rare front-surface metal mirror eliminates secondary glass reflection and produces razor-clear warmth framed in ornate cast brass.",
+        "buyingTip": "Touch a fingertip to the mirror: on an authentic front-surface Aranmula Kannadi, your reflection meets your fingertip directly with zero gap.",
+        "places": [
+          {
+            "name": "Aranmula Heritage Village Workshops",
+            "type": "Craft Village",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Aranmula+Kannadi+Workshops+Pathanamthitta+Kerala+India"
+          },
+          {
+            "name": "SMSM Institute Emporium (Thiruvananthapuram)",
+            "type": "Government Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=SMSM+Institute+Handicrafts+Emporium+Thiruvananthapuram+Kerala+India"
+          }
+        ]
+      },
+      {
+        "name": "Ayurvedic Herbal Oils & Nilambur Teak",
+        "category": "Beauty & Wellness",
+        "giTagged": false,
+        "description": "Time-honored Kerala wellness staples including kumkumadi saffron facial elixirs, cold-pressed virgin coconut oil, vetiver bath scrubs (ramacham), and soothing herbal kizhi poultices brewed by classical vaidyas.",
+        "buyingTip": "Choose certified GMP-licensed classical pharmacies (like Arya Vaidya Sala or Kottakkal) that disclose full botanical ingredient lists and batch dates.",
+        "places": [
+          {
+            "name": "Fort Kochi Heritage Boutiques",
+            "type": "Historic District",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Princess+Street+Fort+Kochi+Kerala+India"
+          },
+          {
+            "name": "Chalai Bazaar (Thiruvananthapuram)",
+            "type": "Historic Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Chalai+Bazaar+Thiruvananthapuram+Kerala+India"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "andaman-nicobar",
+    "code": "AN",
+    "name": "Andaman & Nicobar",
+    "region": "South",
+    "tagline": "Cottage cane craft, coconut wood & coastal spice blends",
+    "gridPos": { "row": 9, "col": 8 },
+    "specialties": [
+      {
+        "name": "Sagarika Cane & Coconut-Shell Craft",
+        "category": "Handicrafts",
+        "giTagged": false,
+        "description": "Eco-friendly bowls, serving spoons, lamp shades, and woven mats crafted by island cooperatives from sustainable fallen coconut shells, padauk offcuts, and wild island cane.",
+        "buyingTip": "Avoid buying raw coral, protected sea shells, or tortoiseshell items—export is strictly illegal. Stick to certified Sagarika wood, bamboo, and coconut crafts.",
+        "places": [
+          {
+            "name": "Sagarika Government Emporium (Port Blair)",
+            "type": "Government Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sagarika+Government+Emporium+Port+Blair+Andaman+India"
+          },
+          {
+            "name": "Aberdeen Bazaar (Port Blair)",
+            "type": "Central Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Aberdeen+Bazaar+Port+Blair+Andaman+India"
+          }
+        ]
+      },
+      {
+        "name": "Island Cloves, Nutmeg & Cinnamon",
+        "category": "Spices & Food",
+        "giTagged": false,
+        "description": "Sun-grown in volcanic island soils along South Andaman plantations, aromatic whole cloves, wild mace blades, and thick sweet cinnamon quills burst with intense island essential oils.",
+        "buyingTip": "Pinch a single clove bud lightly—fresh island cloves ooze a tiny visible speck of fragrant oil onto your fingernail.",
+        "places": [
+          {
+            "name": "Junglighat Market (Port Blair)",
+            "type": "Produce Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Junglighat+Market+Port+Blair+Andaman+India"
+          },
+          {
+            "name": "Havelock (Swaraj Dweep) Spice Shops",
+            "type": "Island Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Havelock+Island+Market+Andaman+and+Nicobar+India"
+          }
+        ]
+      },
+      {
+        "name": "Cold-Pressed Virgin Coconut Oil",
+        "category": "Beauty & Wellness",
+        "giTagged": false,
+        "description": "Small-batch island-pressed virgin coconut oil extracted gently from fresh coastal meat without heat or chemical refining, carrying a clean sweet aroma prized for hair masks and natural skincare.",
+        "buyingTip": "Pure unrefined oil turns snow-white solid below 24°C (75°F) and melts crystal-clear in warm palms.",
+        "places": [
+          {
+            "name": "Aberdeen Bazaar Organic Stores",
+            "type": "Local Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Aberdeen+Bazaar+Sri+Vijaya+Puram+Andaman+India"
+          },
+          {
+            "name": "Neil Island (Shaheed Dweep) Bazaar",
+            "type": "Island Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Neil+Island+Market+Andaman+India"
+          }
+        ]
+      }
+    ]
+  }
+]
