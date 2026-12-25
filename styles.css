@@ -1258,15 +1258,17 @@ a { color: var(--accent); }
 .match-strip {
   display: flex;
   align-items: center;
-  gap: 0.55rem;
+  justify-content: space-between;
+  gap: 0.65rem;
   flex-wrap: wrap;
-  margin-bottom: 1.1rem;
-  padding: 0.65rem 0.9rem;
+  margin-bottom: 1.05rem;
+  padding: 0.55rem 0.9rem;
   border-radius: var(--radius-md);
   background-color: var(--bg-card);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
   border: 1px solid var(--border);
+  box-shadow: var(--shadow-card);
 }
 
 .match-strip-label {
@@ -1275,30 +1277,46 @@ a { color: var(--accent); }
   text-transform: uppercase;
   letter-spacing: 0.08em;
   color: var(--ink-subtle);
+  white-space: nowrap;
 }
 
-.match-strip-chips {
+.match-strip-controls {
   display: flex;
-  flex-wrap: wrap;
-  gap: 0.35rem;
+  align-items: center;
+  gap: 0.45rem;
+  min-width: 0;
 }
 
-.match-jump-chip {
-  padding: 0.22rem 0.58rem;
-  border-radius: var(--radius-pill);
+.match-state-select {
+  min-width: 215px;
+  max-width: 100%;
+  background-color: var(--bg-well);
+}
+
+.match-nav-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.28rem;
+  flex-shrink: 0;
+}
+
+.match-nav-btn {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
   border: 1px solid var(--border-strong);
   background-color: var(--bg-well);
   color: var(--ink);
-  font-size: 0.76rem;
-  font-weight: 500;
+  font-size: 1.05rem;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding-bottom: 2px;
+  transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
 }
 
-.match-jump-chip:hover {
-  border-color: var(--accent);
-  color: #F59B7B;
-}
-
-.match-jump-chip.is-selected {
+.match-nav-btn:hover {
   background-color: var(--accent);
   border-color: var(--accent);
   color: #FFFFFF;
@@ -3257,7 +3275,19 @@ a { color: var(--accent); }
   outline: none;
 }
 
+.state-select option {
+  background-color: #142852;
+  color: #F7F4EC;
+}
+
 @media (max-width: 640px) {
+  .match-strip-controls {
+    width: 100%;
+  }
+  .match-state-select {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
   .state-controls-row {
     align-items: stretch;
   }

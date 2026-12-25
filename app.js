@@ -256,6 +256,7 @@
     statesData: [],
     mapData: null,
     selectedStateId: 'rajasthan',
+    matchingStateIds: [],
     viewMode: 'geo', // 'geo' | 'tile' | 'list'
     mapLens: 'region', // 'region' | 'gi-density'
     stateTab: 'all', // 'all' | 'gi' | 'non-gi' | 'export' | 'online'
@@ -328,7 +329,9 @@
     detailPanel: document.getElementById('detailPanel'),
     matchStrip: document.getElementById('matchStrip'),
     matchStripLabel: document.getElementById('matchStripLabel'),
-    matchStripChips: document.getElementById('matchStripChips'),
+    matchStateSelect: document.getElementById('matchStateSelect'),
+    matchPrevBtn: document.getElementById('matchPrevBtn'),
+    matchNextBtn: document.getElementById('matchNextBtn'),
     stateDetail: document.getElementById('stateDetail'),
     drawerBackdrop: document.getElementById('drawerBackdrop'),
     shoppingDrawer: document.getElementById('shoppingDrawer'),
@@ -1126,21 +1129,32 @@
   }
 
   function renderMatchStrip(results) {
-    const { matchingStates } = results;
+    const { matchingStates, matchMap } = results;
     if (!hasActiveFilters() || matchingStates.length <= 1) {
       el.matchStrip.hidden = true;
-      el.matchStripChips.innerHTML = '';
+      el.matchStateSelect.innerHTML = '';
+      state.matchingStateIds = [];
       return;
     }
     const sorted = [...matchingStates].sort((a, b) => a.name.localeCompare(b.name));
+    state.matchingStateIds = sorted.map((s) => s.id);
     el.matchStrip.hidden = false;
     el.matchStripLabel.textContent = `${sorted.length} matching states:`;
-    el.matchStripChips.innerHTML = sorted
-      .map(
-        (s) =>
-          `<button type="button" class="match-jump-chip${s.id === state.selectedStateId ? ' is-selected' : ''}" data-state-id="${escapeHtml(s.id)}">${escapeHtml(s.name)}</button>`
-      )
-      .join('');
+    const isSelectedMatched = state.matchingStateIds.includes(state.selectedStateId);
+    const placeholder = isSelectedMatched
+      ? ''
+      : '<option value="" disabled selected>Jump to a matching state…</option>';
+    el.matchStateSelect.innerHTML =
+      placeholder +
+      sorted
+        .map((s) => {
+          const cnt = matchMap.get(s.id)?.specialties.length || 0;
+          return `<option value="${escapeHtml(s.id)}">${escapeHtml(s.name)} (${cnt} ${cnt === 1 ? 'item' : 'items'})</option>`;
+        })
+        .join('');
+    if (isSelectedMatched) {
+      el.matchStateSelect.value = state.selectedStateId;
+    }
   }
 
   function renderSpecialtyCard(stateObj, specialty, isMatched = true) {
@@ -2272,11 +2286,22 @@
       selectState(btn.dataset.stateId, { scrollToDetail: true });
     });
 
-    el.matchStripChips.addEventListener('click', (event) => {
-      const btn = event.target.closest('button[data-state-id]');
-      if (!btn) return;
-      selectState(btn.dataset.stateId, { scrollToDetail: false });
+    function stepMatchingState(delta) {
+      const ids = state.matchingStateIds;
+      if (!ids.length) return;
+      const idx = ids.indexOf(state.selectedStateId);
+      const nextIdx = idx === -1 ? (delta > 0 ? 0 : ids.length - 1) : (idx + delta + ids.length) % ids.length;
+      selectState(ids[nextIdx], { scrollToDetail: false });
+    }
+
+    el.matchStateSelect.addEventListener('change', () => {
+      if (el.matchStateSelect.value) {
+        selectState(el.matchStateSelect.value, { scrollToDetail: false });
+      }
     });
+
+    el.matchPrevBtn.addEventListener('click', () => stepMatchingState(-1));
+    el.matchNextBtn.addEventListener('click', () => stepMatchingState(1));
 
     // Detail panel interactions
     el.stateDetail.addEventListener('click', (event) => {

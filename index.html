@@ -193,8 +193,14 @@
 
       <section class="detail-panel" id="detailPanel" aria-live="polite">
         <div class="match-strip" id="matchStrip" hidden>
-          <span class="match-strip-label" id="matchStripLabel">Matching states:</span>
-          <div class="match-strip-chips" id="matchStripChips"></div>
+          <label class="match-strip-label" id="matchStripLabel" for="matchStateSelect">Matching states:</label>
+          <div class="match-strip-controls">
+            <select class="state-select match-state-select" id="matchStateSelect" aria-label="Select a matching state"></select>
+            <div class="match-nav-group" role="group" aria-label="Step through matching states">
+              <button type="button" class="match-nav-btn" id="matchPrevBtn" title="Previous matching state" aria-label="Previous matching state">‹</button>
+              <button type="button" class="match-nav-btn" id="matchNextBtn" title="Next matching state" aria-label="Next matching state">›</button>
+            </div>
+          </div>
         </div>
         <div id="stateDetail" class="state-detail"></div>
       </section>
