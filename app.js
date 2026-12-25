@@ -10,10 +10,13 @@
   const CATEGORIES = [
     'Textiles',
     'Handicrafts',
-    'Spices & Food',
-    'Tea & Coffee',
+    'Spices',
+    'Food',
+    'Tea',
+    'Coffee',
     'Jewelry',
-    'Beauty & Wellness',
+    'Beauty',
+    'Wellness',
   ];
 
   const TRAILS = [
