@@ -262,6 +262,7 @@
     exploredIds: new Set(['rajasthan']),
     drawerOpen: false,
     guideOpen: false,
+    lightboxOpen: false,
     guideTab: 'authenticity',
     suggestionsOpen: false,
     suggestionIndex: -1,
@@ -332,6 +333,12 @@
     guideModal: document.getElementById('guideModal'),
     closeGuideBtn: document.getElementById('closeGuideBtn'),
     guideBody: document.getElementById('guideBody'),
+    lightboxBackdrop: document.getElementById('lightboxBackdrop'),
+    photoLightbox: document.getElementById('photoLightbox'),
+    closeLightboxBtn: document.getElementById('closeLightboxBtn'),
+    lightboxImg: document.getElementById('lightboxImg'),
+    lightboxTitle: document.getElementById('lightboxTitle'),
+    lightboxMeta: document.getElementById('lightboxMeta'),
     toast: document.getElementById('toast'),
   };
 
@@ -1038,129 +1045,125 @@
     const itemId = makeItemId(stateObj.id, specialty.name);
     const saved = isSaved(itemId);
 
-    const statusBadge = specialty.giTagged
-      ? `<span class="gi-badge" title="Geographical Indication (GI) Tagged Heritage">
-          <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="12" cy="8" r="6"/>
-            <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/>
-          </svg>
-          GI-Tagged
-        </span>`
-      : `<span class="regional-badge">Regional Specialty</span>`;
-
-    const exportBadge = specialty.exportHighlight
-      ? `<span class="export-pill">Global Export</span>`
-      : '';
-
-    const onlineBadge = specialty.popularOnline
-      ? `<span class="online-badge">Popular Online</span>`
-      : '';
-
-    const amazonLink = specialty.popularOnline && specialty.onlineQuery
-      ? `<a href="https://www.amazon.in/s?k=${encodeURIComponent(specialty.onlineQuery)}" target="_blank" rel="noopener noreferrer" class="amazon-link">
-          <span>Search on Amazon.in</span>
-          <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M7 17 17 7"/><path d="M7 7h10v10"/>
-          </svg>
-        </a>`
-      : '';
-
-    const priceTag = specialty.priceRange
-      ? `<span class="price-tag">${escapeHtml(specialty.priceRange)}</span>`
+    const giOverlayBadge = specialty.giTagged
+      ? `<span class="gi-badge" title="Geographical Indication (GI) Tagged">GI</span>`
       : '';
 
     const seasonText = specialty.bestSeason || 'Year-round';
     const isSeasonal = seasonText.toLowerCase() !== 'year-round';
-    const seasonTag = `<span class="season-tag${isSeasonal ? ' is-seasonal' : ''}" title="Best season to buy or harvest">
-      <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/>
-      </svg>
-      <span>${escapeHtml(seasonText)}</span>
-    </span>`;
 
-    const thumbHtml = specialty.imageUrl
-      ? `<div class="specialty-thumb-wrap">
-          <img
-            class="specialty-thumb"
-            src="${escapeHtml(specialty.imageUrl)}"
-            alt="${escapeHtml(specialty.imageAlt || `${specialty.name} — ${stateObj.name}`)}"
-            loading="lazy"
-            decoding="async"
-            referrerpolicy="no-referrer"
-            onerror="this.hidden=true;this.nextElementSibling.hidden=false;"
-          >
-          <div class="specialty-thumb-fallback" hidden>
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <rect width="18" height="18" x="3" y="3" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/>
-            </svg>
-            <span>${escapeHtml(specialty.category)}</span>
-          </div>
-        </div>`
+    const metaParts = [];
+    if (specialty.priceRange) {
+      metaParts.push(`<span class="meta-price">${escapeHtml(specialty.priceRange)}</span>`);
+    }
+    if (isSeasonal) {
+      metaParts.push(`<span class="meta-season">${escapeHtml(seasonText)}</span>`);
+    }
+    if (specialty.exportHighlight) {
+      metaParts.push(`<span class="meta-export">Export</span>`);
+    }
+    const metaLineHtml = metaParts.length > 0
+      ? `<div class="specialty-meta-line">${metaParts.join('<span class="meta-sep">·</span>')}</div>`
       : '';
 
     const saveIcon = saved
-      ? `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>`
-      : `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="M5 12h14"/></svg>`;
+      ? `<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>`
+      : `<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="M5 12h14"/></svg>`;
 
-    const placesHtml = (specialty.places || [])
-      .map(
-        (place) => `<li class="place-item">
-          <div class="place-info">
-            <span class="place-name">${escapeHtml(place.name)}</span>
-            ${place.type ? `<span class="place-type">${escapeHtml(place.type)}</span>` : ''}
-          </div>
-          <a href="${escapeHtml(place.mapsUrl)}" target="_blank" rel="noopener noreferrer" class="maps-link">
-            <span>Open in Google Maps</span>
-            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M7 17 17 7"/><path d="M7 7h10v10"/>
-            </svg>
-          </a>
-        </li>`
-      )
-      .join('');
+    const lightboxMeta = [
+      stateObj.name,
+      specialty.category,
+      specialty.giTagged ? 'GI-Tagged' : 'Regional',
+      specialty.priceRange || '',
+    ].filter(Boolean).join(' · ');
 
-    return `<article class="specialty-card${isMatched ? '' : ' is-non-match'}">
-      <div class="specialty-top">
-        <div class="specialty-top-main">
-          ${thumbHtml}
-          <div class="specialty-heading-group">
-            <div class="specialty-badges">
-              <span class="category-tag">${escapeHtml(specialty.category)}</span>
-              ${statusBadge}
-              ${exportBadge}
-              ${onlineBadge}
-              ${seasonTag}
-              ${priceTag}
-            </div>
-            <h3 class="specialty-name">${escapeHtml(specialty.name)}</h3>
-          </div>
+    const mediaHtml = `<div class="specialty-media">
+      <button
+        type="button"
+        class="specialty-media-btn"
+        data-lightbox-url="${escapeHtml(specialty.imageUrl || '')}"
+        data-lightbox-title="${escapeHtml(specialty.name)}"
+        data-lightbox-meta="${escapeHtml(lightboxMeta)}"
+        aria-label="Enlarge photo of ${escapeHtml(specialty.name)}"
+      >
+        <img
+          class="specialty-hero-img"
+          src="${escapeHtml(specialty.imageUrl || '')}"
+          alt="${escapeHtml(specialty.imageAlt || `${specialty.name} — ${stateObj.name}`)}"
+          loading="lazy"
+          decoding="async"
+          referrerpolicy="no-referrer"
+          onerror="this.hidden=true;this.nextElementSibling.hidden=false;"
+        >
+        <div class="specialty-media-fallback" hidden>
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect width="18" height="18" x="3" y="3" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/>
+          </svg>
+          <span>${escapeHtml(specialty.category)}</span>
+        </div>
+      </button>
+
+      <div class="media-overlay-top">
+        <div class="media-badges-left">
+          <span class="category-tag">${escapeHtml(specialty.category)}</span>
+          ${giOverlayBadge}
         </div>
         <button
           type="button"
-          class="btn-save${saved ? ' is-saved' : ''}"
+          class="btn-save-overlay${saved ? ' is-saved' : ''}"
           data-save-state="${escapeHtml(stateObj.id)}"
           data-save-name="${escapeHtml(specialty.name)}"
           aria-pressed="${saved}"
         >
           ${saveIcon}
-          <span>${saved ? 'Saved' : 'Add to List'}</span>
+          <span>${saved ? 'Saved' : 'List'}</span>
         </button>
       </div>
 
-      <p class="specialty-description">${escapeHtml(specialty.description)}</p>
-      ${specialty.exportHighlight ? `<p class="export-highlight-line">Trade &amp; Export: ${escapeHtml(specialty.exportHighlight)}</p>` : ''}
+      <span class="media-zoom-hint" aria-hidden="true">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6M8 11h6"/>
+        </svg>
+      </span>
+    </div>`;
 
-      <div class="buying-tip">
-        <span class="buying-tip-label">Authenticity &amp; Buying Tip</span>
-        <span>${escapeHtml(specialty.buyingTip)}</span>
-      </div>
+    const shopPills = (specialty.places || []).map((place) => {
+      const shortName = place.name.split('(')[0].trim();
+      const titleAttr = `${place.name}${place.type ? ` (${place.type})` : ''} — Open in Google Maps`;
+      return `<a href="${escapeHtml(place.mapsUrl)}" target="_blank" rel="noopener noreferrer" class="shop-pill" title="${escapeHtml(titleAttr)}">
+        <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/>
+        </svg>
+        <span>${escapeHtml(shortName)}</span>
+      </a>`;
+    });
 
-      <div class="places-section">
-        <div class="places-heading-row">
-          <h4 class="places-heading">Where to Shop</h4>
-          ${amazonLink}
+    if (specialty.popularOnline && specialty.onlineQuery) {
+      shopPills.push(
+        `<a href="https://www.amazon.in/s?k=${encodeURIComponent(specialty.onlineQuery)}" target="_blank" rel="noopener noreferrer" class="shop-pill shop-pill--amazon" title="Search on Amazon.in">
+          <span>Amazon ↗</span>
+        </a>`
+      );
+    }
+
+    const tipHtml = specialty.buyingTip
+      ? `<details class="tip-toggle">
+          <summary>Buying tip ▾</summary>
+          <p class="tip-toggle-body">${escapeHtml(specialty.buyingTip)}</p>
+        </details>`
+      : '';
+
+    return `<article class="specialty-card${isMatched ? '' : ' is-non-match'}">
+      ${mediaHtml}
+      <div class="specialty-body">
+        <h3 class="specialty-name">${escapeHtml(specialty.name)}</h3>
+        ${metaLineHtml}
+        <p class="specialty-description">${escapeHtml(specialty.description)}</p>
+        ${tipHtml}
+        <div class="places-strip">
+          <span class="places-strip-label">Shop:</span>
+          ${shopPills.join('')}
         </div>
-        <ul class="places-list">${placesHtml}</ul>
       </div>
     </article>`;
   }
@@ -1280,22 +1283,33 @@
         ${contextBar}
       </header>
 
-      <section class="dossier-card" aria-label="What ${escapeHtml(selectedObj.name)} produces and exports">
-        <div class="dossier-grid">
-          <div>
-            <h3 class="dossier-col-title">What It Produces</h3>
-            <div class="produce-tags">${produceTagsHtml}</div>
+      <details class="dossier-card dossier-collapsible">
+        <summary class="dossier-summary">
+          <span class="dossier-summary-left">
+            <span class="dossier-summary-title">Produces, Exports &amp; Hubs</span>
+            <span class="dossier-summary-meta">${(selectedObj.produces || []).length} produces · ${(selectedObj.exports || []).length} exports</span>
+          </span>
+          <svg class="dossier-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m6 9 6 6 6-6"/>
+          </svg>
+        </summary>
+        <div class="dossier-inner">
+          <div class="dossier-grid">
+            <div>
+              <h3 class="dossier-col-title">What It Produces</h3>
+              <div class="produce-tags">${produceTagsHtml}</div>
+            </div>
+            <div>
+              <h3 class="dossier-col-title">Key Global Exports</h3>
+              <ul class="exports-list">${exportsHtml}</ul>
+            </div>
           </div>
-          <div>
-            <h3 class="dossier-col-title">Key Global Exports</h3>
-            <ul class="exports-list">${exportsHtml}</ul>
+          <div class="hubs-strip">
+            <span class="hubs-label">Famous Craft &amp; Trade Hubs:</span>
+            <span>${escapeHtml((selectedObj.craftHubs || []).join(' · '))}</span>
           </div>
         </div>
-        <div class="hubs-strip">
-          <span class="hubs-label">Famous Craft &amp; Trade Hubs:</span>
-          <span>${escapeHtml((selectedObj.craftHubs || []).join(' · '))}</span>
-        </div>
-      </section>
+      </details>
 
       ${tabsHtml}
       <div class="specialty-grid">${cardsHtml}</div>
@@ -1853,6 +1867,43 @@
     }
   }
 
+  /* ==================== Photo Lightbox Modal ==================== */
+  function openLightbox(url, title, meta) {
+    if (!url || !el.photoLightbox || !el.lightboxImg) return;
+    state.lightboxOpen = true;
+    state.lastFocusedElement = document.activeElement;
+    el.lightboxImg.src = url;
+    el.lightboxImg.alt = title || '';
+    if (el.lightboxTitle) el.lightboxTitle.textContent = title || '';
+    if (el.lightboxMeta) el.lightboxMeta.textContent = meta || '';
+    el.lightboxBackdrop.hidden = false;
+    el.photoLightbox.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+    requestAnimationFrame(() => {
+      el.lightboxBackdrop.classList.add('is-open');
+      el.photoLightbox.classList.add('is-open');
+      el.closeLightboxBtn?.focus();
+    });
+  }
+
+  function closeLightbox() {
+    if (!state.lightboxOpen || !el.photoLightbox) return;
+    state.lightboxOpen = false;
+    el.lightboxBackdrop.classList.remove('is-open');
+    el.photoLightbox.classList.remove('is-open');
+    el.photoLightbox.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+    setTimeout(() => {
+      if (!state.lightboxOpen) {
+        el.lightboxBackdrop.hidden = true;
+        if (el.lightboxImg) el.lightboxImg.src = '';
+      }
+    }, 220);
+    if (state.lastFocusedElement && typeof state.lastFocusedElement.focus === 'function') {
+      state.lastFocusedElement.focus();
+    }
+  }
+
   function showToast(message) {
     el.toast.textContent = message;
     el.toast.classList.add('is-visible');
@@ -2075,6 +2126,16 @@
         return;
       }
 
+      const lightboxBtn = event.target.closest('button[data-lightbox-url]');
+      if (lightboxBtn) {
+        openLightbox(
+          lightboxBtn.dataset.lightboxUrl,
+          lightboxBtn.dataset.lightboxTitle,
+          lightboxBtn.dataset.lightboxMeta
+        );
+        return;
+      }
+
       const tabBtn = event.target.closest('button[data-state-tab]');
       if (tabBtn) {
         state.stateTab = tabBtn.dataset.stateTab;
@@ -2104,6 +2165,10 @@
     el.openDrawerBtn.addEventListener('click', openDrawer);
     el.closeDrawerBtn.addEventListener('click', closeDrawer);
     el.drawerBackdrop.addEventListener('click', closeDrawer);
+
+    // Photo Lightbox modal events
+    if (el.closeLightboxBtn) el.closeLightboxBtn.addEventListener('click', closeLightbox);
+    if (el.lightboxBackdrop) el.lightboxBackdrop.addEventListener('click', closeLightbox);
 
     // Buyer's Field Guide modal events
     if (el.openGuideBtn) el.openGuideBtn.addEventListener('click', openGuide);
@@ -2135,7 +2200,9 @@
 
     document.addEventListener('keydown', (event) => {
       if (event.key !== 'Escape') return;
-      if (state.guideOpen) {
+      if (state.lightboxOpen) {
+        closeLightbox();
+      } else if (state.guideOpen) {
         closeGuide();
       } else if (state.drawerOpen) {
         closeDrawer();

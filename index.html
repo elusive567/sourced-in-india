@@ -287,6 +287,28 @@
     <div class="guide-body" id="guideBody"></div>
   </div>
 
+  <div class="lightbox-backdrop" id="lightboxBackdrop" hidden></div>
+  <div
+    class="photo-lightbox"
+    id="photoLightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="lightboxTitle"
+    aria-hidden="true"
+  >
+    <button type="button" class="icon-close-btn lightbox-close" id="closeLightboxBtn" aria-label="Close enlarged photo">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M18 6 6 18"/>
+        <path d="m6 6 12 12"/>
+      </svg>
+    </button>
+    <img id="lightboxImg" class="lightbox-img" src="" alt="" referrerpolicy="no-referrer">
+    <div class="lightbox-caption">
+      <h3 id="lightboxTitle" class="lightbox-title"></h3>
+      <p id="lightboxMeta" class="lightbox-meta"></p>
+    </div>
+  </div>
+
   <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
 </body>
 </html>
