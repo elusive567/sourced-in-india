@@ -141,6 +141,11 @@
       title: 'Silver, Pearls & Makrana Marble',
       body: 'For real freshwater/Hyderabadi pearls, lightly rub two pearls together — genuine nacre feels slightly gritty, never plastic-smooth. For Agra Pietra Dura, check that semi-precious inlay edges sit completely flush inside translucent marble.',
     },
+    {
+      label: 'Smart Shopping Tip',
+      title: 'Bazaar Haggling & Commission Traps',
+      body: 'Negotiate politely in open street bazaars (never haggle at fixed-price government emporiums or artisan co-ops). Decline rickshaw/taxi drivers who offer “must-see” craft stops — they earn steep commissions. Walk away calmly from suspiciously cheap “₹500 pashminas,” and favor rolled paintings or grass crafts for lightweight travel.',
+    },
   ];
 
   const OFFICIAL_SEALS = [

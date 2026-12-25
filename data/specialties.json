@@ -497,6 +497,31 @@
         ],
         "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Runny_hunny.jpg/960px-Runny_hunny.jpg",
         "imageAlt": "Ramban Sulai White Honey — Jammu & Kashmir"
+      },
+      {
+        "name": "Kashmiri Hand-Knotted Silk Carpets",
+        "originCity": "Srinagar",
+        "giTagged": true,
+        "popularOnline": false,
+        "exportHighlight": "Luxury Carpet Export — USA, EU & Gulf",
+        "priceRange": "₹22,000 – ₹2,50,000",
+        "bestSeason": "Year-round",
+        "trails": [
+          "silk-route",
+          "global-exports"
+        ],
+        "description": "GI-tagged heirloom Persian-motif mulberry silk rugs hand-knotted at 300–900+ knots per square inch in Srinagar workshops.",
+        "buyingTip": "Check the official GI hologram seal on the back, count fine hand-tied knots, and skip commission-driven rickshaw stops.",
+        "places": [
+          {
+            "name": "Kashmir Government Arts Emporium (Srinagar)",
+            "type": "State Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kashmir%20Government%20Arts%20Emporium%20Srinagar%20Jammu%20Kashmir%20India"
+          }
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Kashmiri-silk-carpet-knotting-bait-ul-meeras.jpg/960px-Kashmiri-silk-carpet-knotting-bait-ul-meeras.jpg",
+        "imageAlt": "Kashmiri Hand-Knotted Silk Carpets — Jammu & Kashmir",
+        "category": "Textiles"
       }
     ]
   },
@@ -1789,6 +1814,33 @@
         ],
         "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Indian_chappal%2C_Kolhapur%2C_late_20th_century_-_Bata_Shoe_Museum_-_DSC00445.JPG/960px-Indian_chappal%2C_Kolhapur%2C_late_20th_century_-_Bata_Shoe_Museum_-_DSC00445.JPG",
         "imageAlt": "Chamba Embroidered Leather Chappals — Himachal Pradesh"
+      },
+      {
+        "name": "Kullu Embroidered Woollen Topi",
+        "originCity": "Kullu",
+        "category": "Textiles",
+        "giTagged": false,
+        "popularOnline": true,
+        "onlineQuery": "Kullu Himachali traditional wool topi cap",
+        "exportHighlight": "",
+        "priceRange": "₹220 – ₹750",
+        "bestSeason": "Oct – Mar (Winter)",
+        "trails": [
+          "small-town-gems",
+          "travel-gifts",
+          "amazon-bestsellers"
+        ],
+        "description": "Flat-topped Himachali everyday wool cap edged with a vivid handwoven geometric patti front band — beloved keepsake from Kullu and Manali.",
+        "buyingTip": "Buy pure handwoven wool caps at Bhuttico or government emporiums to skip synthetic acrylic street copies.",
+        "places": [
+          {
+            "name": "Bhuttico Handloom Showroom (Kullu)",
+            "type": "Cooperative Showroom",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bhuttico%20Handloom%20Kullu%20Himachal%20Pradesh%20India"
+          }
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Ved_Prakash_-_Solang_Valley_2014-05-10_2547.JPG/960px-Ved_Prakash_-_Solang_Valley_2014-05-10_2547.JPG",
+        "imageAlt": "Kullu Embroidered Woollen Topi — Himachal Pradesh"
       }
     ]
   },
@@ -4066,6 +4118,163 @@
         ],
         "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Molela_Terracotta_Art_and_Wooden_Idols_15.jpg/960px-Molela_Terracotta_Art_and_Wooden_Idols_15.jpg",
         "imageAlt": "Molela Votive Clay Plaques — Rajasthan"
+      },
+      {
+        "name": "Bhilwara Phad Scroll Paintings",
+        "originCity": "Shahpura",
+        "category": "Handicrafts",
+        "giTagged": false,
+        "popularOnline": true,
+        "onlineQuery": "Phad painting Rajasthan Shahpura Bhilwara",
+        "exportHighlight": "Folk Art Export — USA & EU",
+        "priceRange": "₹950 – ₹28,000",
+        "bestSeason": "Year-round",
+        "trails": [
+          "small-town-gems",
+          "travel-gifts",
+          "global-exports"
+        ],
+        "description": "Vibrant horizontal storytelling scrolls painted in natural mineral pigments on stiffened handwoven khadi by Joshi master families.",
+        "buyingTip": "Authentic Phad rolls flat for packing and features expressive side-profile figures in traditional ochre, crimson, and indigo.",
+        "places": [
+          {
+            "name": "Joshi Phad Art Studio (Shahpura)",
+            "type": "Heritage Studio",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Phad%20Painting%20Shahpura%20Bhilwara%20Rajasthan%20India"
+          }
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/MET_DP156677.jpg/960px-MET_DP156677.jpg",
+        "imageAlt": "Bhilwara Phad Scroll Paintings — Rajasthan"
+      },
+      {
+        "name": "Jaipur Leather Mojris",
+        "originCity": "Jaipur",
+        "category": "Handicrafts",
+        "giTagged": false,
+        "popularOnline": true,
+        "onlineQuery": "Jaipur Rajasthani embroidered leather mojri",
+        "exportHighlight": "",
+        "priceRange": "₹480 – ₹2,400",
+        "bestSeason": "Year-round",
+        "trails": [
+          "travel-gifts",
+          "amazon-bestsellers"
+        ],
+        "description": "Hand-stitched curved-toe leather slip-ons embroidered in bright silk threads, mirrors, and gota work by Jaipur mochi artisans.",
+        "buyingTip": "Check soft vegetable-tanned leather lining and try walking briefly — real mojris soften and mold to your feet quickly.",
+        "places": [
+          {
+            "name": "Bapu Bazaar Mojri Lane",
+            "type": "Historic Bazaar",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bapu%20Bazaar%20Mojri%20Market%20Jaipur%20Rajasthan%20India"
+          }
+        ],
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/65/Sindhi_shoes.jpg",
+        "imageAlt": "Jaipur Leather Mojris — Rajasthan"
+      },
+      {
+        "name": "Jodhpur Embossed Leather Journals",
+        "originCity": "Jodhpur",
+        "category": "Handicrafts",
+        "giTagged": false,
+        "popularOnline": true,
+        "onlineQuery": "Jodhpur handmade leather journal deckle paper",
+        "exportHighlight": "Stationery Export — USA, UK & EU",
+        "priceRange": "₹350 – ₹1,850",
+        "bestSeason": "Year-round",
+        "trails": [
+          "travel-gifts",
+          "amazon-bestsellers",
+          "global-exports"
+        ],
+        "description": "Hand-tooled camel- and buffalo-leather diaries bound with thick acid-free handmade cotton-rag pages and brass clasps.",
+        "buyingTip": "Look for clean saddle-stitching and soft deckle-edged cotton paper that handles fountain-pen ink without bleed.",
+        "places": [
+          {
+            "name": "Clock Tower Sardar Market (Jodhpur)",
+            "type": "Historic Bazaar",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sardar%20Market%20Clock%20Tower%20Jodhpur%20Rajasthan%20India"
+          }
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Notebooks.jpg/960px-Notebooks.jpg",
+        "imageAlt": "Jodhpur Embossed Leather Journals — Rajasthan"
+      },
+      {
+        "name": "Jodhpur Sheesham Woodcraft",
+        "originCity": "Jodhpur",
+        "category": "Handicrafts",
+        "giTagged": false,
+        "popularOnline": true,
+        "onlineQuery": "Jodhpur sheesham wood carved box trinket",
+        "exportHighlight": "Furniture & Decor Export — Worldwide",
+        "priceRange": "₹450 – ₹8,500",
+        "bestSeason": "Year-round",
+        "trails": [
+          "global-exports",
+          "metal-stone"
+        ],
+        "description": "Solid Indian rosewood (sheesham) carved boxes, coasters, brass-inlaid trays, and heirloom decor from India’s wood-export hub.",
+        "buyingTip": "Lift pieces to confirm dense solid sheesham grain rather than hollow MDF veneer.",
+        "places": [
+          {
+            "name": "Nai Sarak Craft Market (Jodhpur)",
+            "type": "Craft District",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nai%20Sarak%20Woodcraft%20Market%20Jodhpur%20Rajasthan%20India"
+          }
+        ],
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Carleson_Solid_Wood_Coffee_Table_In_Provincial_Tea_%28264060733%29.jpeg",
+        "imageAlt": "Jodhpur Sheesham Woodcraft — Rajasthan"
+      },
+      {
+        "name": "Jaipur Cut Colored Gemstones",
+        "originCity": "Jaipur",
+        "category": "Jewelry",
+        "giTagged": false,
+        "popularOnline": false,
+        "exportHighlight": "Gemstone Export — Global Jewelry Houses",
+        "priceRange": "₹800 – ₹45,000",
+        "bestSeason": "Year-round",
+        "trails": [
+          "global-exports"
+        ],
+        "description": "Emeralds, rubies, tourmalines, rose quartz, and faceted semi-precious stones cut and set in sterling silver across Johari Bazaar.",
+        "buyingTip": "Beware bargain street gems (often dyed glass) — buy only from established jewelers providing lab certification.",
+        "places": [
+          {
+            "name": "Johari Bazaar Gem Market (Jaipur)",
+            "type": "Gemstone District",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Johari%20Bazaar%20Jaipur%20Rajasthan%20India"
+          }
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Red_coral_gemstone.jpg/960px-Red_coral_gemstone.jpg",
+        "imageAlt": "Jaipur Cut Colored Gemstones — Rajasthan"
+      },
+      {
+        "name": "Barmer Appliqué Wall Hangings",
+        "originCity": "Barmer",
+        "category": "Textiles",
+        "giTagged": false,
+        "popularOnline": true,
+        "onlineQuery": "Barmer Rajasthani applique mirrorwork wall hanging",
+        "exportHighlight": "Home Decor Export — USA & EU",
+        "priceRange": "₹550 – ₹4,200",
+        "bestSeason": "Year-round",
+        "trails": [
+          "small-town-gems",
+          "travel-gifts",
+          "amazon-bestsellers"
+        ],
+        "description": "Lushly stitched vintage-style cotton wall tapestries and cushion covers layered with patchwork embroidery and tiny shisha mirrors.",
+        "buyingTip": "Inspect tight hand-stitched appliqué seams and glass mirrors rather than factory-glued sequins sold in tourist hubs.",
+        "places": [
+          {
+            "name": "Barmer Artisan Bazaar",
+            "type": "Craft Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Barmer%20Applique%20Embroidery%20Market%20Rajasthan%20India"
+          }
+        ],
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/51/Shisha_embroidery.png",
+        "imageAlt": "Barmer Appliqué Wall Hangings — Rajasthan"
       }
     ]
   },
@@ -8202,6 +8411,60 @@
         ],
         "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Rasabali%2C_Odisha_traditional_sweet.jpg/960px-Rasabali%2C_Odisha_traditional_sweet.jpg",
         "imageAlt": "Kendrapara Milk Rasabali — Odisha"
+      },
+      {
+        "name": "Raghurajpur Palm Leaf Engravings",
+        "originCity": "Raghurajpur",
+        "category": "Handicrafts",
+        "giTagged": true,
+        "popularOnline": true,
+        "onlineQuery": "Odisha Talapatra Chitra palm leaf engraving bookmark",
+        "exportHighlight": "Art Export — USA, EU & Japan",
+        "priceRange": "₹180 – ₹4,500",
+        "bestSeason": "Year-round",
+        "trails": [
+          "small-town-gems",
+          "travel-gifts",
+          "amazon-bestsellers"
+        ],
+        "description": "GI-tagged Talapatra artworks and feather-light bookmarks etched with iron styluses onto stitched strips of cured palmyra palm leaf.",
+        "buyingTip": "Inspect finely incised soot-filled grooves that flex slightly in accordioned folds without cracking.",
+        "places": [
+          {
+            "name": "Raghurajpur Heritage Crafts Village",
+            "type": "Craft Village",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Raghurajpur%20Palm%20Leaf%20Engraving%20Puri%20Odisha%20India"
+          }
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Pothichitra.jpg/960px-Pothichitra.jpg",
+        "imageAlt": "Raghurajpur Palm Leaf Engravings — Odisha"
+      },
+      {
+        "name": "Odisha Golden Grass (Kaincha) Craft",
+        "originCity": "Kendrapara",
+        "category": "Handicrafts",
+        "giTagged": false,
+        "popularOnline": true,
+        "onlineQuery": "Odisha golden grass kaincha basket craft",
+        "exportHighlight": "Eco Craft Export — EU & Japan",
+        "priceRange": "₹280 – ₹1,800",
+        "bestSeason": "Year-round",
+        "trails": [
+          "small-town-gems",
+          "travel-gifts",
+          "amazon-bestsellers"
+        ],
+        "description": "Feather-light, luminous golden baskets, trays, coasters, and wall hangings handwoven by women artisans from wild river kaincha grass.",
+        "buyingTip": "Check smooth golden stalk sheen and tight spiral stitching; ideal eco-friendly souvenir that weighs almost nothing.",
+        "places": [
+          {
+            "name": "Utkalika Emporium (Bhubaneswar)",
+            "type": "State Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Utkalika%20Handicrafts%20Emporium%20Bhubaneswar%20Odisha%20India"
+          }
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Cogon_woven_products_October_4_2026_Cadiz_City_Negros_Occidental_02.jpg/960px-Cogon_woven_products_October_4_2026_Cadiz_City_Negros_Occidental_02.jpg",
+        "imageAlt": "Odisha Golden Grass (Kaincha) Craft — Odisha"
       }
     ]
   },
@@ -9740,6 +10003,83 @@
         ],
         "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Udupi_style_Mattu_Gulla_Sambar_-My_Home_Bangalore-Karnataka-pic_12_Bisu.jpg/960px-Udupi_style_Mattu_Gulla_Sambar_-My_Home_Bangalore-Karnataka-pic_12_Bisu.jpg",
         "imageAlt": "Udupi Mattu Gulla Brinjal — Karnataka"
+      },
+      {
+        "name": "Mysore Rosewood Inlay Craft",
+        "originCity": "Mysuru",
+        "category": "Handicrafts",
+        "giTagged": true,
+        "popularOnline": true,
+        "onlineQuery": "Mysore GI rosewood inlay wall art box",
+        "exportHighlight": "Artisan Decor Export — USA & EU",
+        "priceRange": "₹950 – ₹24,000",
+        "bestSeason": "Year-round",
+        "trails": [
+          "metal-stone",
+          "global-exports"
+        ],
+        "description": "GI-tagged dark polished rosewood panels and jewel boxes intricately inlaid with contrasting pale woods depicting royal Mysuru scenes.",
+        "buyingTip": "Verify flush seamless wood-to-wood joinery with zero painted fake inlay lines.",
+        "places": [
+          {
+            "name": "Cauvery Handicrafts Emporium (Mysuru)",
+            "type": "State Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cauvery%20Handicrafts%20Emporium%20Sayyaji%20Rao%20Road%20Mysuru%20Karnataka%20India"
+          }
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Wood_inlay_Mysore.jpg/960px-Wood_inlay_Mysore.jpg",
+        "imageAlt": "Mysore Rosewood Inlay Craft — Karnataka"
+      },
+      {
+        "name": "Mysore Sandalwood Agarbatti",
+        "originCity": "Mysuru",
+        "category": "Beauty",
+        "giTagged": true,
+        "popularOnline": true,
+        "onlineQuery": "Mysore GI sandalwood agarbatti incense sticks",
+        "exportHighlight": "Fragrance Export — Global",
+        "priceRange": "₹120 – ₹450 / pack",
+        "bestSeason": "Year-round",
+        "trails": [
+          "travel-gifts",
+          "amazon-bestsellers",
+          "global-exports"
+        ],
+        "description": "GI-tagged hand-rolled temple incense sticks blended from genuine sandalwood dust, natural halmaddi resin, and floral oils.",
+        "buyingTip": "Smell before lighting — pure masala agarbatti carries soft creamy woodiness without sharp synthetic chemical bite.",
+        "places": [
+          {
+            "name": "Devaraja Market Incense Stalls (Mysuru)",
+            "type": "Historic Bazaar",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Devaraja%20Market%20Incense%20Stalls%20Mysuru%20Karnataka%20India"
+          }
+        ],
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/99/Shanipaar_Agarbatti_stand.jpg",
+        "imageAlt": "Mysore Sandalwood Agarbatti — Karnataka"
+      },
+      {
+        "name": "Melukote Handspun Khadi Cotton",
+        "originCity": "Melukote",
+        "category": "Textiles",
+        "giTagged": false,
+        "popularOnline": false,
+        "priceRange": "₹280 – ₹850 / meter",
+        "bestSeason": "Year-round",
+        "trails": [
+          "small-town-gems",
+          "travel-gifts"
+        ],
+        "description": "Cool, breathable hand-spun and hand-loomed organic cotton yardage produced by historic rural khadi cooperatives outside Mysuru.",
+        "buyingTip": "Look for subtle slub variation in the yarn — proof of authentic charkha hand-spinning ideal for custom tailoring.",
+        "places": [
+          {
+            "name": "Melukote Khadi Village Cooperative",
+            "type": "Khadi Cooperative",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Khadi%20Cooperative%20Melukote%20Mandya%20Karnataka%20India"
+          }
+        ],
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Blue_khadi_kurta.jpg",
+        "imageAlt": "Melukote Handspun Khadi Cotton — Karnataka"
       }
     ]
   },
@@ -10319,6 +10659,32 @@
         ],
         "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Orient_sweets_%28special_halva%29_Samarkand%2C_Siyab.jpg/960px-Orient_sweets_%28special_halva%29_Samarkand%2C_Siyab.jpg",
         "imageAlt": "Tirunelveli Wheat Ghee Halwa — Tamil Nadu"
+      },
+      {
+        "name": "Thanjavur Gold-Leaf Paintings",
+        "originCity": "Thanjavur",
+        "category": "Handicrafts",
+        "giTagged": true,
+        "popularOnline": true,
+        "onlineQuery": "Thanjavur GI gold leaf painting frame",
+        "exportHighlight": "Collector Art Export — Global",
+        "priceRange": "₹2,200 – ₹45,000",
+        "bestSeason": "Year-round",
+        "trails": [
+          "global-exports",
+          "metal-stone"
+        ],
+        "description": "GI-tagged relief devotional panel paintings layered in chalk-paste gesso, inlaid glass stones, and genuine 22k gold foil.",
+        "buyingTip": "Check subtle warm gold luster (not mirror-bright plastic foil) and solid jackfruit-wood backing panels.",
+        "places": [
+          {
+            "name": "Poompuhar Art Gallery (Thanjavur)",
+            "type": "State Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Poompuhar%20Art%20Gallery%20Thanjavur%20Tamil%20Nadu%20India"
+          }
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Thanjavur_art_from_south_India.jpg/960px-Thanjavur_art_from_south_India.jpg",
+        "imageAlt": "Thanjavur Gold-Leaf Paintings — Tamil Nadu"
       }
     ]
   },
@@ -11058,6 +11424,59 @@
         ],
         "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Matta_Rice.jpg/960px-Matta_Rice.jpg",
         "imageAlt": "Palakkad Matta Red Rice — Kerala"
+      },
+      {
+        "name": "Kerala Kathakali Wooden Masks",
+        "originCity": "Kochi",
+        "category": "Handicrafts",
+        "giTagged": false,
+        "popularOnline": true,
+        "onlineQuery": "Kerala Kathakali painted wooden wall mask",
+        "exportHighlight": "",
+        "priceRange": "₹450 – ₹4,200",
+        "bestSeason": "Year-round",
+        "trails": [
+          "travel-gifts",
+          "amazon-bestsellers"
+        ],
+        "description": "Hand-carved and vividly painted Kathakali dance masks sculpted from lightweight kumizhu or jackfruit wood with golden crowns.",
+        "buyingTip": "Choose carved wood masks over hollow plaster molds — authentic wood versions feel crisp and travel safely wrapped in scarves.",
+        "places": [
+          {
+            "name": "Kairali Handicrafts Emporium (Kochi)",
+            "type": "State Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kairali%20Handicrafts%20Emporium%20MG%20Road%20Kochi%20Kerala%20India"
+          }
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Kathakali_-Play_with_Kaurava.jpg/960px-Kathakali_-Play_with_Kaurava.jpg",
+        "imageAlt": "Kerala Kathakali Wooden Masks — Kerala"
+      },
+      {
+        "name": "Munnar Highland Orthodox Tea",
+        "originCity": "Munnar",
+        "category": "Tea",
+        "giTagged": false,
+        "popularOnline": true,
+        "onlineQuery": "Munnar high altitude orthodox black tea",
+        "exportHighlight": "Tea Export — UK, EU & Russia",
+        "priceRange": "₹280 – ₹850 / 250g",
+        "bestSeason": "Nov – Feb (Peak Flush)",
+        "trails": [
+          "spice-tea",
+          "travel-gifts",
+          "amazon-bestsellers"
+        ],
+        "description": "Bright, brisk whole-leaf orthodox black and green teas harvested across misty high-elevation Western Ghats estates around Munnar.",
+        "buyingTip": "Tour the KDHP factory shop in Munnar for fresh sealed loose-leaf orthodox grades rather than dusty tourist bags.",
+        "places": [
+          {
+            "name": "KDHP Tea Museum Store (Munnar)",
+            "type": "Estate Factory Shop",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=KDHP%20Tea%20Museum%20Munnar%20Kerala%20India"
+          }
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Tea_Estate_Munnar.jpg/960px-Tea_Estate_Munnar.jpg",
+        "imageAlt": "Munnar Highland Orthodox Tea — Kerala"
       }
     ]
   },
@@ -12781,6 +13200,32 @@
           }
         ],
         "originCity": "Kohima"
+      },
+      {
+        "name": "Naga Tribal Woven Sling Bags",
+        "originCity": "Kohima",
+        "category": "Textiles",
+        "giTagged": false,
+        "popularOnline": true,
+        "onlineQuery": "Naga handloom woven tribal sling bag",
+        "exportHighlight": "",
+        "priceRange": "₹350 – ₹1,450",
+        "bestSeason": "Year-round",
+        "trails": [
+          "small-town-gems",
+          "travel-gifts"
+        ],
+        "description": "Sturdy striped cotton cross-body shoulder bags woven on portable backstrap looms and carried daily across Nagaland and the Northeast.",
+        "buyingTip": "Check thick double-braided cotton straps and tightly woven geometric panel bands.",
+        "places": [
+          {
+            "name": "Naga Heritage Emporium (Kohima)",
+            "type": "State Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nagaland%20Handloom%20Handicrafts%20Emporium%20Kohima%20India"
+          }
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Naga_shawl_6.jpg/960px-Naga_shawl_6.jpg",
+        "imageAlt": "Naga Tribal Woven Sling Bags — Nagaland"
       }
     ]
   },

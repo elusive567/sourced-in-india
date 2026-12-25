@@ -2,7 +2,7 @@
 
 An interactive, client-side **36-state & UT regional craft, GI, produce, and global export atlas** for India built with **plain HTML, CSS, and vanilla JavaScript** — zero external frameworks, build steps, or backend services.
 
-Explore **all 28 Indian states and 8 union territories** on a real interactive SVG map of India, dive into **410 individual specialties** (**239 GI-tagged** and **171 non-GI regional icons**) across **9 clean single-word categories** (`Textiles`, `Handicrafts`, `Spices`, `Food`, `Tea`, `Coffee`, `Jewelry`, `Beauty`, `Wellness`), complete with **town/village origin labels (`originCity`)**, **960px Wikimedia Commons photography**, click-to-zoom lightbox, harvest seasons, global export dossiers, curated Craft Trails including **Small-Town Gems** & **Online & Amazon Picks**, **Budget & Sort controls**, **Shareable URL deep links**, an essential **Buyer's Field Guide**, and a persistent shopping checklist with **Trip Budget Estimator**.
+Explore **all 28 Indian states and 8 union territories** on a real interactive SVG map of India, dive into **427 individual specialties** (**244 GI-tagged** and **183 non-GI regional icons**) across **9 clean single-word categories** (`Textiles`, `Handicrafts`, `Spices`, `Food`, `Tea`, `Coffee`, `Jewelry`, `Beauty`, `Wellness`), complete with **town/village origin labels (`originCity`)**, **960px Wikimedia Commons photography**, click-to-zoom lightbox, harvest seasons, global export dossiers, curated Craft Trails including **Small-Town Gems** & **Online & Amazon Picks**, **Budget & Sort controls**, **Shareable URL deep links**, an essential **Buyer's Field Guide**, and a persistent shopping checklist with **Trip Budget Estimator**.
 
 ## Features
 
@@ -10,7 +10,7 @@ Explore **all 28 Indian states and 8 union territories** on a real interactive S
 - **3-Way Explorer Switcher** — Switch seamlessly between **India Map**, a stylized 9×9 **Tile Map** (36 tiles), and an alphabetical **State List** displaying each state's top export and GI count.
 - **Visual-First 2-Column Gallery & Click-to-Zoom Lightbox** — Every specialty card represents one distinct item with a crisp **`960px` Wikimedia Commons** hero photo (`imageUrl` / `imageAlt`), overlay `Category`/`GI`/`+ List` controls, `originCity` town label, 2-line description, collapsible **`Buying tip ▾`**, and a compact **`Shop:`** pill strip (`Google Maps` + `Amazon ↗`).
 - **Budget Filter, Sort & Shareable URL Deep Links** — Filter any state by price (`All Budgets`, `Under ₹500`, `Under ₹2,000`, `₹5,000+`), sort by `Featured`, `GI-Tagged First`, `Price: Low → High`, or `Price: High → Low`, and share exact views via URL query params (`?state=tamil-nadu&cat=Handicrafts&q=...`) with one click on **`Share`**.
-- **Buyer's Field Guide Modal** — One click from the header opens four practical tabs: **Authenticity Tests**, **Seals & Emporiums** (15 clickable state emporiums), **Harvest Calendar** (seasonal produce & craft-fair jump pills), and **Customs & Packing**.
+- **Buyer's Field Guide Modal** — One click from the header opens four practical tabs: **Authenticity Tests** (incl. bazaar haggling & commission-trap tips), **Seals & Emporiums** (15 clickable state emporiums), **Harvest Calendar** (seasonal produce & craft-fair jump pills), and **Customs & Packing**.
 - **Live Search & Smart Suggestions Dropdown** — Focus the search bar for curated GI, regional, produce, and export suggestions, or type for live grouped results across **States & UTs**, **Specialties**, **Small Towns/Origin Cities**, and **Produces & Global Exports**.
 - **Curated Craft & Export Trails** — Filter India along eight thematic journeys: *Silk Route*, *Spice & Tea Trail*, *Global Export Icons*, *Block Prints & Dyes*, *Metal, Stone & Clay*, *Travel Gifts (< ₹1,500)*, *Online & Amazon Picks*, and *Small-Town Gems*.
 - **Collapsible Produces & Exports Dossier** — Starts collapsed so specialty cards appear above the fold; expands to show clickable **What It Produces** tags, **Key Global Exports**, and **Famous Craft & Trade Hubs**.
@@ -26,7 +26,7 @@ sourced-in-india/
 ├── styles.css            # Dark obsidian & saffron editorial design system & gallery layouts
 ├── app.js                # Vanilla JS atlas logic, SVG map, Buyer's Guide, budget, sort & URL sync
 ├── data/
-│   ├── specialties.json  # All 36 states & UTs, produces, exports & 410 specialties w/ originCity
+│   ├── specialties.json  # All 36 states & UTs, produces, exports & 427 specialties w/ originCity
 │   └── india-map.json    # Compact SVG boundary paths & UT callout anchors (36 territories)
 ├── .gitlab-ci.yml        # GitLab Pages static deployment pipeline
 └── README.md             # Setup & data contribution guide
