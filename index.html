@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sourced in India — Regional Shopping &amp; Craft Atlas</title>
-  <meta name="description" content="Explore India's regional specialties, GI-tagged textiles, handicrafts, spices, teas, jewelry, and authentic markets across 33 states and union territories.">
+  <title>Sourced in India — Interactive GI, Craft &amp; Export Atlas</title>
+  <meta name="description" content="Explore all 28 Indian states and 8 union territories on an interactive map of India — GI-tagged and regional specialties, what each state produces and exports, craft trails, and Google Maps shopping links.">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23FBF7F0' stroke='%23C25232' stroke-width='2'/%3E%3Cpath d='M16 6L26 16L16 26L6 16Z' fill='%23C25232'/%3E%3Ccircle cx='16' cy='16' r='3.5' fill='%23FBF7F0'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -27,12 +27,19 @@
         </span>
         <div>
           <h1 class="brand-title">Sourced in India</h1>
-          <p class="brand-subtitle">A Regional Atlas of Artisans, Markets &amp; GI Heritage</p>
+          <p class="brand-subtitle">Interactive Atlas of GI Crafts, Regional Specialties, Produces &amp; Exports</p>
         </div>
       </div>
 
       <div class="header-actions">
-        <p class="catalog-stats" id="catalogStats">Loading regional atlas…</p>
+        <p class="catalog-stats" id="catalogStats">Loading 36-state atlas…</p>
+        <span class="explored-badge" id="exploredBadge" title="Unique states &amp; UTs explored in this browser">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"/>
+            <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/>
+          </svg>
+          <span id="exploredBadgeText">Explored 1 / 36</span>
+        </span>
         <button type="button" class="btn-shopping-list" id="openDrawerBtn" aria-haspopup="dialog" aria-controls="shoppingDrawer" aria-expanded="false">
           <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/>
@@ -47,9 +54,9 @@
   </header>
 
   <main class="container main-content">
-    <section class="controls-bar" aria-label="Search and filter specialties">
+    <section class="controls-bar" aria-label="Search, suggestions, and filters">
       <div class="search-row">
-        <div class="search-field">
+        <div class="search-field" id="searchFieldWrapper">
           <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="11" cy="11" r="8"/>
             <path d="m21 21-4.3-4.3"/>
@@ -58,9 +65,12 @@
             type="search"
             id="searchInput"
             class="search-input"
-            placeholder="Search states, crafts, spices, silk, or markets (e.g. silk, Jaipur, saffron)…"
+            placeholder="Search states, GI crafts, spices, exports, or markets (e.g. diamonds, coffee, silk)…"
             autocomplete="off"
-            aria-label="Search states, specialties, descriptions, or markets"
+            aria-label="Search states, specialties, produces, exports, or markets"
+            aria-autocomplete="list"
+            aria-controls="searchSuggestions"
+            aria-expanded="false"
           >
           <button type="button" class="search-clear" id="clearSearchBtn" hidden aria-label="Clear search">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -68,11 +78,13 @@
               <path d="m6 6 12 12"/>
             </svg>
           </button>
+
+          <div class="search-suggestions" id="searchSuggestions" role="listbox" aria-label="Search suggestions" hidden></div>
         </div>
 
         <div class="filter-status-group">
           <span class="filter-summary" id="filterSummary" aria-live="polite"></span>
-          <button type="button" class="btn-link-reset" id="resetFiltersBtn" hidden>Reset filters</button>
+          <button type="button" class="btn-link-reset" id="resetFiltersBtn" hidden>Reset all</button>
         </div>
       </div>
 
@@ -92,51 +104,83 @@
           <span>GI-Tagged Only</span>
         </button>
       </div>
+
+      <div class="filter-row filter-row--trails">
+        <span class="filter-label">Craft Trails</span>
+        <div class="chip-group" id="trailsBar" role="group" aria-label="Curated craft and export trails"></div>
+      </div>
     </section>
+
+    <div class="trail-banner" id="trailBanner" hidden>
+      <div class="trail-banner-text">
+        <span class="trail-banner-kicker">Active Trail</span>
+        <strong id="trailBannerTitle"></strong>
+        <span id="trailBannerDesc"></span>
+      </div>
+      <button type="button" class="btn-link-reset" id="clearTrailBtn">Clear trail</button>
+    </div>
 
     <div class="error-banner" id="loadError" role="alert" hidden></div>
 
     <div class="workspace" id="workspace">
-      <section class="explorer-panel" aria-label="Browse Indian states and union territories">
+      <section class="explorer-panel" aria-label="Explore Indian states and union territories">
         <div class="explorer-header">
           <div>
-            <h2 class="section-heading">Explore by State</h2>
-            <p class="section-subnote" id="explorerHint">Select any tile on the stylized map to inspect its craft heritage</p>
+            <h2 class="section-heading">Atlas of India</h2>
+            <p class="section-subnote" id="explorerHint">Hover or click any state or UT callout to inspect crafts &amp; exports</p>
           </div>
 
-          <div class="view-toggle" role="group" aria-label="Switch between map and list views">
-            <button type="button" class="toggle-btn is-active" id="viewMapBtn" aria-pressed="true">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <rect x="3" y="3" width="7" height="7" rx="1"/>
-                <rect x="14" y="3" width="7" height="7" rx="1"/>
-                <rect x="3" y="14" width="7" height="7" rx="1"/>
-                <rect x="14" y="14" width="7" height="7" rx="1"/>
-              </svg>
-              <span>Map</span>
-            </button>
-            <button type="button" class="toggle-btn" id="viewListBtn" aria-pressed="false">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <line x1="8" y1="6" x2="21" y2="6"/>
-                <line x1="8" y1="12" x2="21" y2="12"/>
-                <line x1="8" y1="18" x2="21" y2="18"/>
-                <circle cx="4" cy="6" r="1"/>
-                <circle cx="4" cy="12" r="1"/>
-                <circle cx="4" cy="18" r="1"/>
-              </svg>
-              <span>State List</span>
-            </button>
+          <button type="button" class="btn-surprise" id="surpriseBtn" title="Jump to a random unexplored state or union territory">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="16 3 21 3 21 8"/>
+              <line x1="4" y1="20" x2="21" y2="3"/>
+              <polyline points="21 16 21 21 16 21"/>
+              <line x1="15" y1="15" x2="21" y2="21"/>
+              <line x1="4" y1="4" x2="9" y2="9"/>
+            </svg>
+            <span>Surprise Me</span>
+          </button>
+        </div>
+
+        <div class="explorer-toolbar">
+          <div class="view-toggle" role="group" aria-label="Switch map view">
+            <button type="button" class="toggle-btn is-active" id="viewGeoBtn" aria-pressed="true">India Map</button>
+            <button type="button" class="toggle-btn" id="viewTileBtn" aria-pressed="false">Tile Map</button>
+            <button type="button" class="toggle-btn" id="viewListBtn" aria-pressed="false">State List</button>
+          </div>
+
+          <div class="lens-toggle" id="lensToggle" role="group" aria-label="Map color lens">
+            <button type="button" class="lens-btn is-active" data-lens="region" aria-pressed="true">Region</button>
+            <button type="button" class="lens-btn" data-lens="gi-density" aria-pressed="false">GI Density</button>
           </div>
         </div>
 
-        <div id="mapView" class="map-view">
-          <div class="tile-map-frame">
-            <div class="tile-map" id="tileMap" role="grid" aria-label="Stylized 9 by 9 map of Indian states and union territories"></div>
+        <div id="geoMapView" class="geo-map-view">
+          <div class="geo-map-frame" id="geoMapFrame">
+            <div class="map-zoom-controls" aria-label="Map zoom controls">
+              <button type="button" class="zoom-btn" id="zoomInBtn" aria-label="Zoom in" title="Zoom in">+</button>
+              <button type="button" class="zoom-btn" id="zoomOutBtn" aria-label="Zoom out" title="Zoom out">&minus;</button>
+              <button type="button" class="zoom-btn zoom-btn--reset" id="zoomResetBtn" aria-label="Reset map zoom" title="Reset zoom">1&times;</button>
+            </div>
+
+            <svg id="indiaSvgMap" class="india-svg-map" viewBox="0 0 600 680" role="img" aria-label="Interactive map of all 28 Indian states and 8 union territories"></svg>
+
+            <div class="map-tooltip" id="mapTooltip" role="tooltip" hidden></div>
           </div>
-          <div class="map-legend" id="mapLegend" aria-label="Region color key"></div>
+
+          <div class="map-legend" id="geoLegend" aria-label="Map color legend"></div>
+          <p class="map-attribution">Boundary outlines adapted from DataMeet / covid19india (MIT). Small UTs have clickable margin callouts.</p>
+        </div>
+
+        <div id="tileMapView" class="map-view" hidden>
+          <div class="tile-map-frame">
+            <div class="tile-map" id="tileMap" role="grid" aria-label="Stylized 9 by 9 map of all 36 Indian states and union territories"></div>
+          </div>
+          <div class="map-legend" id="tileLegend" aria-label="Region color key"></div>
         </div>
 
         <div id="listView" class="list-view" hidden>
-          <ul class="state-list" id="stateList" aria-label="Alphabetical list of states and union territories"></ul>
+          <ul class="state-list" id="stateList" aria-label="Alphabetical list of all 36 states and union territories"></ul>
         </div>
       </section>
 
@@ -153,10 +197,10 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <p class="footer-note">
-        <strong>Sourced in India</strong> &mdash; An independent editorial guide celebrating India's Geographical Indication (GI) traditions, weavers' cooperatives, and historic bazaars. Always confirm hours and authenticity tags locally.
+        <strong>Sourced in India</strong> &mdash; An independent editorial atlas celebrating India's Geographical Indication (GI) heritage, non-GI regional specialties, trade exports, cooperatives, and historic bazaars across all 28 states &amp; 8 union territories.
       </p>
       <p class="footer-meta">
-        Zero-framework static web app &middot; Data curated in <code>data/specialties.json</code>
+        Zero-framework static web app &middot; Data in <code>data/specialties.json</code> &amp; <code>data/india-map.json</code>
       </p>
     </div>
   </footer>

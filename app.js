@@ -2,7 +2,9 @@
   'use strict';
 
   const STORAGE_KEY = 'sourcedInIndiaList';
+  const EXPLORED_KEY = 'sourcedInIndiaExplored';
   const DATA_URL = './data/specialties.json';
+  const MAP_URL = './data/india-map.json';
 
   const REGIONS = ['North', 'West', 'Central', 'East', 'South', 'Northeast'];
   const CATEGORIES = [
@@ -14,28 +16,102 @@
     'Beauty & Wellness',
   ];
 
+  const TRAILS = [
+    {
+      id: 'silk-route',
+      label: 'Silk Route',
+      desc: 'Handloom mulberry, tussar, muga, eri & double-ikat silk traditions across India.',
+    },
+    {
+      id: 'spice-tea',
+      label: 'Spice & Tea Trail',
+      desc: 'Single-estate teas, Arabica coffees, heirloom chilies, saffron, cardamom & pepper.',
+    },
+    {
+      id: 'global-exports',
+      label: 'Global Export Icons',
+      desc: 'Craft, agricultural & artisanal treasures shipped from India to global markets.',
+    },
+    {
+      id: 'block-dye',
+      label: 'Block Prints & Dyes',
+      desc: 'Natural indigo, madder, resist-dyed ikats, batik, Kalamkari & hand-carved blocks.',
+    },
+    {
+      id: 'metal-stone',
+      label: 'Metal, Stone & Clay',
+      desc: 'Lost-wax bronzes, filigree, brassware, Bidri, marble inlay & studio ceramics.',
+    },
+    {
+      id: 'travel-gifts',
+      label: 'Travel Gifts (< ₹1,500)',
+      desc: 'Packable, authentic artisan keepsakes and pantry favorites for your suitcase.',
+    },
+  ];
+
   const REGION_META = {
-    North: { className: 'region-north', dotColor: '#3B526B' },
-    West: { className: 'region-west', dotColor: '#C25232' },
-    Central: { className: 'region-central', dotColor: '#A66B1B' },
-    East: { className: 'region-east', dotColor: '#944051' },
-    South: { className: 'region-south', dotColor: '#316450' },
-    Northeast: { className: 'region-northeast', dotColor: '#26646C' },
+    North: { className: 'region-north', dotColor: '#3B526B', fill: '#DCE5EE' },
+    West: { className: 'region-west', dotColor: '#C25232', fill: '#F4DDD4' },
+    Central: { className: 'region-central', dotColor: '#A66B1B', fill: '#F4E7CC' },
+    East: { className: 'region-east', dotColor: '#944051', fill: '#F0DCE0' },
+    South: { className: 'region-south', dotColor: '#316450', fill: '#D8E9E1' },
+    Northeast: { className: 'region-northeast', dotColor: '#26646C', fill: '#D5E8EA' },
   };
+
+  const CHORO_COLORS = ['#F3EAD8', '#F2D3BC', '#E5A684', '#CE6E49', '#9E3419'];
+
+  const POPULAR_SPECIALTIES = [
+    'Pashmina',
+    'Saffron',
+    'Banarasi Silk',
+    'Blue Pottery',
+    'Ajrakh',
+    'Darjeeling Tea',
+    'Muga Silk',
+    'Lakadong Turmeric',
+    'Kanchipuram',
+    'Tellicherry Black Pepper',
+    'Chak-Hao',
+    'Bidriware',
+  ];
+
+  const POPULAR_EXPORTS = [
+    'Diamonds',
+    'Coffee',
+    'Tea',
+    'Basmati Rice',
+    'Seafood',
+    'Spices',
+    'Leather',
+    'Silk',
+    'Sandalwood',
+    'Pharmaceuticals',
+    'Carpets',
+    'Turmeric',
+  ];
 
   const state = {
     statesData: [],
+    mapData: null,
     selectedStateId: 'rajasthan',
-    viewMode: 'map',
+    viewMode: 'geo', // 'geo' | 'tile' | 'list'
+    mapLens: 'region', // 'region' | 'gi-density'
+    stateTab: 'all', // 'all' | 'gi' | 'non-gi' | 'export'
+    zoomLevel: 1,
     filters: {
       query: '',
       region: 'All',
       category: 'All',
       giOnly: false,
+      trail: null,
     },
     showAllInSelectedState: false,
     shoppingList: [],
+    exploredIds: new Set(['rajasthan']),
     drawerOpen: false,
+    suggestionsOpen: false,
+    suggestionIndex: -1,
+    suggestionActions: [],
     toastTimer: null,
     copyTimer: null,
     lastFocusedElement: null,
@@ -43,23 +119,42 @@
 
   const el = {
     catalogStats: document.getElementById('catalogStats'),
+    exploredBadgeText: document.getElementById('exploredBadgeText'),
     openDrawerBtn: document.getElementById('openDrawerBtn'),
     shoppingCountBadge: document.getElementById('shoppingCountBadge'),
+    searchFieldWrapper: document.getElementById('searchFieldWrapper'),
     searchInput: document.getElementById('searchInput'),
     clearSearchBtn: document.getElementById('clearSearchBtn'),
+    searchSuggestions: document.getElementById('searchSuggestions'),
     filterSummary: document.getElementById('filterSummary'),
     resetFiltersBtn: document.getElementById('resetFiltersBtn'),
     regionFilters: document.getElementById('regionFilters'),
     categoryFilters: document.getElementById('categoryFilters'),
     giOnlyToggle: document.getElementById('giOnlyToggle'),
+    trailsBar: document.getElementById('trailsBar'),
+    trailBanner: document.getElementById('trailBanner'),
+    trailBannerTitle: document.getElementById('trailBannerTitle'),
+    trailBannerDesc: document.getElementById('trailBannerDesc'),
+    clearTrailBtn: document.getElementById('clearTrailBtn'),
     loadError: document.getElementById('loadError'),
     workspace: document.getElementById('workspace'),
     explorerHint: document.getElementById('explorerHint'),
-    viewMapBtn: document.getElementById('viewMapBtn'),
+    surpriseBtn: document.getElementById('surpriseBtn'),
+    viewGeoBtn: document.getElementById('viewGeoBtn'),
+    viewTileBtn: document.getElementById('viewTileBtn'),
     viewListBtn: document.getElementById('viewListBtn'),
-    mapView: document.getElementById('mapView'),
+    lensToggle: document.getElementById('lensToggle'),
+    geoMapView: document.getElementById('geoMapView'),
+    geoMapFrame: document.getElementById('geoMapFrame'),
+    indiaSvgMap: document.getElementById('indiaSvgMap'),
+    mapTooltip: document.getElementById('mapTooltip'),
+    geoLegend: document.getElementById('geoLegend'),
+    zoomInBtn: document.getElementById('zoomInBtn'),
+    zoomOutBtn: document.getElementById('zoomOutBtn'),
+    zoomResetBtn: document.getElementById('zoomResetBtn'),
+    tileMapView: document.getElementById('tileMapView'),
     tileMap: document.getElementById('tileMap'),
-    mapLegend: document.getElementById('mapLegend'),
+    tileLegend: document.getElementById('tileLegend'),
     listView: document.getElementById('listView'),
     stateList: document.getElementById('stateList'),
     detailPanel: document.getElementById('detailPanel'),
@@ -100,12 +195,25 @@
     return REGION_META[region]?.dotColor || '#3B526B';
   }
 
+  function getGiCount(stateObj) {
+    return stateObj.specialties.filter((s) => s.giTagged).length;
+  }
+
+  function getChoroColor(giCount) {
+    if (giCount <= 0) return CHORO_COLORS[0];
+    if (giCount === 1) return CHORO_COLORS[1];
+    if (giCount === 2) return CHORO_COLORS[2];
+    if (giCount <= 4) return CHORO_COLORS[3];
+    return CHORO_COLORS[4];
+  }
+
   function hasActiveFilters() {
     return (
       state.filters.query.trim() !== '' ||
       state.filters.region !== 'All' ||
       state.filters.category !== 'All' ||
-      state.filters.giOnly
+      state.filters.giOnly ||
+      Boolean(state.filters.trail)
     );
   }
 
@@ -113,7 +221,8 @@
     return (
       state.filters.query.trim() !== '' ||
       state.filters.category !== 'All' ||
-      state.filters.giOnly
+      state.filters.giOnly ||
+      Boolean(state.filters.trail)
     );
   }
 
@@ -144,6 +253,34 @@
     }
   }
 
+  function loadExplored() {
+    try {
+      const raw = window.localStorage.getItem(EXPLORED_KEY);
+      if (!raw) return new Set(['rajasthan']);
+      const parsed = JSON.parse(raw);
+      if (!Array.isArray(parsed)) return new Set(['rajasthan']);
+      return new Set(parsed.filter((x) => typeof x === 'string'));
+    } catch {
+      return new Set(['rajasthan']);
+    }
+  }
+
+  function markExplored(stateId) {
+    if (!stateId) return;
+    if (!state.exploredIds.has(stateId)) {
+      state.exploredIds.add(stateId);
+      try {
+        window.localStorage.setItem(
+          EXPLORED_KEY,
+          JSON.stringify(Array.from(state.exploredIds))
+        );
+      } catch {
+        // Ignore storage quota errors
+      }
+    }
+    renderExploredBadge();
+  }
+
   function isSaved(itemId) {
     return state.shoppingList.some((item) => item.id === itemId);
   }
@@ -170,6 +307,7 @@
         name: specialty.name,
         category: specialty.category,
         giTagged: Boolean(specialty.giTagged),
+        priceRange: specialty.priceRange || '',
         samplePlace,
         checked: false,
       });
@@ -178,7 +316,8 @@
     }
 
     renderShoppingBadge();
-    renderMap();
+    renderGeoMap();
+    renderTileMap();
     renderDetailPanel();
     renderDrawer();
   }
@@ -198,7 +337,8 @@
     const removed = state.shoppingList.splice(idx, 1)[0];
     saveShoppingList();
     renderShoppingBadge();
-    renderMap();
+    renderGeoMap();
+    renderTileMap();
     renderDetailPanel();
     renderDrawer();
     showToast(`Removed "${removed.name}"`);
@@ -211,7 +351,8 @@
     if (removedCount === 0) return;
     saveShoppingList();
     renderShoppingBadge();
-    renderMap();
+    renderGeoMap();
+    renderTileMap();
     renderDetailPanel();
     renderDrawer();
     showToast(`Cleared ${removedCount} checked ${removedCount === 1 ? 'item' : 'items'}`);
@@ -222,7 +363,8 @@
     state.shoppingList = [];
     saveShoppingList();
     renderShoppingBadge();
-    renderMap();
+    renderGeoMap();
+    renderTileMap();
     renderDetailPanel();
     renderDrawer();
     showToast('Shopping list cleared');
@@ -230,12 +372,25 @@
 
   function stateMatchesMetadata(stateObj, queryLower) {
     if (!queryLower) return false;
-    return (
-      stateObj.name.toLowerCase().includes(queryLower) ||
-      (stateObj.code || '').toLowerCase().includes(queryLower) ||
-      stateObj.region.toLowerCase().includes(queryLower) ||
-      (stateObj.tagline || '').toLowerCase().includes(queryLower)
-    );
+    const exportsText = (stateObj.exports || [])
+      .map((e) => `${e.item} ${e.markets} ${e.note}`)
+      .join(' ');
+    const producesText = (stateObj.produces || []).join(' ');
+    const hubsText = (stateObj.craftHubs || []).join(' ');
+    const haystack = [
+      stateObj.name,
+      stateObj.code,
+      stateObj.capital,
+      stateObj.type,
+      stateObj.region,
+      stateObj.tagline,
+      producesText,
+      exportsText,
+      hubsText,
+    ]
+      .join(' ')
+      .toLowerCase();
+    return haystack.includes(queryLower);
   }
 
   function specialtyMatchesFilters(specialty, queryLower, skipQuery = false) {
@@ -243,6 +398,9 @@
       return false;
     }
     if (state.filters.giOnly && !specialty.giTagged) {
+      return false;
+    }
+    if (state.filters.trail && !(specialty.trails || []).includes(state.filters.trail)) {
       return false;
     }
     if (!queryLower || skipQuery) {
@@ -256,6 +414,7 @@
       specialty.category,
       specialty.description,
       specialty.buyingTip,
+      specialty.exportHighlight || '',
       placeText,
     ]
       .join(' ')
@@ -294,44 +453,126 @@
     return { matchMap, matchingStates, totalMatchingSpecialties };
   }
 
-  function selectState(stateId, { scrollToDetail = false } = {}) {
-    if (!state.statesData.some((s) => s.id === stateId)) return;
+  function applySearchQuery(query) {
+    state.filters.query = query;
+    el.searchInput.value = query;
+    state.showAllInSelectedState = false;
+    state.stateTab = 'all';
+    closeSuggestions();
+    renderAll({ autoSelectMatch: true });
+  }
+
+  function selectState(stateId, { scrollToDetail = false, resetTab = true } = {}) {
+    const target = state.statesData.find((s) => s.id === stateId);
+    if (!target) return;
     state.selectedStateId = stateId;
     state.showAllInSelectedState = false;
-    renderMap();
-    renderStateList();
-    renderDetailPanel();
+    if (resetTab) state.stateTab = 'all';
+    markExplored(stateId);
+    renderAll();
 
-    if (scrollToDetail && window.innerWidth < 960) {
+    if (scrollToDetail && window.innerWidth < 1024) {
       el.detailPanel.scrollIntoView({ behavior: 'smooth', block: 'start' });
     }
   }
 
-  function setViewMode(mode) {
-    state.viewMode = mode === 'list' ? 'list' : 'map';
-    const isMap = state.viewMode === 'map';
-    el.viewMapBtn.classList.toggle('is-active', isMap);
-    el.viewMapBtn.setAttribute('aria-pressed', String(isMap));
-    el.viewListBtn.classList.toggle('is-active', !isMap);
-    el.viewListBtn.setAttribute('aria-pressed', String(!isMap));
-    el.mapView.hidden = !isMap;
-    el.listView.hidden = isMap;
-    el.explorerHint.textContent = isMap
-      ? 'Select any tile on the stylized map to inspect its craft heritage'
-      : 'Browse states alphabetically and pick one to explore';
+  function surpriseMe() {
+    if (state.statesData.length === 0) return;
+    const unexplored = state.statesData.filter((s) => !state.exploredIds.has(s.id));
+    const pool =
+      unexplored.length > 0
+        ? unexplored
+        : state.statesData.filter((s) => s.id !== state.selectedStateId);
+    const pick = pool[Math.floor(Math.random() * pool.length)];
+    if (!pick) return;
+
+    // Reset filters if the random state is currently hidden
+    const results = computeFilteredResults();
+    if (!results.matchMap.get(pick.id)?.matched && hasActiveFilters()) {
+      resetFilters({ keepSelected: true });
+    }
+
+    selectState(pick.id, { scrollToDetail: true });
+    showToast(`Exploring ${pick.name} — ${pick.tagline}`);
   }
 
-  function resetFilters() {
+  function setViewMode(mode) {
+    state.viewMode = mode;
+    const isGeo = mode === 'geo';
+    const isTile = mode === 'tile';
+    const isList = mode === 'list';
+
+    el.viewGeoBtn.classList.toggle('is-active', isGeo);
+    el.viewGeoBtn.setAttribute('aria-pressed', String(isGeo));
+    el.viewTileBtn.classList.toggle('is-active', isTile);
+    el.viewTileBtn.setAttribute('aria-pressed', String(isTile));
+    el.viewListBtn.classList.toggle('is-active', isList);
+    el.viewListBtn.setAttribute('aria-pressed', String(isList));
+
+    el.geoMapView.hidden = !isGeo;
+    el.tileMapView.hidden = !isTile;
+    el.listView.hidden = !isList;
+    el.lensToggle.hidden = !isGeo;
+
+    el.explorerHint.textContent = isGeo
+      ? 'Hover or click any state or UT callout to inspect crafts & exports'
+      : isTile
+        ? 'Stylized 9×9 cartogram covering all 36 states & union territories'
+        : 'Browse all 36 states & UTs alphabetically with top exports';
+  }
+
+  function setMapLens(lens) {
+    state.mapLens = lens === 'gi-density' ? 'gi-density' : 'region';
+    el.lensToggle.querySelectorAll('button[data-lens]').forEach((btn) => {
+      const active = btn.dataset.lens === state.mapLens;
+      btn.classList.toggle('is-active', active);
+      btn.setAttribute('aria-pressed', String(active));
+    });
+    renderGeoMap();
+    renderGeoLegend();
+  }
+
+  function applyZoom() {
+    const baseW = 600;
+    const baseH = 680;
+    const w = baseW / state.zoomLevel;
+    const h = baseH / state.zoomLevel;
+
+    let cx = baseW / 2;
+    let cy = baseH / 2;
+    if (state.zoomLevel > 1 && state.mapData?.states[state.selectedStateId]) {
+      const info = state.mapData.states[state.selectedStateId];
+      cx = info.small && info.calloutX ? info.calloutX : info.labelX;
+      cy = info.small && info.calloutY ? info.calloutY : info.labelY;
+    }
+
+    let x = cx - w / 2;
+    let y = cy - h / 2;
+    x = Math.max(0, Math.min(baseW - w, x));
+    y = Math.max(0, Math.min(baseH - h, y));
+
+    el.indiaSvgMap.setAttribute(
+      'viewBox',
+      `${x.toFixed(1)} ${y.toFixed(1)} ${w.toFixed(1)} ${h.toFixed(1)}`
+    );
+  }
+
+  function resetFilters({ keepSelected = false } = {}) {
     state.filters = {
       query: '',
       region: 'All',
       category: 'All',
       giOnly: false,
+      trail: null,
     };
     state.showAllInSelectedState = false;
+    state.stateTab = 'all';
     el.searchInput.value = '';
     el.clearSearchBtn.hidden = true;
-    renderAll();
+    closeSuggestions();
+    if (!keepSelected) {
+      renderAll();
+    }
   }
 
   function renderCatalogStats() {
@@ -341,7 +582,14 @@
       (acc, s) => acc + s.specialties.filter((i) => i.giTagged).length,
       0
     );
-    el.catalogStats.textContent = `${totalStates} states & UTs · ${totalItems} specialties · ${totalGi} GI-tagged`;
+    const totalNonGi = totalItems - totalGi;
+    el.catalogStats.textContent = `${totalStates} states & UTs · ${totalGi} GI + ${totalNonGi} regional`;
+  }
+
+  function renderExploredBadge() {
+    const total = state.statesData.length || 36;
+    const count = Math.min(state.exploredIds.size, total);
+    el.exploredBadgeText.textContent = `Explored ${count} / ${total}`;
   }
 
   function renderShoppingBadge() {
@@ -354,7 +602,7 @@
   }
 
   function renderFilterControls() {
-    const regionButtons = ['All', ...REGIONS]
+    el.regionFilters.innerHTML = ['All', ...REGIONS]
       .map((region) => {
         const isActive = state.filters.region === region;
         const label = region === 'All' ? 'All Regions' : region;
@@ -365,19 +613,31 @@
         return `<button type="button" class="pill${isActive ? ' is-active' : ''}" data-region="${escapeHtml(region)}" aria-pressed="${isActive}">${dot}<span>${escapeHtml(label)}</span></button>`;
       })
       .join('');
-    el.regionFilters.innerHTML = regionButtons;
 
-    const categoryButtons = ['All', ...CATEGORIES]
+    el.categoryFilters.innerHTML = ['All', ...CATEGORIES]
       .map((category) => {
         const isActive = state.filters.category === category;
         const label = category === 'All' ? 'All Categories' : category;
         return `<button type="button" class="chip${isActive ? ' is-active' : ''}" data-category="${escapeHtml(category)}" aria-pressed="${isActive}">${escapeHtml(label)}</button>`;
       })
       .join('');
-    el.categoryFilters.innerHTML = categoryButtons;
 
     el.giOnlyToggle.classList.toggle('is-active', state.filters.giOnly);
     el.giOnlyToggle.setAttribute('aria-pressed', String(state.filters.giOnly));
+
+    el.trailsBar.innerHTML = TRAILS.map((trail) => {
+      const active = state.filters.trail === trail.id;
+      return `<button type="button" class="chip chip--trail${active ? ' is-active' : ''}" data-trail="${escapeHtml(trail.id)}" aria-pressed="${active}">${escapeHtml(trail.label)}</button>`;
+    }).join('');
+
+    const activeTrail = TRAILS.find((t) => t.id === state.filters.trail);
+    if (activeTrail) {
+      el.trailBanner.hidden = false;
+      el.trailBannerTitle.textContent = activeTrail.label;
+      el.trailBannerDesc.textContent = `— ${activeTrail.desc}`;
+    } else {
+      el.trailBanner.hidden = true;
+    }
 
     el.clearSearchBtn.hidden = state.filters.query.length === 0;
     el.resetFiltersBtn.hidden = !hasActiveFilters();
@@ -388,20 +648,18 @@
     const totalItems = state.statesData.reduce((acc, s) => acc + s.specialties.length, 0);
 
     if (!hasActiveFilters()) {
-      el.filterSummary.textContent = `Showing all ${state.statesData.length} states & UTs`;
+      el.filterSummary.textContent = `Showing all ${state.statesData.length} states & UTs · ${totalItems} specialties`;
       return;
     }
-
     if (matchingStates.length === 0) {
       el.filterSummary.textContent = '0 matching states';
       return;
     }
-
     el.filterSummary.textContent = `${matchingStates.length} ${matchingStates.length === 1 ? 'state' : 'states'} · ${totalMatchingSpecialties} of ${totalItems} specialties`;
   }
 
-  function renderMapLegend() {
-    el.mapLegend.innerHTML = REGIONS.map((region) => {
+  function buildRegionLegendHtml() {
+    return REGIONS.map((region) => {
       const isActive = state.filters.region === region;
       return `<button type="button" class="legend-item ${getRegionClass(region)}${isActive ? ' is-active' : ''}" data-legend-region="${escapeHtml(region)}" title="Filter by ${escapeHtml(region)}">
         <span class="legend-swatch" aria-hidden="true"></span>
@@ -410,7 +668,115 @@
     }).join('');
   }
 
-  function renderMap(resultsOverride) {
+  function renderGeoLegend() {
+    if (state.mapLens === 'gi-density') {
+      const labels = ['0', '1', '2', '3–4', '5+'];
+      el.geoLegend.innerHTML = `<div class="choro-legend">
+        <strong>GI-Tagged Density:</strong>
+        <span class="choro-scale" aria-hidden="true">
+          ${CHORO_COLORS.map((c) => `<span class="choro-swatch" style="background-color:${c}"></span>`).join('')}
+        </span>
+        <span>${labels.join(' · ')} items per state</span>
+      </div>`;
+      return;
+    }
+    el.geoLegend.innerHTML = buildRegionLegendHtml();
+  }
+
+  function renderTileLegend() {
+    el.tileLegend.innerHTML = buildRegionLegendHtml();
+  }
+
+  function renderGeoMap(resultsOverride) {
+    if (!state.mapData) return;
+    const { matchMap } = resultsOverride || computeFilteredResults();
+    const isChoro = state.mapLens === 'gi-density';
+
+    const seaLabels = [
+      `<text x="58" y="532" class="svg-sea-label" transform="rotate(-10 58 532)">ARABIAN</text>`,
+      `<text x="70" y="549" class="svg-sea-label" transform="rotate(-10 70 549)">SEA</text>`,
+      `<text x="348" y="484" class="svg-sea-label">BAY OF</text>`,
+      `<text x="352" y="502" class="svg-sea-label">BENGAL</text>`,
+      `<text x="255" y="646" class="svg-sea-label">INDIAN OCEAN</text>`,
+    ].join('');
+
+    // Render compass rose gently in lower-right open ocean corner
+    const compass = `<g transform="translate(530, 612)" opacity="0.42" aria-hidden="true">
+      <circle cx="0" cy="0" r="14" fill="none" stroke="#1F2A37" stroke-width="0.9"/>
+      <polygon points="0,-19 3,0 0,19 -3,0" fill="#C25232"/>
+      <polygon points="-16,0 0,-2.5 16,0 0,2.5" fill="#1F2A37"/>
+      <text x="0" y="-23" text-anchor="middle" font-size="8" font-weight="700" fill="#1F2A37">N</text>
+    </g>`;
+
+    const pathsHtml = [];
+    const labelsHtml = [];
+    const calloutsHtml = [];
+    const pinsHtml = [];
+
+    for (const stateObj of state.statesData) {
+      const geo = state.mapData.states[stateObj.id];
+      if (!geo) continue;
+
+      const matchInfo = matchMap.get(stateObj.id) || { matched: false, specialties: [] };
+      const isSelected = state.selectedStateId === stateObj.id;
+      const isDimmed = hasActiveFilters() && !matchInfo.matched;
+      const giCount = getGiCount(stateObj);
+      const savedCount = getSavedCountForState(stateObj.id);
+
+      const classes = ['geo-state', getRegionClass(stateObj.region)];
+      if (isSelected) classes.push('is-selected');
+      if (isDimmed) classes.push('is-dimmed');
+
+      const fillAttr = isChoro ? ` style="fill:${getChoroColor(giCount)}"` : '';
+      const ariaLabel = `${stateObj.name} (${stateObj.type}), ${stateObj.region} India — ${stateObj.specialties.length} specialties, ${giCount} GI-tagged`;
+
+      pathsHtml.push(
+        `<path class="${classes.join(' ')}" d="${geo.d}"${fillAttr} data-state-id="${escapeHtml(stateObj.id)}" tabindex="0" role="button" aria-label="${escapeHtml(ariaLabel)}" aria-pressed="${isSelected}"></path>`
+      );
+
+      if (geo.small) {
+        const cx = geo.calloutX ?? geo.labelX;
+        const cy = geo.calloutY ?? geo.labelY;
+        const callClasses = ['geo-callout', getRegionClass(stateObj.region)];
+        if (isSelected) callClasses.push('is-selected');
+        if (isDimmed) callClasses.push('is-dimmed');
+        const cFill = isChoro && !isSelected ? ` style="fill:${getChoroColor(giCount)}"` : '';
+        const textFill = isChoro && giCount >= 3 && !isSelected ? ' style="fill:#FFFDF9"' : '';
+
+        calloutsHtml.push(
+          `<g class="${callClasses.join(' ')}" data-state-id="${escapeHtml(stateObj.id)}" tabindex="0" role="button" aria-label="${escapeHtml(ariaLabel)}" aria-pressed="${isSelected}">
+            <line class="geo-callout-line" x1="${geo.labelX}" y1="${geo.labelY}" x2="${cx}" y2="${cy}"></line>
+            <circle class="geo-callout-dot" cx="${geo.labelX}" cy="${geo.labelY}" r="2.2"></circle>
+            <rect class="geo-callout-rect" x="${cx - 13}" y="${cy - 8.5}" width="26" height="17" rx="4"${cFill}></rect>
+            <text class="geo-callout-text" x="${cx}" y="${cy}"${textFill}>${escapeHtml(stateObj.code)}</text>
+          </g>`
+        );
+      } else {
+        const lightLabel = isChoro && giCount >= 3;
+        labelsHtml.push(
+          `<text class="geo-state-label${lightLabel ? ' is-light' : ''}${isDimmed ? ' is-dimmed' : ''}" x="${geo.labelX}" y="${geo.labelY}">${escapeHtml(stateObj.code)}</text>`
+        );
+      }
+
+      if (savedCount > 0) {
+        const px = geo.small ? (geo.calloutX ?? geo.labelX) + 12 : geo.labelX + 10;
+        const py = geo.small ? (geo.calloutY ?? geo.labelY) - 8 : geo.labelY - 7;
+        pinsHtml.push(`<circle class="geo-saved-pin" cx="${px}" cy="${py}" r="3.4"></circle>`);
+      }
+    }
+
+    el.indiaSvgMap.innerHTML =
+      seaLabels +
+      compass +
+      pathsHtml.join('') +
+      labelsHtml.join('') +
+      calloutsHtml.join('') +
+      pinsHtml.join('');
+
+    applyZoom();
+  }
+
+  function renderTileMap(resultsOverride) {
     const { matchMap } = resultsOverride || computeFilteredResults();
     const showBadges = hasSpecialtyFilters();
 
@@ -432,23 +798,13 @@
         if (isSelected) classes.push('is-selected');
         if (isDimmed) classes.push('is-dimmed');
 
-        const ariaParts = [stateObj.name, stateObj.region];
-        if (badgeCount > 0) {
-          ariaParts.push(`${badgeCount} matching ${badgeCount === 1 ? 'specialty' : 'specialties'}`);
-        } else {
-          ariaParts.push(`${stateObj.specialties.length} specialties`);
-        }
-        if (savedCount > 0) {
-          ariaParts.push(`${savedCount} saved`);
-        }
-
         return `<button
           type="button"
           class="${classes.join(' ')}"
           style="grid-row: ${row}; grid-column: ${col};"
           data-state-id="${escapeHtml(stateObj.id)}"
-          title="${escapeHtml(stateObj.name)} — ${escapeHtml(stateObj.region)} (${matchInfo.specialties.length || stateObj.specialties.length})"
-          aria-label="${escapeHtml(ariaParts.join(', '))}"
+          title="${escapeHtml(stateObj.name)} — ${escapeHtml(stateObj.region)}"
+          aria-label="${escapeHtml(stateObj.name)}, ${escapeHtml(stateObj.region)}, ${stateObj.specialties.length} specialties"
           aria-pressed="${isSelected}"
         >
           <span class="tile-code">${escapeHtml(stateObj.code)}</span>
@@ -473,10 +829,12 @@
     el.stateList.innerHTML = sorted
       .map((stateObj) => {
         const isSelected = state.selectedStateId === stateObj.id;
+        const giCount = getGiCount(stateObj);
         const matchCount = matchMap.get(stateObj.id)?.specialties.length ?? stateObj.specialties.length;
+        const topExport = stateObj.exports?.[0]?.item || stateObj.region;
         const countLabel = hasSpecialtyFilters()
           ? `${matchCount}/${stateObj.specialties.length}`
-          : `${stateObj.specialties.length} items`;
+          : `${giCount} GI · ${stateObj.specialties.length}`;
 
         return `<li class="state-list-item">
           <button
@@ -488,7 +846,7 @@
             <span class="state-list-code" aria-hidden="true">${escapeHtml(stateObj.code)}</span>
             <span class="state-list-info">
               <span class="state-list-name">${escapeHtml(stateObj.name)}</span>
-              <span class="state-list-meta">${escapeHtml(stateObj.region)} India</span>
+              <span class="state-list-meta">${escapeHtml(stateObj.region)} · Export: ${escapeHtml(topExport)}</span>
             </span>
             <span class="state-list-count">${escapeHtml(countLabel)}</span>
           </button>
@@ -504,15 +862,14 @@
       el.matchStripChips.innerHTML = '';
       return;
     }
-
     const sorted = [...matchingStates].sort((a, b) => a.name.localeCompare(b.name));
     el.matchStrip.hidden = false;
     el.matchStripLabel.textContent = `${sorted.length} matching states:`;
     el.matchStripChips.innerHTML = sorted
-      .map((s) => {
-        const active = s.id === state.selectedStateId;
-        return `<button type="button" class="match-jump-chip${active ? ' is-selected' : ''}" data-state-id="${escapeHtml(s.id)}">${escapeHtml(s.name)}</button>`;
-      })
+      .map(
+        (s) =>
+          `<button type="button" class="match-jump-chip${s.id === state.selectedStateId ? ' is-selected' : ''}" data-state-id="${escapeHtml(s.id)}">${escapeHtml(s.name)}</button>`
+      )
       .join('');
   }
 
@@ -520,7 +877,7 @@
     const itemId = makeItemId(stateObj.id, specialty.name);
     const saved = isSaved(itemId);
 
-    const giBadge = specialty.giTagged
+    const statusBadge = specialty.giTagged
       ? `<span class="gi-badge" title="Geographical Indication (GI) Tagged Heritage">
           <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="12" cy="8" r="6"/>
@@ -528,6 +885,14 @@
           </svg>
           GI-Tagged
         </span>`
+      : `<span class="regional-badge">Regional Specialty</span>`;
+
+    const exportBadge = specialty.exportHighlight
+      ? `<span class="export-pill">Global Export</span>`
+      : '';
+
+    const priceTag = specialty.priceRange
+      ? `<span class="price-tag">${escapeHtml(specialty.priceRange)}</span>`
       : '';
 
     const saveIcon = saved
@@ -541,16 +906,10 @@
             <span class="place-name">${escapeHtml(place.name)}</span>
             ${place.type ? `<span class="place-type">${escapeHtml(place.type)}</span>` : ''}
           </div>
-          <a
-            href="${escapeHtml(place.mapsUrl)}"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="maps-link"
-          >
+          <a href="${escapeHtml(place.mapsUrl)}" target="_blank" rel="noopener noreferrer" class="maps-link">
             <span>Open in Google Maps</span>
             <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M7 17 17 7"/>
-              <path d="M7 7h10v10"/>
+              <path d="M7 17 17 7"/><path d="M7 7h10v10"/>
             </svg>
           </a>
         </li>`
@@ -562,7 +921,9 @@
         <div class="specialty-heading-group">
           <div class="specialty-badges">
             <span class="category-tag">${escapeHtml(specialty.category)}</span>
-            ${giBadge}
+            ${statusBadge}
+            ${exportBadge}
+            ${priceTag}
           </div>
           <h3 class="specialty-name">${escapeHtml(specialty.name)}</h3>
         </div>
@@ -579,6 +940,7 @@
       </div>
 
       <p class="specialty-description">${escapeHtml(specialty.description)}</p>
+      ${specialty.exportHighlight ? `<p class="export-highlight-line">Trade &amp; Export: ${escapeHtml(specialty.exportHighlight)}</p>` : ''}
 
       <div class="buying-tip">
         <span class="buying-tip-label">Authenticity &amp; Buying Tip</span>
@@ -599,8 +961,8 @@
     const { matchMap, matchingStates } = results;
     if (matchingStates.length === 0) {
       el.stateDetail.innerHTML = `<div class="empty-state">
-        <h2 class="empty-state-title">No matching specialties found</h2>
-        <p class="empty-state-text">Try a broader search term or remove one of the region, category, or GI-tag filters to explore more of India's craft atlas.</p>
+        <h2 class="empty-state-title">No matching states or specialties found</h2>
+        <p class="empty-state-text">Try searching for a craft, export, or spice (like <em>diamonds</em>, <em>coffee</em>, <em>silk</em>, or <em>turmeric</em>), or reset your active filters.</p>
         <button type="button" class="btn-reset-primary" data-action="reset-all">Reset all filters</button>
       </div>`;
       return;
@@ -611,19 +973,48 @@
 
     const matchInfo = matchMap.get(selectedObj.id) || { matched: false, specialties: [] };
     const matchedNames = new Set(matchInfo.specialties.map((s) => s.name));
-    const giCount = selectedObj.specialties.filter((s) => s.giTagged).length;
+    const giTotal = getGiCount(selectedObj);
+    const nonGiTotal = selectedObj.specialties.length - giTotal;
+    const exportTotal = selectedObj.specialties.filter((s) => s.exportHighlight).length;
     const isFilteringSpecs = hasSpecialtyFilters();
-    const hasHiddenItems =
-      isFilteringSpecs &&
-      matchInfo.matched &&
-      matchInfo.specialties.length < selectedObj.specialties.length;
 
-    const specsToRender =
+    const baseList =
       !isFilteringSpecs || state.showAllInSelectedState
         ? selectedObj.specialties
         : matchInfo.matched
           ? matchInfo.specialties
           : selectedObj.specialties;
+
+    const tabbedList = baseList.filter((sp) => {
+      if (state.stateTab === 'gi') return sp.giTagged;
+      if (state.stateTab === 'non-gi') return !sp.giTagged;
+      if (state.stateTab === 'export') return Boolean(sp.exportHighlight);
+      return true;
+    });
+
+    const produceTagsHtml = (selectedObj.produces || [])
+      .map(
+        (prod) =>
+          `<button type="button" class="produce-tag" data-quick-search="${escapeHtml(prod.split('(')[0].split('&')[0].trim())}" title="Search '${escapeHtml(prod)}' across India">${escapeHtml(prod)}</button>`
+      )
+      .join('');
+
+    const exportsHtml = (selectedObj.exports || [])
+      .map(
+        (ex) => `<li class="export-item">
+          <div class="export-item-top">
+            <span class="export-item-name">${escapeHtml(ex.item)}</span>
+            <span class="export-markets">${escapeHtml(ex.markets)}</span>
+          </div>
+          <p class="export-note">${escapeHtml(ex.note)}</p>
+        </li>`
+      )
+      .join('');
+
+    const hasHiddenItems =
+      isFilteringSpecs &&
+      matchInfo.matched &&
+      matchInfo.specialties.length < selectedObj.specialties.length;
 
     const contextBar = !matchInfo.matched && hasActiveFilters()
       ? `<div class="filter-context-bar">
@@ -637,30 +1028,265 @@
           </div>`
         : '';
 
-    const cardsHtml = specsToRender
-      .map((spec) =>
-        renderSpecialtyCard(
-          selectedObj,
-          spec,
-          !isFilteringSpecs || !matchInfo.matched || matchedNames.has(spec.name)
-        )
-      )
-      .join('');
+    const tabsHtml = `<div class="state-tabs" role="tablist" aria-label="Filter specialties in ${escapeHtml(selectedObj.name)}">
+      <button type="button" class="state-tab-btn${state.stateTab === 'all' ? ' is-active' : ''}" data-state-tab="all" role="tab" aria-selected="${state.stateTab === 'all'}">All <span class="tab-count">(${selectedObj.specialties.length})</span></button>
+      <button type="button" class="state-tab-btn${state.stateTab === 'gi' ? ' is-active' : ''}" data-state-tab="gi" role="tab" aria-selected="${state.stateTab === 'gi'}">GI-Tagged <span class="tab-count">(${giTotal})</span></button>
+      <button type="button" class="state-tab-btn${state.stateTab === 'non-gi' ? ' is-active' : ''}" data-state-tab="non-gi" role="tab" aria-selected="${state.stateTab === 'non-gi'}">Non-GI Regional <span class="tab-count">(${nonGiTotal})</span></button>
+      <button type="button" class="state-tab-btn${state.stateTab === 'export' ? ' is-active' : ''}" data-state-tab="export" role="tab" aria-selected="${state.stateTab === 'export'}">Global Exports <span class="tab-count">(${exportTotal})</span></button>
+    </div>`;
+
+    const cardsHtml =
+      tabbedList.length > 0
+        ? tabbedList
+            .map((spec) =>
+              renderSpecialtyCard(
+                selectedObj,
+                spec,
+                !isFilteringSpecs || !matchInfo.matched || matchedNames.has(spec.name)
+              )
+            )
+            .join('')
+        : `<div class="empty-state">
+            <h3 class="empty-state-title">No items in this tab</h3>
+            <p class="empty-state-text">Switch back to <strong>All</strong> to view every specialty curated for ${escapeHtml(selectedObj.name)}.</p>
+            <button type="button" class="btn-reset-primary" data-state-tab="all">Show All Specialties</button>
+          </div>`;
 
     el.stateDetail.innerHTML = `
       <header class="state-header ${getRegionClass(selectedObj.region)}">
-        <span class="state-eyebrow">${escapeHtml(selectedObj.region)} India</span>
+        <div class="state-eyebrow-row">
+          <span class="state-eyebrow">${escapeHtml(selectedObj.region)} India</span>
+          <span class="state-type-pill">${escapeHtml(selectedObj.type)} · Capital: ${escapeHtml(selectedObj.capital)}</span>
+        </div>
         <div class="state-title-row">
           <h2 class="state-name">${escapeHtml(selectedObj.name)}</h2>
-          <span class="state-stats-badge">${selectedObj.specialties.length} specialties · ${giCount} GI-tagged</span>
+          <span class="state-stats-badge">${giTotal} GI-tagged · ${nonGiTotal} non-GI regional</span>
         </div>
         <p class="state-tagline">${escapeHtml(selectedObj.tagline)}</p>
         ${contextBar}
       </header>
+
+      <section class="dossier-card" aria-label="What ${escapeHtml(selectedObj.name)} produces and exports">
+        <div class="dossier-grid">
+          <div>
+            <h3 class="dossier-col-title">What It Produces</h3>
+            <div class="produce-tags">${produceTagsHtml}</div>
+          </div>
+          <div>
+            <h3 class="dossier-col-title">Key Global Exports</h3>
+            <ul class="exports-list">${exportsHtml}</ul>
+          </div>
+        </div>
+        <div class="hubs-strip">
+          <span class="hubs-label">Famous Craft &amp; Trade Hubs:</span>
+          <span>${escapeHtml((selectedObj.craftHubs || []).join(' · '))}</span>
+        </div>
+      </section>
+
+      ${tabsHtml}
       <div class="specialty-grid">${cardsHtml}</div>
     `;
   }
 
+  /* ==================== Search Suggestions ==================== */
+  function buildSuggestions(rawQuery) {
+    const q = rawQuery.trim().toLowerCase();
+    state.suggestionActions = [];
+    state.suggestionIndex = -1;
+
+    if (!q) {
+      const html = `
+        <div class="sug-section">
+          <h4 class="sug-heading">Popular GI &amp; Regional Specialties</h4>
+          <div class="sug-pill-wrap">
+            ${POPULAR_SPECIALTIES.map((term) => {
+              const idx = state.suggestionActions.push(() => applySearchQuery(term)) - 1;
+              return `<button type="button" class="sug-pill" data-sug-idx="${idx}">${escapeHtml(term)}</button>`;
+            }).join('')}
+          </div>
+        </div>
+        <div class="sug-section">
+          <h4 class="sug-heading">Search Produces &amp; Global Exports</h4>
+          <div class="sug-pill-wrap">
+            ${POPULAR_EXPORTS.map((term) => {
+              const idx = state.suggestionActions.push(() => applySearchQuery(term)) - 1;
+              return `<button type="button" class="sug-pill" data-sug-idx="${idx}">${escapeHtml(term)}</button>`;
+            }).join('')}
+          </div>
+        </div>
+      `;
+      el.searchSuggestions.innerHTML = html;
+      return;
+    }
+
+    const matchedStates = state.statesData
+      .filter(
+        (s) =>
+          s.name.toLowerCase().includes(q) ||
+          s.code.toLowerCase().includes(q) ||
+          s.capital.toLowerCase().includes(q)
+      )
+      .slice(0, 5);
+
+    const matchedSpecs = [];
+    for (const s of state.statesData) {
+      for (const sp of s.specialties) {
+        if (sp.name.toLowerCase().includes(q) || sp.category.toLowerCase().includes(q)) {
+          matchedSpecs.push({ state: s, spec: sp });
+          if (matchedSpecs.length >= 6) break;
+        }
+      }
+      if (matchedSpecs.length >= 6) break;
+    }
+
+    const exportTerms = new Map();
+    for (const s of state.statesData) {
+      for (const p of s.produces || []) {
+        if (p.toLowerCase().includes(q)) {
+          const key = p.trim();
+          exportTerms.set(key, (exportTerms.get(key) || new Set()).add(s.id));
+        }
+      }
+      for (const ex of s.exports || []) {
+        if (ex.item.toLowerCase().includes(q)) {
+          const key = ex.item.trim();
+          exportTerms.set(key, (exportTerms.get(key) || new Set()).add(s.id));
+        }
+      }
+    }
+    const matchedExports = Array.from(exportTerms.entries()).slice(0, 5);
+
+    const sections = [];
+
+    if (matchedStates.length > 0) {
+      sections.push(`<div class="sug-section">
+        <h4 class="sug-heading">States &amp; Union Territories</h4>
+        <ul class="sug-list">
+          ${matchedStates
+            .map((s) => {
+              const idx =
+                state.suggestionActions.push(() => {
+                  closeSuggestions();
+                  selectState(s.id, { scrollToDetail: true });
+                }) - 1;
+              return `<li><button type="button" class="sug-item-btn" data-sug-idx="${idx}">
+                <span class="sug-item-main">${escapeHtml(s.name)}</span>
+                <span class="sug-item-sub">${escapeHtml(s.region)} · ${getGiCount(s)} GI</span>
+              </button></li>`;
+            })
+            .join('')}
+        </ul>
+      </div>`);
+    }
+
+    if (matchedSpecs.length > 0) {
+      sections.push(`<div class="sug-section">
+        <h4 class="sug-heading">Specialties</h4>
+        <ul class="sug-list">
+          ${matchedSpecs
+            .map(({ state: s, spec }) => {
+              const idx =
+                state.suggestionActions.push(() => {
+                  state.filters.query = spec.name;
+                  el.searchInput.value = spec.name;
+                  state.selectedStateId = s.id;
+                  state.stateTab = 'all';
+                  markExplored(s.id);
+                  closeSuggestions();
+                  renderAll();
+                }) - 1;
+              const tag = spec.giTagged ? 'GI' : 'Regional';
+              return `<li><button type="button" class="sug-item-btn" data-sug-idx="${idx}">
+                <span class="sug-item-main">${escapeHtml(spec.name)}</span>
+                <span class="sug-item-sub">${tag} · ${escapeHtml(s.name)}</span>
+              </button></li>`;
+            })
+            .join('')}
+        </ul>
+      </div>`);
+    }
+
+    if (matchedExports.length > 0) {
+      sections.push(`<div class="sug-section">
+        <h4 class="sug-heading">Produces &amp; Global Exports</h4>
+        <ul class="sug-list">
+          ${matchedExports
+            .map(([label, stateIds]) => {
+              const idx = state.suggestionActions.push(() => applySearchQuery(rawQuery.trim())) - 1;
+              return `<li><button type="button" class="sug-item-btn" data-sug-idx="${idx}">
+                <span class="sug-item-main">${escapeHtml(label)}</span>
+                <span class="sug-item-sub">${stateIds.size} ${stateIds.size === 1 ? 'state' : 'states'}</span>
+              </button></li>`;
+            })
+            .join('')}
+        </ul>
+      </div>`);
+    }
+
+    el.searchSuggestions.innerHTML =
+      sections.length > 0
+        ? sections.join('')
+        : `<p class="sug-empty">No quick suggestions for "${escapeHtml(rawQuery)}". Try <em>coffee</em>, <em>silk</em>, <em>diamonds</em>, or <em>turmeric</em>.</p>`;
+  }
+
+  function openSuggestions() {
+    buildSuggestions(state.filters.query);
+    state.suggestionsOpen = true;
+    el.searchSuggestions.hidden = false;
+    el.searchInput.setAttribute('aria-expanded', 'true');
+  }
+
+  function closeSuggestions() {
+    state.suggestionsOpen = false;
+    state.suggestionIndex = -1;
+    el.searchSuggestions.hidden = true;
+    el.searchInput.setAttribute('aria-expanded', 'false');
+  }
+
+  function highlightSuggestion(nextIdx) {
+    const items = el.searchSuggestions.querySelectorAll('[data-sug-idx]');
+    if (items.length === 0) return;
+    const bounded = (nextIdx + items.length) % items.length;
+    state.suggestionIndex = bounded;
+    items.forEach((node, i) => {
+      node.classList.toggle('is-highlighted', i === bounded);
+    });
+    items[bounded].scrollIntoView({ block: 'nearest' });
+  }
+
+  /* ==================== Hover Tooltip ==================== */
+  function showTooltipForState(stateObj, clientX, clientY) {
+    const frameRect = el.geoMapFrame.getBoundingClientRect();
+    const giCount = getGiCount(stateObj);
+    const topExport = stateObj.exports?.[0]?.item || '';
+
+    el.mapTooltip.innerHTML = `
+      <span class="map-tooltip-name">${escapeHtml(stateObj.name)}</span>
+      <span class="map-tooltip-meta">
+        <span class="region-dot" style="background-color:${getRegionDot(stateObj.region)}"></span>
+        <span>${escapeHtml(stateObj.region)} · ${stateObj.specialties.length} items · ${giCount} GI</span>
+      </span>
+      ${topExport ? `<span class="map-tooltip-export">Top Export: ${escapeHtml(topExport)}</span>` : ''}
+    `;
+    el.mapTooltip.hidden = false;
+
+    const tipW = el.mapTooltip.offsetWidth || 200;
+    const tipH = el.mapTooltip.offsetHeight || 72;
+    let left = clientX - frameRect.left + 14;
+    let top = clientY - frameRect.top - tipH - 10;
+
+    if (left + tipW > frameRect.width - 8) left = clientX - frameRect.left - tipW - 12;
+    if (left < 8) left = 8;
+    if (top < 8) top = clientY - frameRect.top + 16;
+
+    el.mapTooltip.style.transform = `translate(${left}px, ${top}px)`;
+  }
+
+  function hideTooltip() {
+    el.mapTooltip.hidden = true;
+  }
+
+  /* ==================== Drawer ==================== */
   function renderDrawer() {
     const total = state.shoppingList.length;
     const checkedCount = state.shoppingList.filter((i) => i.checked).length;
@@ -676,7 +1302,7 @@
           </svg>
         </div>
         <h3>Your list is empty</h3>
-        <p>Tap <strong>Add to List</strong> on any regional specialty to build your personalized India shopping itinerary.</p>
+        <p>Tap <strong>Add to List</strong> on any GI-tagged or regional specialty to build your personalized India shopping itinerary.</p>
       </div>`;
       el.copyChecklistBtn.disabled = true;
       el.clearCheckedBtn.disabled = true;
@@ -707,31 +1333,19 @@
           .map((item) => {
             const checkboxId = `chk-${item.id.replace(/[^a-zA-Z0-9_-]/g, '_')}`;
             return `<li class="drawer-item${item.checked ? ' is-checked' : ''}">
-              <input
-                type="checkbox"
-                class="drawer-checkbox"
-                id="${escapeHtml(checkboxId)}"
-                data-check-id="${escapeHtml(item.id)}"
-                ${item.checked ? 'checked' : ''}
-              >
+              <input type="checkbox" class="drawer-checkbox" id="${escapeHtml(checkboxId)}" data-check-id="${escapeHtml(item.id)}" ${item.checked ? 'checked' : ''}>
               <div class="drawer-item-content">
                 <label class="drawer-item-name" for="${escapeHtml(checkboxId)}">${escapeHtml(item.name)}</label>
                 <div class="drawer-item-meta">
                   <span class="drawer-item-cat">${escapeHtml(item.category)}</span>
                   ${item.giTagged ? '<span class="drawer-item-gi">GI-Tagged</span>' : ''}
+                  ${item.priceRange ? `<span>${escapeHtml(item.priceRange)}</span>` : ''}
                   ${item.samplePlace ? `<span class="drawer-item-place">${escapeHtml(item.samplePlace)}</span>` : ''}
                 </div>
               </div>
-              <button
-                type="button"
-                class="drawer-remove-btn"
-                data-remove-id="${escapeHtml(item.id)}"
-                aria-label="Remove ${escapeHtml(item.name)}"
-                title="Remove"
-              >
+              <button type="button" class="drawer-remove-btn" data-remove-id="${escapeHtml(item.id)}" aria-label="Remove ${escapeHtml(item.name)}" title="Remove">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M18 6 6 18"/>
-                  <path d="m6 6 12 12"/>
+                  <path d="M18 6 6 18"/><path d="m6 6 12 12"/>
                 </svg>
               </button>
             </li>`;
@@ -742,8 +1356,7 @@
           <button type="button" class="drawer-state-heading" data-jump-state="${escapeHtml(group.stateId)}">
             <span>${escapeHtml(group.stateName)}</span>
             <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M5 12h14"/>
-              <path d="m12 5 7 7-7 7"/>
+              <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
             </svg>
           </button>
           <ul class="drawer-items-list">${itemsHtml}</ul>
@@ -755,20 +1368,17 @@
   function formatChecklistText() {
     const groups = new Map();
     for (const item of state.shoppingList) {
-      if (!groups.has(item.stateName)) {
-        groups.set(item.stateName, []);
-      }
+      if (!groups.has(item.stateName)) groups.set(item.stateName, []);
       groups.get(item.stateName).push(item);
     }
 
     const sections = ['Sourced in India — My Shopping List'];
     for (const [stateName, items] of groups.entries()) {
-      sections.push('');
-      sections.push(stateName);
+      sections.push('', stateName);
       for (const item of items) {
         const mark = item.checked ? '[x]' : '[ ]';
-        const tags = [item.category];
-        if (item.giTagged) tags.push('GI-Tagged');
+        const tags = [item.category, item.giTagged ? 'GI-Tagged' : 'Regional'];
+        if (item.priceRange) tags.push(item.priceRange);
         const placeSuffix = item.samplePlace ? ` — e.g., ${item.samplePlace}` : '';
         sections.push(`${mark} ${item.name} (${tags.join(', ')})${placeSuffix}`);
       }
@@ -779,8 +1389,8 @@
   async function copyChecklist() {
     if (state.shoppingList.length === 0) return;
     const text = formatChecklistText();
-
     let copied = false;
+
     if (navigator.clipboard && window.isSecureContext) {
       try {
         await navigator.clipboard.writeText(text);
@@ -789,7 +1399,6 @@
         copied = false;
       }
     }
-
     if (!copied) {
       try {
         const textarea = document.createElement('textarea');
@@ -816,7 +1425,7 @@
         el.copyChecklistLabel.textContent = 'Copy Checklist';
       }, 2000);
     } else {
-      showToast('Could not copy automatically. Please try again.');
+      showToast('Could not copy automatically.');
     }
   }
 
@@ -829,7 +1438,6 @@
     el.openDrawerBtn.setAttribute('aria-expanded', 'true');
     document.body.style.overflow = 'hidden';
 
-    // Allow layout paint before triggering transition
     requestAnimationFrame(() => {
       el.drawerBackdrop.classList.add('is-open');
       el.shoppingDrawer.classList.add('is-open');
@@ -847,9 +1455,7 @@
     document.body.style.overflow = '';
 
     setTimeout(() => {
-      if (!state.drawerOpen) {
-        el.drawerBackdrop.hidden = true;
-      }
+      if (!state.drawerOpen) el.drawerBackdrop.hidden = true;
     }, 260);
 
     if (state.lastFocusedElement && typeof state.lastFocusedElement.focus === 'function') {
@@ -874,38 +1480,84 @@
       if (!currentMatched) {
         state.selectedStateId = results.matchingStates[0].id;
         state.showAllInSelectedState = false;
+        state.stateTab = 'all';
+        markExplored(state.selectedStateId);
       }
     }
 
     renderFilterControls();
     renderFilterSummary(results);
-    renderMapLegend();
-    renderMap(results);
+    renderGeoLegend();
+    renderTileLegend();
+    renderGeoMap(results);
+    renderTileMap(results);
     renderStateList(results);
     renderDetailPanel(results);
     renderShoppingBadge();
+    renderExploredBadge();
     renderDrawer();
   }
 
   function bindEvents() {
-    // Search input
+    // Search input + suggestions
+    el.searchInput.addEventListener('focus', () => openSuggestions());
     el.searchInput.addEventListener('input', (event) => {
       state.filters.query = event.target.value;
       state.showAllInSelectedState = false;
+      buildSuggestions(state.filters.query);
+      if (!state.suggestionsOpen) openSuggestions();
       renderAll({ autoSelectMatch: true });
+    });
+
+    el.searchInput.addEventListener('keydown', (event) => {
+      if (!state.suggestionsOpen && (event.key === 'ArrowDown' || event.key === 'ArrowUp')) {
+        openSuggestions();
+        return;
+      }
+      if (event.key === 'ArrowDown') {
+        event.preventDefault();
+        highlightSuggestion(state.suggestionIndex + 1);
+      } else if (event.key === 'ArrowUp') {
+        event.preventDefault();
+        highlightSuggestion(state.suggestionIndex - 1);
+      } else if (event.key === 'Enter' && state.suggestionsOpen && state.suggestionIndex >= 0) {
+        event.preventDefault();
+        const fn = state.suggestionActions[state.suggestionIndex];
+        if (fn) fn();
+      } else if (event.key === 'Escape') {
+        closeSuggestions();
+      }
+    });
+
+    el.searchSuggestions.addEventListener('click', (event) => {
+      const btn = event.target.closest('[data-sug-idx]');
+      if (!btn) return;
+      const fn = state.suggestionActions[Number(btn.dataset.sugIdx)];
+      if (fn) fn();
+    });
+
+    document.addEventListener('click', (event) => {
+      if (!el.searchFieldWrapper.contains(event.target)) {
+        closeSuggestions();
+      }
     });
 
     el.clearSearchBtn.addEventListener('click', () => {
       state.filters.query = '';
       el.searchInput.value = '';
       state.showAllInSelectedState = false;
-      el.searchInput.focus();
+      closeSuggestions();
       renderAll({ autoSelectMatch: true });
     });
 
-    el.resetFiltersBtn.addEventListener('click', resetFilters);
+    el.resetFiltersBtn.addEventListener('click', () => resetFilters());
+    el.clearTrailBtn.addEventListener('click', () => {
+      state.filters.trail = null;
+      state.showAllInSelectedState = false;
+      renderAll();
+    });
 
-    // Region pills
+    // Filter controls
     el.regionFilters.addEventListener('click', (event) => {
       const btn = event.target.closest('button[data-region]');
       if (!btn) return;
@@ -914,7 +1566,6 @@
       renderAll({ autoSelectMatch: true });
     });
 
-    // Category chips
     el.categoryFilters.addEventListener('click', (event) => {
       const btn = event.target.closest('button[data-category]');
       if (!btn) return;
@@ -923,57 +1574,128 @@
       renderAll({ autoSelectMatch: true });
     });
 
-    // GI-only toggle
     el.giOnlyToggle.addEventListener('click', () => {
       state.filters.giOnly = !state.filters.giOnly;
       state.showAllInSelectedState = false;
       renderAll({ autoSelectMatch: true });
     });
 
-    // View mode toggle
-    el.viewMapBtn.addEventListener('click', () => setViewMode('map'));
+    el.trailsBar.addEventListener('click', (event) => {
+      const btn = event.target.closest('button[data-trail]');
+      if (!btn) return;
+      const id = btn.dataset.trail;
+      state.filters.trail = state.filters.trail === id ? null : id;
+      state.showAllInSelectedState = false;
+      state.stateTab = 'all';
+      renderAll({ autoSelectMatch: true });
+    });
+
+    // Surprise Me + 3-way view toggle + lens toggle
+    el.surpriseBtn.addEventListener('click', surpriseMe);
+    el.viewGeoBtn.addEventListener('click', () => setViewMode('geo'));
+    el.viewTileBtn.addEventListener('click', () => setViewMode('tile'));
     el.viewListBtn.addEventListener('click', () => setViewMode('list'));
 
-    // Map tile selection
+    el.lensToggle.addEventListener('click', (event) => {
+      const btn = event.target.closest('button[data-lens]');
+      if (!btn) return;
+      setMapLens(btn.dataset.lens);
+    });
+
+    // Zoom controls
+    el.zoomInBtn.addEventListener('click', () => {
+      state.zoomLevel = Math.min(2.2, Number((state.zoomLevel + 0.35).toFixed(2)));
+      applyZoom();
+    });
+    el.zoomOutBtn.addEventListener('click', () => {
+      state.zoomLevel = Math.max(1, Number((state.zoomLevel - 0.35).toFixed(2)));
+      applyZoom();
+    });
+    el.zoomResetBtn.addEventListener('click', () => {
+      state.zoomLevel = 1;
+      applyZoom();
+    });
+
+    // SVG Map interactions (click, keyboard, hover tooltip)
+    el.indiaSvgMap.addEventListener('click', (event) => {
+      const target = event.target.closest('[data-state-id]');
+      if (!target) return;
+      selectState(target.dataset.stateId, { scrollToDetail: true });
+    });
+
+    el.indiaSvgMap.addEventListener('keydown', (event) => {
+      if (event.key !== 'Enter' && event.key !== ' ') return;
+      const target = event.target.closest('[data-state-id]');
+      if (!target) return;
+      event.preventDefault();
+      selectState(target.dataset.stateId, { scrollToDetail: true });
+    });
+
+    el.indiaSvgMap.addEventListener('pointermove', (event) => {
+      if (event.pointerType === 'touch') return;
+      const target = event.target.closest('[data-state-id]');
+      if (!target) {
+        hideTooltip();
+        return;
+      }
+      const stateObj = state.statesData.find((s) => s.id === target.dataset.stateId);
+      if (stateObj) showTooltipForState(stateObj, event.clientX, event.clientY);
+    });
+
+    el.indiaSvgMap.addEventListener('pointerleave', hideTooltip);
+
+    // Legend region filter toggle (both SVG & Tile legends)
+    [el.geoLegend, el.tileLegend].forEach((container) => {
+      container.addEventListener('click', (event) => {
+        const btn = event.target.closest('button[data-legend-region]');
+        if (!btn) return;
+        const targetRegion = btn.dataset.legendRegion;
+        state.filters.region = state.filters.region === targetRegion ? 'All' : targetRegion;
+        state.showAllInSelectedState = false;
+        renderAll({ autoSelectMatch: true });
+      });
+    });
+
+    // Tile map & State List clicks
     el.tileMap.addEventListener('click', (event) => {
       const tile = event.target.closest('button[data-state-id]');
       if (!tile) return;
       selectState(tile.dataset.stateId, { scrollToDetail: true });
     });
 
-    // Legend region filter toggle
-    el.mapLegend.addEventListener('click', (event) => {
-      const btn = event.target.closest('button[data-legend-region]');
-      if (!btn) return;
-      const targetRegion = btn.dataset.legendRegion;
-      state.filters.region = state.filters.region === targetRegion ? 'All' : targetRegion;
-      state.showAllInSelectedState = false;
-      renderAll({ autoSelectMatch: true });
-    });
-
-    // Alphabetical list selection
     el.stateList.addEventListener('click', (event) => {
       const btn = event.target.closest('button[data-state-id]');
       if (!btn) return;
       selectState(btn.dataset.stateId, { scrollToDetail: true });
     });
 
-    // Match strip jump chips
     el.matchStripChips.addEventListener('click', (event) => {
       const btn = event.target.closest('button[data-state-id]');
       if (!btn) return;
       selectState(btn.dataset.stateId, { scrollToDetail: false });
     });
 
-    // Detail panel actions
+    // Detail panel interactions
     el.stateDetail.addEventListener('click', (event) => {
       const saveBtn = event.target.closest('button[data-save-state][data-save-name]');
       if (saveBtn) {
         const stateObj = state.statesData.find((s) => s.id === saveBtn.dataset.saveState);
         const spec = stateObj?.specialties.find((sp) => sp.name === saveBtn.dataset.saveName);
-        if (stateObj && spec) {
-          toggleShoppingItem(stateObj, spec);
-        }
+        if (stateObj && spec) toggleShoppingItem(stateObj, spec);
+        return;
+      }
+
+      const tabBtn = event.target.closest('button[data-state-tab]');
+      if (tabBtn) {
+        state.stateTab = tabBtn.dataset.stateTab;
+        renderDetailPanel();
+        return;
+      }
+
+      const quickBtn = event.target.closest('button[data-quick-search]');
+      if (quickBtn) {
+        applySearchQuery(quickBtn.dataset.quickSearch);
+        showToast(`Searching India for "${quickBtn.dataset.quickSearch}"`);
         return;
       }
 
@@ -988,18 +1710,15 @@
       }
     });
 
-    // Drawer open / close
+    // Drawer events
     el.openDrawerBtn.addEventListener('click', openDrawer);
     el.closeDrawerBtn.addEventListener('click', closeDrawer);
     el.drawerBackdrop.addEventListener('click', closeDrawer);
 
     document.addEventListener('keydown', (event) => {
-      if (event.key === 'Escape' && state.drawerOpen) {
-        closeDrawer();
-      }
+      if (event.key === 'Escape' && state.drawerOpen) closeDrawer();
     });
 
-    // Drawer item interactions
     el.drawerBody.addEventListener('change', (event) => {
       const checkbox = event.target.closest('input[data-check-id]');
       if (!checkbox) return;
@@ -1012,7 +1731,6 @@
         removeItemById(removeBtn.dataset.removeId);
         return;
       }
-
       const jumpBtn = event.target.closest('button[data-jump-state]');
       if (jumpBtn) {
         const stateId = jumpBtn.dataset.jumpState;
@@ -1021,7 +1739,6 @@
       }
     });
 
-    // Drawer footer buttons
     el.copyChecklistBtn.addEventListener('click', copyChecklist);
     el.clearCheckedBtn.addEventListener('click', clearCheckedItems);
     el.clearAllBtn.addEventListener('click', clearAllItems);
@@ -1029,24 +1746,28 @@
 
   async function init() {
     state.shoppingList = loadShoppingList();
+    state.exploredIds = loadExplored();
     bindEvents();
     renderShoppingBadge();
     renderDrawer();
 
     try {
-      const response = await fetch(DATA_URL, { cache: 'no-cache' });
-      if (!response.ok) {
-        throw new Error(`HTTP ${response.status} while loading ${DATA_URL}`);
-      }
-      const data = await response.json();
-      if (!Array.isArray(data) || data.length === 0) {
-        throw new Error('Dataset is empty or invalid.');
-      }
+      const [specRes, mapRes] = await Promise.all([
+        fetch(DATA_URL, { cache: 'no-cache' }),
+        fetch(MAP_URL, { cache: 'no-cache' }),
+      ]);
+      if (!specRes.ok) throw new Error(`HTTP ${specRes.status} loading ${DATA_URL}`);
+      if (!mapRes.ok) throw new Error(`HTTP ${mapRes.status} loading ${MAP_URL}`);
+
+      const [data, mapData] = await Promise.all([specRes.json(), mapRes.json()]);
+      if (!Array.isArray(data) || data.length === 0) throw new Error('Specialties dataset is empty.');
 
       state.statesData = data;
+      state.mapData = mapData;
       if (!state.statesData.some((s) => s.id === state.selectedStateId)) {
         state.selectedStateId = state.statesData[0].id;
       }
+      state.exploredIds.add(state.selectedStateId);
 
       renderCatalogStats();
       renderAll();
@@ -1054,7 +1775,7 @@
       el.catalogStats.textContent = 'Dataset unavailable';
       el.workspace.hidden = true;
       el.loadError.hidden = false;
-      el.loadError.innerHTML = `<strong>Unable to load <code>data/specialties.json</code>.</strong> If you opened <code>index.html</code> directly from disk (<code>file://</code>), start a local static server instead (for example: <code>python3 -m http.server 8000</code>) and visit <code>http://localhost:8000</code>.<br><small>${escapeHtml(error.message)}</small>`;
+      el.loadError.innerHTML = `<strong>Unable to load atlas datasets.</strong> If you opened <code>index.html</code> directly via <code>file://</code>, serve the folder over HTTP (for example: <code>python3 -m http.server 8000</code>).<br><small>${escapeHtml(error.message)}</small>`;
     }
   }
 

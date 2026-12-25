@@ -1,34 +1,37 @@
 # Sourced in India
 
-An interactive, client-side regional shopping and craft atlas for India built with **plain HTML, CSS, and vanilla JavaScript** — zero external frameworks, build steps, or backend services.
+An interactive, client-side **36-state & UT regional craft, GI, produce, and global export atlas** for India built with **plain HTML, CSS, and vanilla JavaScript** — zero external frameworks, build steps, or backend services.
 
-Explore **33 Indian states and union territories**, discover Geographical Indication (GI) tagged textiles, handicrafts, spices, teas, jewelry, and wellness traditions, look up authentic markets and government emporiums directly on Google Maps, and save items to a persistent shopping checklist.
+Explore **all 28 Indian states and 8 union territories** on a real interactive SVG map of India, dive into **169 curated specialties** (**110 GI-tagged** and **59 non-GI regional icons**), discover what every state produces and exports globally, follow curated Craft Trails, and build a persistent shopping checklist with direct Google Maps links.
 
 ## Features
 
-- **Stylized 9×9 Tile Map & State List Toggle** — Color-coded by region using natural-dye inspired pigments, with instant switching to an alphabetical State List view.
-- **Cross-India Search & Filtering** — Live search across state names, items, descriptions, buying tips, and markets, paired with region filter pills, category filter chips, and a **GI-Tagged Only** toggle.
-- **Curated State Detail Cards** — Displays GI heritage badges, practical authenticity and buying tips, and direct **Open in Google Maps** links opening in a new tab.
-- **Persistent Shopping List Drawer** — Save or remove any specialty to *My India Shopping List*, check items off, jump back to any state, and copy the entire checklist as clean formatted text with one click. Persisted in `localStorage` under the key `sourcedInIndiaList`.
-- **Editorial Block-Print Aesthetic** — Parchment canvas (`#FBF7F0`), terracotta accent (`#C25232`), deep indigo ink (`#1F2A37`), hairline borders, subtle paper grain, `Playfair Display` headings, and `DM Sans` body typography.
-- **Mobile-Friendly** — Stacks the explorer and detail views cleanly on tablets and phones with full-height drawer navigation.
+- **Interactive Geographic India Map (`India Map`)** — Real SVG boundaries for all 28 states & 8 union territories with clickable margin callouts for smaller UTs (`CH`, `DL`, `DN`, `GA`, `PY`, `LD`, `AN`, `SK`), hover tooltips showing top exports, zoom controls (`+`, `−`, `1×`), and a **Map Lens** toggle between **Region** colors and **GI Density** choropleth.
+- **3-Way Explorer Switcher** — Switch seamlessly between **India Map**, a stylized 9×9 **Tile Map** (36 tiles), and an alphabetical **State List** displaying each state's top export and GI count.
+- **Live Search & Smart Suggestions Dropdown** — Focus the search bar for curated GI, regional, produce, and export suggestions, or type for live grouped results across **States & UTs**, **Specialties**, and **Produces & Global Exports** (with full keyboard navigation).
+- **Curated Craft & Export Trails** — Filter India along six thematic journeys: *Silk Route*, *Spice & Tea Trail*, *Global Export Icons*, *Block Prints & Dyes*, *Metal, Stone & Clay*, and *Travel Gifts (< ₹1,500)*.
+- **Produces & Global Exports Dossier** — Every state displays clickable **What It Produces** tags (one click cross-searches India), structured **Key Global Exports** with destination markets, **Famous Craft & Trade Hubs**, and inline tabs (**All**, **GI-Tagged**, **Non-GI Regional**, **Global Exports**).
+- **Interactive Discovery** — **"Surprise Me"** jumps to a random unexplored state/UT, and the header tracks your atlas progress (`Explored X / 36` saved in `localStorage` under `sourcedInIndiaExplored`).
+- **Persistent Shopping List Drawer** — Save or remove any specialty, check items off, jump directly to a state, and copy the checklist (with GI/Regional status and indicative price ranges) with one click. Stored in `localStorage` under `sourcedInIndiaList`.
+- **Editorial Block-Print Aesthetic** — Parchment `#FBF7F0`, terracotta accent `#C25232`, deep indigo ink `#1F2A37`, subtle SVG paper grain, `Playfair Display` headings, and `DM Sans` body typography.
 
 ## File Structure
 
 ```text
 sourced-in-india/
-├── index.html            # App shell, search/filter bar, map/list toggle, detail panel & drawer
-├── styles.css            # Warm editorial block-print design system & responsive layouts
-├── app.js                # Client-side state, filtering, rendering & localStorage checklist
+├── index.html            # App shell, search suggestions, trails, 3-way map & drawer
+├── styles.css            # Editorial block-print design system & responsive layouts
+├── app.js                # Vanilla JS atlas logic, SVG map, lenses, trails & storage
 ├── data/
-│   └── specialties.json  # Curated dataset of 33 Indian states & UTs
+│   ├── specialties.json  # All 36 states & UTs, produces, exports & 169 specialties
+│   └── india-map.json    # Compact SVG boundary paths & UT callout anchors (36 territories)
 ├── .gitlab-ci.yml        # GitLab Pages static deployment pipeline
 └── README.md             # Setup & data contribution guide
 ```
 
 ## Running Locally
 
-Because `app.js` loads `data/specialties.json` via `fetch()`, serve the folder over a local HTTP server instead of opening `index.html` directly via `file://`:
+Because `app.js` fetches `data/specialties.json` and `data/india-map.json`, serve the directory over a local HTTP server instead of opening `index.html` via `file://`:
 
 ```bash
 # Python 3
@@ -38,66 +41,50 @@ python3 -m http.server 8000
 npx serve .
 ```
 
-Then open `http://localhost:8000` in your browser.
+Then open `http://localhost:8000`.
 
 ## Deploying to GitLab Pages
 
-This repository includes a `.gitlab-ci.yml` configured for **GitLab Pages**. Once pushed to GitLab on the default branch (`main`), the `pages` job copies the static assets (`index.html`, `styles.css`, `app.js`, `README.md`, and `data/`) into `public/` and publishes the site automatically.
+`.gitlab-ci.yml` is pre-configured for **GitLab Pages**. Pushing to the default branch copies `index.html`, `styles.css`, `app.js`, `README.md`, and the entire `data/` directory into `public/`.
 
 ## How to Edit `data/specialties.json`
 
-`data/specialties.json` is a top-level JSON array of state/UT objects. No code changes are required when adding new states, specialties, or shops — just keep valid JSON and follow the schema below.
-
-### Valid Values
-
-- **`region`** (must be one of):
-  - `"North"`, `"West"`, `"Central"`, `"East"`, `"South"`, `"Northeast"`
-- **`category`** (must be one of):
-  - `"Textiles"`, `"Handicrafts"`, `"Spices & Food"`, `"Tea & Coffee"`, `"Jewelry"`, `"Beauty & Wellness"`
-- **`giTagged`**: `true` or `false`
-- **`gridPos`**: `{ "row": 1..9, "col": 1..9 }` (1-indexed, must be unique per state/UT)
-
-### 1. Adding a New State or Union Territory
-
-Pick an unused `(row, col)` cell in the 9×9 grid:
-
-```text
-Col:   1     2     3     4     5     6     7     8     9
-Row 1: ·     ·     ·    [JK]  [LA]   ·     ·     ·     ·
-Row 2: ·     ·    [PB]  [HP]  [UK]   ·     ·     ·     ·
-Row 3: ·     ·    [HR]  [DL]  [UP]  [SK]   ·    [AR]   ·
-Row 4: ·    [RJ]  [MP]  [BR]  [WB]   ·    [AS]  [NL]   ·
-Row 5: [GJ] [MH]  [CG]  [JH]  [OD]   ·    [ML]  [MN]   ·
-Row 6: ·    [GA]  [TS]  [AP]   ·     ·    [TR]  [MZ]   ·
-Row 7: ·    [KA]  [TN]  [PY]   ·     ·     ·     ·     ·
-Row 8: ·    [KL]   ·     ·     ·     ·     ·     ·     ·
-Row 9: ·     ·     ·     ·     ·     ·     ·    [AN]   ·
-```
-
-*(Note: cells `(7,1)–(8,1)` and `(7,5)–(8,6)` hold the cartographic water labels for the Arabian Sea and Bay of Bengal.)*
-
-Append a new object to the JSON array:
+Each object in the top-level JSON array represents one state or union territory:
 
 ```json
 {
-  "id": "lakshadweep",
-  "code": "LD",
-  "name": "Lakshadweep",
+  "id": "kerala",
+  "code": "KL",
+  "name": "Kerala",
+  "type": "State",
+  "capital": "Thiruvananthapuram",
   "region": "South",
-  "tagline": "Coconut-shell crafts, tuna delicacies & coral-island textiles",
-  "gridPos": { "row": 9, "col": 1 },
+  "tagline": "Tellicherry pepper, Kasavu cottons, Aranmula mirrors & Ayurveda",
+  "gridPos": { "row": 8, "col": 2 },
+  "produces": ["Malabar black pepper, cardamom & vanilla", "..."],
+  "exports": [
+    {
+      "item": "Malabar Black Pepper, Cardamom & Spice Oils",
+      "markets": "USA, EU, Japan, Middle East",
+      "note": "Kochi has anchored the world's spice-extract trade for millennia."
+    }
+  ],
+  "craftHubs": ["Kochi (Mattancherry)", "Balaramapuram", "Aranmula"],
   "specialties": [
     {
-      "name": "Island Coconut-Husk Coir Craft",
-      "category": "Handicrafts",
-      "giTagged": false,
-      "description": "Hand-twisted coir mats, woven baskets, and coastal home decor crafted from sun-cured island coconut husk.",
-      "buyingTip": "Look for tightly braided golden coir fibers with neat cotton-bound edges.",
+      "name": "Malabar & Tellicherry Black Pepper",
+      "category": "Spices & Food",
+      "giTagged": true,
+      "exportHighlight": "Iconic Spice Export — USA, EU & Japan",
+      "priceRange": "₹280 – ₹980 / 250g",
+      "trails": ["spice-tea", "global-exports", "travel-gifts"],
+      "description": "Sun-cured vine-ripened peppercorns...",
+      "buyingTip": "Choose dense dark-brown Tellicherry Extra Bold peppercorns...",
       "places": [
         {
-          "name": "Kavaratti Craft Cooperative",
-          "type": "Local Cooperative",
-          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kavaratti+Island+Market+Lakshadweep+India"
+          "name": "Jew Town Spice Warehouses (Mattancherry)",
+          "type": "Historic Spice Port",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Jew+Town+Spice+Market+Mattancherry+Kochi+Kerala+India"
         }
       ]
     }
@@ -105,54 +92,31 @@ Append a new object to the JSON array:
 }
 ```
 
-### 2. Adding a Specialty to an Existing State
+### Valid Values
 
-Find the state entry by its `id` and append a new object inside its `"specialties"` array:
+- **`region`**: `"North"`, `"West"`, `"Central"`, `"East"`, `"South"`, `"Northeast"`
+- **`category`**: `"Textiles"`, `"Handicrafts"`, `"Spices & Food"`, `"Tea & Coffee"`, `"Jewelry"`, `"Beauty & Wellness"`
+- **`trails`**: any subset of `"silk-route"`, `"spice-tea"`, `"global-exports"`, `"block-dye"`, `"metal-stone"`, `"travel-gifts"`
+- **`giTagged`**: `true` (GI-registered heritage) or `false` (non-GI regional specialty)
 
-```json
-{
-  "name": "Kota Doria Sarees",
-  "category": "Textiles",
-  "giTagged": true,
-  "description": "Feather-light handwoven cotton-silk sarees distinguished by airy square checks called khat.",
-  "buyingTip": "Hold the weave to sunlight to see crisp uniform square khat grid checks woven on a pit loom.",
-  "places": [
-    {
-      "name": "Kaithoon Weavers Village (Kota)",
-      "type": "Craft Village",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kaithoon+Kota+Doria+Weavers+Rajasthan+India"
-    }
-  ]
-}
+### 9×9 Tile Map Grid (All 36 States & UTs)
+
+```text
+Col:   1     2     3     4     5     6     7     8     9
+Row 1: ·     ·     ·    [JK]  [LA]   ·     ·     ·     ·
+Row 2: ·    [PB]  [CH]  [HP]  [UK]   ·     ·     ·     ·
+Row 3: ·     ·    [HR]  [DL]  [UP]  [SK]   ·    [AR]   ·
+Row 4: ·    [RJ]  [MP]  [BR]  [WB]   ·    [AS]  [NL]   ·
+Row 5: [GJ] [MH]  [CG]  [JH]  [OD]   ·    [ML]  [MN]   ·
+Row 6: [DN] [GA]  [TS]  [AP]   ·     ·    [TR]  [MZ]   ·
+Row 7: ·    [KA]  [TN]  [PY]   ·     ·     ·     ·     ·
+Row 8: ·    [KL]   ·     ·     ·     ·     ·     ·     ·
+Row 9: [LD]  ·     ·     ·     ·     ·     ·    [AN]   ·
 ```
 
-### 3. Adding a Shop, Market, or Emporium
+*(Cells `(7,1)–(8,1)` and `(7,5)–(8,6)` hold cartographic water labels in the Tile Map view.)*
 
-Inside any specialty's `"places"` array, add a new object with a properly URL-encoded Google Maps search URL:
+## Attribution & License Notes
 
-```json
-{
-  "name": "Kripal Kumbh (Bani Park)",
-  "type": "Artisan Studio",
-  "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kripal+Kumbh+Jaipur+Rajasthan+India"
-}
-```
-
-Replace spaces with `+` (or use `encodeURIComponent`) after `https://www.google.com/maps/search/?api=1&query=`.
-
-### Quick Validation Command
-
-Before committing changes to `data/specialties.json`, verify valid JSON syntax and check for duplicate coordinates:
-
-```bash
-node -e "
-const data = require('./data/specialties.json');
-const coords = new Set();
-for (const s of data) {
-  const key = s.gridPos.row + ',' + s.gridPos.col;
-  if (coords.has(key)) throw new Error('Duplicate gridPos ' + key + ' at ' + s.id);
-  coords.add(key);
-}
-console.log('Valid:', data.length, 'states & UTs,', coords.size, 'unique tiles');
-"
-```
+- Geographic boundary paths in `data/india-map.json` are simplified from [DataMeet](https://projects.datameet.org/maps/) / [covid19india](https://github.com/covid19india/covid19india-react) India state & UT TopoJSON (MIT License).
+- Always confirm store hours, seasonal harvest availability, and official GI / Silk Mark certifications locally.
