@@ -55,6 +55,11 @@
       label: 'Online & Amazon Picks',
       desc: 'Regional GI crafts, spices, teas, snacks & wellness picks widely bought online across India.',
     },
+    {
+      id: 'small-town-gems',
+      label: 'Small-Town Gems',
+      desc: 'Hidden GI & regional treasures made in India’s smaller towns, talukas & artisan villages.',
+    },
   ];
 
   const REGION_META = {
@@ -248,7 +253,9 @@
     selectedStateId: 'rajasthan',
     viewMode: 'geo', // 'geo' | 'tile' | 'list'
     mapLens: 'region', // 'region' | 'gi-density'
-    stateTab: 'all', // 'all' | 'gi' | 'non-gi' | 'export'
+    stateTab: 'all', // 'all' | 'gi' | 'non-gi' | 'export' | 'online'
+    budget: 'all', // 'all' | 'under-500' | 'under-2000' | 'luxury'
+    sortBy: 'featured', // 'featured' | 'price-asc' | 'price-desc' | 'gi-first'
     zoomLevel: 1,
     filters: {
       query: '',
@@ -579,6 +586,7 @@
       .join(' ');
     const haystack = [
       specialty.name,
+      specialty.originCity || '',
       specialty.category,
       specialty.description,
       specialty.buyingTip,
@@ -735,12 +743,101 @@
     };
     state.showAllInSelectedState = false;
     state.stateTab = 'all';
+    state.budget = 'all';
+    state.sortBy = 'featured';
     el.searchInput.value = '';
     el.clearSearchBtn.hidden = true;
     closeSuggestions();
     if (!keepSelected) {
       renderAll();
     }
+  }
+
+  function syncUrlFromState() {
+    if (!window.history || !window.history.replaceState) return;
+    const params = new URLSearchParams();
+    if (state.selectedStateId && state.selectedStateId !== 'rajasthan') {
+      params.set('state', state.selectedStateId);
+    }
+    if (state.filters.region !== 'All') params.set('region', state.filters.region);
+    if (state.filters.category !== 'All') params.set('cat', state.filters.category);
+    if (state.filters.giOnly) params.set('gi', '1');
+    if (state.filters.trail) params.set('trail', state.filters.trail);
+    if (state.filters.query.trim() !== '') params.set('q', state.filters.query.trim());
+    if (state.budget !== 'all') params.set('budget', state.budget);
+    if (state.sortBy !== 'featured') params.set('sort', state.sortBy);
+    const qs = params.toString();
+    const nextUrl = qs ? `${window.location.pathname}?${qs}` : window.location.pathname;
+    if (`${window.location.pathname}${window.location.search}` !== nextUrl) {
+      window.history.replaceState(null, '', nextUrl);
+    }
+  }
+
+  function applyUrlParams() {
+    const params = new URLSearchParams(window.location.search);
+    const st = params.get('state');
+    if (st && state.statesData.some((s) => s.id === st)) {
+      state.selectedStateId = st;
+    }
+    const reg = params.get('region');
+    if (reg && REGIONS.includes(reg)) {
+      state.filters.region = reg;
+    }
+    const cat = params.get('cat');
+    if (cat && CATEGORIES.includes(cat)) {
+      state.filters.category = cat;
+    }
+    if (params.get('gi') === '1' || params.get('gi') === 'true') {
+      state.filters.giOnly = true;
+    }
+    const trail = params.get('trail');
+    if (trail && TRAILS.some((t) => t.id === trail)) {
+      state.filters.trail = trail;
+    }
+    const q = params.get('q');
+    if (q) {
+      state.filters.query = q;
+      el.searchInput.value = q;
+      el.clearSearchBtn.hidden = false;
+    }
+    const budget = params.get('budget');
+    if (['under-500', 'under-2000', 'luxury'].includes(budget)) {
+      state.budget = budget;
+    }
+    const sort = params.get('sort');
+    if (['price-asc', 'price-desc', 'gi-first'].includes(sort)) {
+      state.sortBy = sort;
+    }
+  }
+
+  async function shareCurrentView() {
+    syncUrlFromState();
+    const shareUrl = window.location.href;
+    let copied = false;
+    if (navigator.clipboard && window.isSecureContext) {
+      try {
+        await navigator.clipboard.writeText(shareUrl);
+        copied = true;
+      } catch {
+        copied = false;
+      }
+    }
+    if (!copied) {
+      try {
+        const ta = document.createElement('textarea');
+        ta.value = shareUrl;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.left = '-9999px';
+        document.body.appendChild(ta);
+        ta.select();
+        copied = document.execCommand('copy');
+        document.body.removeChild(ta);
+      } catch {
+        copied = false;
+      }
+    }
+    showToast(copied ? 'Share link copied to clipboard' : 'URL updated — copy from address bar');
   }
 
   function renderCatalogStats() {
@@ -1053,6 +1150,9 @@
     const isSeasonal = seasonText.toLowerCase() !== 'year-round';
 
     const metaParts = [];
+    if (specialty.originCity) {
+      metaParts.push(`<span class="meta-city">${escapeHtml(specialty.originCity)}</span>`);
+    }
     if (specialty.priceRange) {
       metaParts.push(`<span class="meta-price">${escapeHtml(specialty.priceRange)}</span>`);
     }
@@ -1071,7 +1171,7 @@
       : `<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="M5 12h14"/></svg>`;
 
     const lightboxMeta = [
-      stateObj.name,
+      specialty.originCity ? `${specialty.originCity}, ${stateObj.name}` : stateObj.name,
       specialty.category,
       specialty.giTagged ? 'GI-Tagged' : 'Regional',
       specialty.priceRange || '',
@@ -1200,13 +1300,34 @@
           ? matchInfo.specialties
           : selectedObj.specialties;
 
-    const tabbedList = baseList.filter((sp) => {
-      if (state.stateTab === 'gi') return sp.giTagged;
-      if (state.stateTab === 'non-gi') return !sp.giTagged;
-      if (state.stateTab === 'export') return Boolean(sp.exportHighlight);
-      if (state.stateTab === 'online') return Boolean(sp.popularOnline);
-      return true;
-    });
+    const tabbedList = baseList
+      .filter((sp) => {
+        if (state.stateTab === 'gi' && !sp.giTagged) return false;
+        if (state.stateTab === 'non-gi' && sp.giTagged) return false;
+        if (state.stateTab === 'export' && !sp.exportHighlight) return false;
+        if (state.stateTab === 'online' && !sp.popularOnline) return false;
+        if (state.budget !== 'all') {
+          const parsed = parsePriceRange(sp.priceRange);
+          if (!parsed) return false;
+          if (state.budget === 'under-500' && parsed.min > 500) return false;
+          if (state.budget === 'under-2000' && parsed.min > 2000) return false;
+          if (state.budget === 'luxury' && parsed.max < 5000) return false;
+        }
+        return true;
+      })
+      .sort((a, b) => {
+        if (state.sortBy === 'gi-first') {
+          return Number(Boolean(b.giTagged)) - Number(Boolean(a.giTagged));
+        }
+        if (state.sortBy === 'price-asc' || state.sortBy === 'price-desc') {
+          const pa = parsePriceRange(a.priceRange);
+          const pb = parsePriceRange(b.priceRange);
+          const va = pa ? (state.sortBy === 'price-asc' ? pa.min : pa.max) : (state.sortBy === 'price-asc' ? Infinity : -1);
+          const vb = pb ? (state.sortBy === 'price-asc' ? pb.min : pb.max) : (state.sortBy === 'price-asc' ? Infinity : -1);
+          return state.sortBy === 'price-asc' ? va - vb : vb - va;
+        }
+        return 0;
+      });
 
     const produceTagsHtml = (selectedObj.produces || [])
       .map(
@@ -1244,12 +1365,28 @@
           </div>`
         : '';
 
-    const tabsHtml = `<div class="state-tabs" role="tablist" aria-label="Filter specialties in ${escapeHtml(selectedObj.name)}">
-      <button type="button" class="state-tab-btn${state.stateTab === 'all' ? ' is-active' : ''}" data-state-tab="all" role="tab" aria-selected="${state.stateTab === 'all'}">All <span class="tab-count">(${selectedObj.specialties.length})</span></button>
-      <button type="button" class="state-tab-btn${state.stateTab === 'gi' ? ' is-active' : ''}" data-state-tab="gi" role="tab" aria-selected="${state.stateTab === 'gi'}">GI-Tagged <span class="tab-count">(${giTotal})</span></button>
-      <button type="button" class="state-tab-btn${state.stateTab === 'non-gi' ? ' is-active' : ''}" data-state-tab="non-gi" role="tab" aria-selected="${state.stateTab === 'non-gi'}">Non-GI Regional <span class="tab-count">(${nonGiTotal})</span></button>
-      <button type="button" class="state-tab-btn${state.stateTab === 'export' ? ' is-active' : ''}" data-state-tab="export" role="tab" aria-selected="${state.stateTab === 'export'}">Global Exports <span class="tab-count">(${exportTotal})</span></button>
-      <button type="button" class="state-tab-btn${state.stateTab === 'online' ? ' is-active' : ''}" data-state-tab="online" role="tab" aria-selected="${state.stateTab === 'online'}">Online Picks <span class="tab-count">(${onlineTotal})</span></button>
+    const tabsHtml = `<div class="state-controls-row">
+      <div class="state-tabs" role="tablist" aria-label="Filter specialties in ${escapeHtml(selectedObj.name)}">
+        <button type="button" class="state-tab-btn${state.stateTab === 'all' ? ' is-active' : ''}" data-state-tab="all" role="tab" aria-selected="${state.stateTab === 'all'}">All <span class="tab-count">(${selectedObj.specialties.length})</span></button>
+        <button type="button" class="state-tab-btn${state.stateTab === 'gi' ? ' is-active' : ''}" data-state-tab="gi" role="tab" aria-selected="${state.stateTab === 'gi'}">GI <span class="tab-count">(${giTotal})</span></button>
+        <button type="button" class="state-tab-btn${state.stateTab === 'non-gi' ? ' is-active' : ''}" data-state-tab="non-gi" role="tab" aria-selected="${state.stateTab === 'non-gi'}">Regional <span class="tab-count">(${nonGiTotal})</span></button>
+        <button type="button" class="state-tab-btn${state.stateTab === 'export' ? ' is-active' : ''}" data-state-tab="export" role="tab" aria-selected="${state.stateTab === 'export'}">Exports <span class="tab-count">(${exportTotal})</span></button>
+        <button type="button" class="state-tab-btn${state.stateTab === 'online' ? ' is-active' : ''}" data-state-tab="online" role="tab" aria-selected="${state.stateTab === 'online'}">Online <span class="tab-count">(${onlineTotal})</span></button>
+      </div>
+      <div class="state-util-controls">
+        <select class="state-select" id="budgetFilterSelect" data-control="budget" aria-label="Filter by budget">
+          <option value="all"${state.budget === 'all' ? ' selected' : ''}>All Budgets</option>
+          <option value="under-500"${state.budget === 'under-500' ? ' selected' : ''}>Under ₹500</option>
+          <option value="under-2000"${state.budget === 'under-2000' ? ' selected' : ''}>Under ₹2,000</option>
+          <option value="luxury"${state.budget === 'luxury' ? ' selected' : ''}>₹5,000+</option>
+        </select>
+        <select class="state-select" id="sortSelect" data-control="sort" aria-label="Sort specialties">
+          <option value="featured"${state.sortBy === 'featured' ? ' selected' : ''}>Sort: Featured</option>
+          <option value="gi-first"${state.sortBy === 'gi-first' ? ' selected' : ''}>GI-Tagged First</option>
+          <option value="price-asc"${state.sortBy === 'price-asc' ? ' selected' : ''}>Price: Low → High</option>
+          <option value="price-desc"${state.sortBy === 'price-desc' ? ' selected' : ''}>Price: High → Low</option>
+        </select>
+      </div>
     </div>`;
 
     const cardsHtml =
@@ -1264,9 +1401,9 @@
             )
             .join('')
         : `<div class="empty-state">
-            <h3 class="empty-state-title">No items in this tab</h3>
-            <p class="empty-state-text">Switch back to <strong>All</strong> to view every specialty curated for ${escapeHtml(selectedObj.name)}.</p>
-            <button type="button" class="btn-reset-primary" data-state-tab="all">Show All Specialties</button>
+            <h3 class="empty-state-title">No items match this tab or budget</h3>
+            <p class="empty-state-text">Reset the tab or budget filter to view all ${selectedObj.specialties.length} specialties in ${escapeHtml(selectedObj.name)}.</p>
+            <button type="button" class="btn-reset-primary" data-action="reset-local-controls">Show All in ${escapeHtml(selectedObj.name)}</button>
           </div>`;
 
     el.stateDetail.innerHTML = `
@@ -1277,7 +1414,15 @@
         </div>
         <div class="state-title-row">
           <h2 class="state-name">${escapeHtml(selectedObj.name)}</h2>
-          <span class="state-stats-badge">${giTotal} GI-tagged · ${nonGiTotal} non-GI regional</span>
+          <div class="state-title-right">
+            <span class="state-stats-badge">${giTotal} GI-tagged · ${nonGiTotal} non-GI regional</span>
+            <button type="button" class="btn-share-state" data-action="share-view" title="Copy shareable link to this state and filter view">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
+              </svg>
+              <span>Share</span>
+            </button>
+          </div>
         </div>
         <p class="state-tagline">${escapeHtml(selectedObj.tagline)}</p>
         ${contextBar}
@@ -1359,7 +1504,11 @@
     const matchedSpecs = [];
     for (const s of state.statesData) {
       for (const sp of s.specialties) {
-        if (sp.name.toLowerCase().includes(q) || sp.category.toLowerCase().includes(q)) {
+        if (
+          sp.name.toLowerCase().includes(q) ||
+          (sp.originCity || '').toLowerCase().includes(q) ||
+          sp.category.toLowerCase().includes(q)
+        ) {
           matchedSpecs.push({ state: s, spec: sp });
           if (matchedSpecs.length >= 6) break;
         }
@@ -1937,6 +2086,7 @@
     renderShoppingBadge();
     renderExploredBadge();
     renderDrawer();
+    syncUrlFromState();
   }
 
   function bindEvents() {
@@ -2155,8 +2305,29 @@
       const action = actionBtn.dataset.action;
       if (action === 'reset-all') {
         resetFilters();
+      } else if (action === 'reset-local-controls') {
+        state.stateTab = 'all';
+        state.budget = 'all';
+        syncUrlFromState();
+        renderDetailPanel();
+      } else if (action === 'share-view') {
+        shareCurrentView();
       } else if (action === 'toggle-show-all') {
         state.showAllInSelectedState = !state.showAllInSelectedState;
+        renderDetailPanel();
+      }
+    });
+
+    el.stateDetail.addEventListener('change', (event) => {
+      const target = event.target;
+      if (!target || !target.dataset) return;
+      if (target.dataset.control === 'budget') {
+        state.budget = target.value;
+        syncUrlFromState();
+        renderDetailPanel();
+      } else if (target.dataset.control === 'sort') {
+        state.sortBy = target.value;
+        syncUrlFromState();
         renderDetailPanel();
       }
     });
@@ -2254,6 +2425,7 @@
 
       state.statesData = data;
       state.mapData = mapData;
+      applyUrlParams();
       if (!state.statesData.some((s) => s.id === state.selectedStateId)) {
         state.selectedStateId = state.statesData[0].id;
       }

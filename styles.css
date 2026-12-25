@@ -3118,3 +3118,94 @@ a { color: var(--accent); }
   .shop-pill { max-width: 155px; }
   .photo-lightbox { width: calc(100vw - 1.25rem); padding: 0.65rem; }
 }
+
+/* ==================== Origin City, Budget/Sort Controls & Share Button ==================== */
+.meta-city {
+  color: #93C5FD;
+  font-weight: 600;
+}
+
+.state-title-right {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.btn-share-state {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.24rem 0.62rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-strong);
+  background-color: var(--bg-well);
+  color: var(--ink-muted);
+  font-size: 0.72rem;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: border-color 140ms ease, color 140ms ease, background-color 140ms ease;
+}
+
+.btn-share-state:hover {
+  border-color: var(--accent);
+  background-color: var(--accent-soft);
+  color: #F8A588;
+}
+
+.state-controls-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.state-controls-row .state-tabs {
+  margin-bottom: 0;
+}
+
+.state-util-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  flex-wrap: wrap;
+}
+
+.state-select {
+  appearance: none;
+  -webkit-appearance: none;
+  padding: 0.34rem 1.7rem 0.34rem 0.68rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-strong);
+  background-color: var(--bg-card);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%239CA3AF' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.55rem center;
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 0.76rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 140ms ease, background-color 140ms ease;
+}
+
+.state-select:hover,
+.state-select:focus-visible {
+  border-color: var(--accent);
+  outline: none;
+}
+
+@media (max-width: 640px) {
+  .state-controls-row {
+    align-items: stretch;
+  }
+  .state-util-controls {
+    width: 100%;
+  }
+  .state-select {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+}
