@@ -23,8 +23,10 @@ Explore **all 28 Indian states and 8 union territories** on a real interactive S
 ```text
 sourced-in-india/
 ├── index.html            # App shell, search suggestions, trails, 3-way map, modals & drawer
-├── styles.css            # Dark obsidian & saffron editorial design system & gallery layouts
+├── styles.css            # Rajasthani deep indigo block-print & frosted indigo editorial theme
 ├── app.js                # Vanilla JS atlas logic, SVG map, Buyer's Guide, budget, sort & URL sync
+├── assets/
+│   └── rajasthani-indigo-print.svg # Seamless Bagru/Dabu deep indigo block-print background tile
 ├── data/
 │   ├── specialties.json  # All 36 states & UTs, produces, exports & 449 specialties w/ originCity
 │   └── india-map.json    # Compact SVG boundary paths & UT callout anchors (36 territories)
