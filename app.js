@@ -97,6 +97,148 @@
     'Carpets',
   ];
 
+  const AUTHENTICITY_TESTS = [
+    {
+      label: 'GI-Tagged Textile Test',
+      title: 'Kashmiri Pashmina & Kani',
+      body: 'True GI Pashmina is hand-spun from Changthangi goat undercoat (12–16 microns). Skip the bogus "ring test" — instead check the GI micro-label hologram, look for slight hand-spun weave irregularities, and confirm it feels warm immediately without synthetic sheen.',
+    },
+    {
+      label: 'Burn & Zari Check',
+      title: 'Pure Silk (Kanchipuram, Banarasi, Paithani)',
+      body: 'Request a loose weft thread: pure silk burns slowly with a smell like burnt hair and leaves soft crushable black ash, while polyester melts into a hard plastic bead. Look for the Silk Mark India hologram tag on high-value sarees.',
+    },
+    {
+      label: 'Cold Water Test',
+      title: 'Pampore Mongra Saffron',
+      body: 'Drop 2–3 crimson threads into lukewarm water or milk. Authentic Mongra saffron releases a golden-yellow hue gradually over 10–15 minutes while keeping its red strands intact; dyed corn silk bleeds bright red instantly and turns white.',
+    },
+    {
+      label: 'Color & Curcumin Check',
+      title: 'Heirloom Turmeric (Erode, Sangli, Lakadong)',
+      body: 'Pure whole-finger turmeric feels hard and snaps cleanly with a sharp earthy aroma and deep orange-gold interior. A pinch in warm water settles cleanly at the bottom without leaving fluorescent yellow streaks or chalky floaters.',
+    },
+    {
+      label: 'Reverse-Side Inspection',
+      title: 'Hand Block Prints (Bagru, Sanganer, Ajrakh)',
+      body: 'Flip the fabric over: hand-carved wooden blocks press ink through the weave with subtle overlaps, tiny alignment shifts, and natural dye depth. Digital or screen prints look razor-uniform on the front and stark white on the back.',
+    },
+    {
+      label: 'Selvedge & Weft Check',
+      title: 'Handloom & Double Ikat (Patola, Sambalpuri)',
+      body: 'True handloom sarees show minor weave variation, uneven knot ends, and rich bleed on both sides (especially double-ikat Patola). Always inspect for the Handloom Mark woven label or buy from certified weaver cooperatives.',
+    },
+    {
+      label: 'Scratch & Weight Check',
+      title: 'Silver, Pearls & Makrana Marble',
+      body: 'For real freshwater/Hyderabadi pearls, lightly rub two pearls together — genuine nacre feels slightly gritty, never plastic-smooth. For Agra Pietra Dura, check that semi-precious inlay edges sit completely flush inside translucent marble.',
+    },
+  ];
+
+  const OFFICIAL_SEALS = [
+    {
+      label: 'Origin Guarantee',
+      title: 'GI Tag (Geographical Indication)',
+      body: 'Protected by India’s Ministry of Commerce — certifies a craft, weave, spice, or food comes from its historic region and traditional method.',
+    },
+    {
+      label: 'Purity Seal',
+      title: 'Silk Mark India',
+      body: 'Issued by the Central Silk Board to verify 100% pure natural silk (mulberry, tussar, muga, or eri) with a traceable hologram number.',
+    },
+    {
+      label: 'Loom Guarantee',
+      title: 'Handloom Mark',
+      body: 'Certifies a textile was woven on a handloom rather than a factory powerloom, protecting rural weaver livelihoods.',
+    },
+    {
+      label: 'Artisan Label',
+      title: 'Craftmark (AIACA)',
+      body: 'Verifies authentic handmade Indian crafts produced by artisan enterprises meeting fair-trade and ethical quality standards.',
+    },
+  ];
+
+  const EMPORIUMS = [
+    { name: 'Rajasthali', stateId: 'rajasthan', stateLabel: 'Rajasthan' },
+    { name: 'Gurjari', stateId: 'gujarat', stateLabel: 'Gujarat' },
+    { name: 'Cauvery', stateId: 'karnataka', stateLabel: 'Karnataka' },
+    { name: 'Poompuhar', stateId: 'tamil-nadu', stateLabel: 'Tamil Nadu' },
+    { name: 'Lepakshi', stateId: 'andhra-pradesh', stateLabel: 'Andhra Pradesh' },
+    { name: 'Biswa Bangla', stateId: 'west-bengal', stateLabel: 'West Bengal' },
+    { name: 'Kairali', stateId: 'kerala', stateLabel: 'Kerala' },
+    { name: 'Boyanika', stateId: 'odisha', stateLabel: 'Odisha' },
+    { name: 'Mrignayani', stateId: 'madhya-pradesh', stateLabel: 'Madhya Pradesh' },
+    { name: 'Pragjyotika', stateId: 'assam', stateLabel: 'Assam' },
+    { name: 'Jharcraft', stateId: 'jharkhand', stateLabel: 'Jharkhand' },
+    { name: 'ZOHANCO', stateId: 'mizoram', stateLabel: 'Mizoram' },
+    { name: 'Panthoibi', stateId: 'manipur', stateLabel: 'Manipur' },
+    { name: 'Gangotri', stateId: 'uttar-pradesh', stateLabel: 'Uttar Pradesh' },
+    { name: 'Central Cottage Industries Emporium', stateId: 'delhi', stateLabel: 'Delhi' },
+  ];
+
+  const SEASONS_CALENDAR = [
+    {
+      heading: 'Winter (Dec – Feb)',
+      summary: 'Peak craft-fair season across India plus fresh frost teas, date-palm jaggery, and citrus harvests.',
+      pills: [
+        { label: 'Surajkund Mela', query: 'Haryana' },
+        { label: 'Hornbill Festival', query: 'Nagaland' },
+        { label: 'Rann Utsav', query: 'Kutch' },
+        { label: 'Nolen Gur', query: 'Nolen Gur' },
+        { label: 'Nilgiri Frost Tea', query: 'Frost Tea' },
+        { label: 'Nagpur Mandarin', query: 'Orange' },
+        { label: 'Kala Zeera & Saffron', query: 'Saffron' },
+      ],
+    },
+    {
+      heading: 'Spring – Summer (Mar – Jun)',
+      summary: 'First-flush Himalayan teas, GI-tagged mango orchards, litchi harvests, and fresh rosewater distillation.',
+      pills: [
+        { label: 'Darjeeling First Flush', query: 'Darjeeling' },
+        { label: 'Kangra Spring Tea', query: 'Kangra' },
+        { label: 'Alphonso Mango', query: 'Alphonso' },
+        { label: 'Gir Kesar Mango', query: 'Kesar' },
+        { label: 'Shahi Litchi', query: 'Litchi' },
+        { label: 'Pushkar Rose Water', query: 'Rose Water' },
+        { label: 'Erode & Sangli Turmeric', query: 'Turmeric' },
+      ],
+    },
+    {
+      heading: 'Monsoon – Autumn (Jul – Nov)',
+      summary: 'High-altitude berry & spice harvests, Diwali/festive loom runs, and iconic saffron & cardamom picks.',
+      pills: [
+        { label: 'Sea Buckthorn (Chharma)', query: 'Sea Buckthorn' },
+        { label: 'Pampore Saffron Harvest', query: 'Pampore' },
+        { label: 'Lakadong Turmeric', query: 'Lakadong' },
+        { label: 'Kinnauri Apples', query: 'Apple' },
+        { label: 'Alleppey Cardamom', query: 'Cardamom' },
+        { label: 'Sonajhuri Haat', query: 'Shantiniketan' },
+        { label: 'Assam Second Flush', query: 'Assam' },
+      ],
+    },
+  ];
+
+  const CUSTOMS_OK = [
+    { name: 'Handloom textiles & carpets:', detail: 'Legal to export in personal baggage; retain receipts for high-value silk or wool.' },
+    { name: 'Sealed spices, teas & coffee:', detail: 'Vacuum-sealed, commercially labeled packs clear most customs smoothly (note: Australia/NZ require declaration).' },
+    { name: 'Contemporary jewelry & handicrafts:', detail: 'Modern brass, Bidri, blue pottery, silver, and stone crafts are freely exportable with standard invoices.' },
+    { name: 'Ayurvedic oils & cosmetics:', detail: 'Keep under 100 ml in carry-on; pack larger bottles inside zip-locks in checked luggage.' },
+  ];
+
+  const CUSTOMS_RESTRICTED = [
+    { name: 'Antiques over 100 years old:', detail: 'Strictly illegal to export without Archaeological Survey of India (ASI) clearance.' },
+    { name: 'Raw coral, sea shells & tortoiseshell:', detail: 'Protected under India’s Wildlife Protection Act — heavy penalties at airports.' },
+    { name: 'Unlicensed sandalwood logs/chips:', detail: 'Raw timber is restricted; buy only finished government-certified soaps, carvings, or oil with bills.' },
+    { name: 'Wild agarwood (oud) & ivory:', detail: 'CITES-protected. Verify legal plantation certificates for agarwood oil; never buy ivory or wildlife products.' },
+  ];
+
+  const PACKING_TIPS = [
+    'Wrap terracotta, blue pottery, and glass inside thick handloom scarves inside a hard-shell checked bag.',
+    'Double-bag pickles, ghee, Chamba Chukh, and honey in heavy zip-locks taped over the lid to prevent altitude leaks.',
+    'Declare whole seeds, honey, or dried fruit honestly on arrival customs forms to avoid fines.',
+    'Always ask cooperative emporiums for GST invoices — they double as authenticity proof for customs.',
+  ];
+
   const state = {
     statesData: [],
     mapData: null,
@@ -116,6 +258,8 @@
     shoppingList: [],
     exploredIds: new Set(['rajasthan']),
     drawerOpen: false,
+    guideOpen: false,
+    guideTab: 'authenticity',
     suggestionsOpen: false,
     suggestionIndex: -1,
     suggestionActions: [],
@@ -127,6 +271,7 @@
   const el = {
     catalogStats: document.getElementById('catalogStats'),
     exploredBadgeText: document.getElementById('exploredBadgeText'),
+    openGuideBtn: document.getElementById('openGuideBtn'),
     openDrawerBtn: document.getElementById('openDrawerBtn'),
     shoppingCountBadge: document.getElementById('shoppingCountBadge'),
     searchFieldWrapper: document.getElementById('searchFieldWrapper'),
@@ -174,10 +319,16 @@
     closeDrawerBtn: document.getElementById('closeDrawerBtn'),
     drawerStats: document.getElementById('drawerStats'),
     drawerBody: document.getElementById('drawerBody'),
+    drawerBudget: document.getElementById('drawerBudget'),
+    drawerBudgetValue: document.getElementById('drawerBudgetValue'),
     copyChecklistBtn: document.getElementById('copyChecklistBtn'),
     copyChecklistLabel: document.getElementById('copyChecklistLabel'),
     clearCheckedBtn: document.getElementById('clearCheckedBtn'),
     clearAllBtn: document.getElementById('clearAllBtn'),
+    guideBackdrop: document.getElementById('guideBackdrop'),
+    guideModal: document.getElementById('guideModal'),
+    closeGuideBtn: document.getElementById('closeGuideBtn'),
+    guideBody: document.getElementById('guideBody'),
     toast: document.getElementById('toast'),
   };
 
@@ -915,6 +1066,35 @@
       ? `<span class="price-tag">${escapeHtml(specialty.priceRange)}</span>`
       : '';
 
+    const seasonText = specialty.bestSeason || 'Year-round';
+    const isSeasonal = seasonText.toLowerCase() !== 'year-round';
+    const seasonTag = `<span class="season-tag${isSeasonal ? ' is-seasonal' : ''}" title="Best season to buy or harvest">
+      <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/>
+      </svg>
+      <span>${escapeHtml(seasonText)}</span>
+    </span>`;
+
+    const thumbHtml = specialty.imageUrl
+      ? `<div class="specialty-thumb-wrap">
+          <img
+            class="specialty-thumb"
+            src="${escapeHtml(specialty.imageUrl)}"
+            alt="${escapeHtml(specialty.imageAlt || `${specialty.name} — ${stateObj.name}`)}"
+            loading="lazy"
+            decoding="async"
+            referrerpolicy="no-referrer"
+            onerror="this.hidden=true;this.nextElementSibling.hidden=false;"
+          >
+          <div class="specialty-thumb-fallback" hidden>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect width="18" height="18" x="3" y="3" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/>
+            </svg>
+            <span>${escapeHtml(specialty.category)}</span>
+          </div>
+        </div>`
+      : '';
+
     const saveIcon = saved
       ? `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>`
       : `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="M5 12h14"/></svg>`;
@@ -938,15 +1118,19 @@
 
     return `<article class="specialty-card${isMatched ? '' : ' is-non-match'}">
       <div class="specialty-top">
-        <div class="specialty-heading-group">
-          <div class="specialty-badges">
-            <span class="category-tag">${escapeHtml(specialty.category)}</span>
-            ${statusBadge}
-            ${exportBadge}
-            ${onlineBadge}
-            ${priceTag}
+        <div class="specialty-top-main">
+          ${thumbHtml}
+          <div class="specialty-heading-group">
+            <div class="specialty-badges">
+              <span class="category-tag">${escapeHtml(specialty.category)}</span>
+              ${statusBadge}
+              ${exportBadge}
+              ${onlineBadge}
+              ${seasonTag}
+              ${priceTag}
+            </div>
+            <h3 class="specialty-name">${escapeHtml(specialty.name)}</h3>
           </div>
-          <h3 class="specialty-name">${escapeHtml(specialty.name)}</h3>
         </div>
         <button
           type="button"
@@ -1314,6 +1498,37 @@
   }
 
   /* ==================== Drawer ==================== */
+  function parsePriceRange(str) {
+    if (!str || typeof str !== 'string') return null;
+    const nums = str.replace(/,/g, '').match(/\d+/g);
+    if (!nums || nums.length === 0) return null;
+    const values = nums.map(Number).filter((n) => Number.isFinite(n) && n > 0);
+    if (values.length === 0) return null;
+    const min = values[0];
+    const max = values.length > 1 ? Math.max(...values) : min;
+    return { min, max };
+  }
+
+  function formatInr(amount) {
+    return `₹${Math.round(amount).toLocaleString('en-IN')}`;
+  }
+
+  function computeDrawerBudget() {
+    let minTotal = 0;
+    let maxTotal = 0;
+    let counted = 0;
+    for (const item of state.shoppingList) {
+      const parsed = parsePriceRange(item.priceRange);
+      if (parsed) {
+        minTotal += parsed.min;
+        maxTotal += parsed.max;
+        counted++;
+      }
+    }
+    if (counted === 0) return null;
+    return { minTotal, maxTotal, counted };
+  }
+
   function renderDrawer() {
     const total = state.shoppingList.length;
     const checkedCount = state.shoppingList.filter((i) => i.checked).length;
@@ -1331,6 +1546,7 @@
         <h3>Your list is empty</h3>
         <p>Tap <strong>Add to List</strong> on any GI-tagged or regional specialty to build your personalized India shopping itinerary.</p>
       </div>`;
+      if (el.drawerBudget) el.drawerBudget.hidden = true;
       el.copyChecklistBtn.disabled = true;
       el.clearCheckedBtn.disabled = true;
       el.clearAllBtn.disabled = true;
@@ -1338,6 +1554,18 @@
     }
 
     el.drawerStats.textContent = `${total} ${total === 1 ? 'item' : 'items'} saved · ${checkedCount} checked off`;
+    const budget = computeDrawerBudget();
+    if (el.drawerBudget && el.drawerBudgetValue) {
+      if (budget) {
+        el.drawerBudget.hidden = false;
+        el.drawerBudgetValue.textContent =
+          budget.minTotal === budget.maxTotal
+            ? formatInr(budget.minTotal)
+            : `${formatInr(budget.minTotal)} – ${formatInr(budget.maxTotal)}`;
+      } else {
+        el.drawerBudget.hidden = true;
+      }
+    }
     el.copyChecklistBtn.disabled = false;
     el.clearCheckedBtn.disabled = checkedCount === 0;
     el.clearAllBtn.disabled = false;
@@ -1409,6 +1637,14 @@
         const placeSuffix = item.samplePlace ? ` — e.g., ${item.samplePlace}` : '';
         sections.push(`${mark} ${item.name} (${tags.join(', ')})${placeSuffix}`);
       }
+    }
+    const budget = computeDrawerBudget();
+    if (budget) {
+      const rangeStr =
+        budget.minTotal === budget.maxTotal
+          ? formatInr(budget.minTotal)
+          : `${formatInr(budget.minTotal)} – ${formatInr(budget.maxTotal)}`;
+      sections.push('', `Estimated Trip Budget (${budget.counted} priced ${budget.counted === 1 ? 'item' : 'items'}): ${rangeStr}`);
     }
     return sections.join('\n');
   }
@@ -1485,6 +1721,130 @@
       if (!state.drawerOpen) el.drawerBackdrop.hidden = true;
     }, 260);
 
+    if (state.lastFocusedElement && typeof state.lastFocusedElement.focus === 'function') {
+      state.lastFocusedElement.focus();
+    }
+  }
+
+  /* ==================== Buyer's Field Guide Modal ==================== */
+  function renderGuideBody() {
+    if (!el.guideBody) return;
+    if (state.guideTab === 'authenticity') {
+      el.guideBody.innerHTML = `<div class="guide-grid">
+        ${AUTHENTICITY_TESTS.map(
+          (item) => `<article class="guide-card">
+            <span class="guide-test-label">${escapeHtml(item.label)}</span>
+            <h3>${escapeHtml(item.title)}</h3>
+            <p>${escapeHtml(item.body)}</p>
+          </article>`
+        ).join('')}
+      </div>`;
+      return;
+    }
+
+    if (state.guideTab === 'emporiums') {
+      el.guideBody.innerHTML = `<div class="guide-grid">
+        ${OFFICIAL_SEALS.map(
+          (seal) => `<article class="guide-card">
+            <span class="guide-test-label">${escapeHtml(seal.label)}</span>
+            <h3>${escapeHtml(seal.title)}</h3>
+            <p>${escapeHtml(seal.body)}</p>
+          </article>`
+        ).join('')}
+      </div>
+      <p class="guide-section-title">Official State &amp; Government Emporiums (Click to jump)</p>
+      <div class="emporium-grid">
+        ${EMPORIUMS.map(
+          (emp) => `<button type="button" class="emporium-btn" data-guide-state="${escapeHtml(emp.stateId)}">
+            <span class="emporium-name">${escapeHtml(emp.name)}</span>
+            <span class="emporium-state">Explore ${escapeHtml(emp.stateLabel)} &rarr;</span>
+          </button>`
+        ).join('')}
+      </div>`;
+      return;
+    }
+
+    if (state.guideTab === 'seasons') {
+      el.guideBody.innerHTML = SEASONS_CALENDAR.map(
+        (sec) => `<section class="season-section">
+          <h3 class="season-heading">${escapeHtml(sec.heading)}</h3>
+          <p class="guide-subtitle">${escapeHtml(sec.summary)}</p>
+          <div class="season-pills">
+            ${sec.pills
+              .map(
+                (pill) => `<button type="button" class="season-jump-pill" data-guide-query="${escapeHtml(pill.query)}">${escapeHtml(pill.label)}</button>`
+              )
+              .join('')}
+          </div>
+        </section>`
+      ).join('');
+      return;
+    }
+
+    if (state.guideTab === 'customs') {
+      el.guideBody.innerHTML = `<div class="guide-grid">
+        <article class="guide-card guide-card--ok">
+          <h3>Legal &amp; Easy to Carry</h3>
+          <ul class="customs-list">
+            ${CUSTOMS_OK.map((c) => `<li><strong>${escapeHtml(c.name)}</strong> ${escapeHtml(c.detail)}</li>`).join('')}
+          </ul>
+        </article>
+        <article class="guide-card guide-card--warn">
+          <h3>Strictly Restricted / Illegal</h3>
+          <ul class="customs-list">
+            ${CUSTOMS_RESTRICTED.map((c) => `<li><strong>${escapeHtml(c.name)}</strong> ${escapeHtml(c.detail)}</li>`).join('')}
+          </ul>
+        </article>
+      </div>
+      <p class="guide-section-title">Airline &amp; Luggage Packing Tips</p>
+      <div class="guide-card">
+        <ul class="customs-list">
+          ${PACKING_TIPS.map((t) => `<li>&bull; ${escapeHtml(t)}</li>`).join('')}
+        </ul>
+      </div>`;
+    }
+  }
+
+  function setGuideTab(tab) {
+    state.guideTab = tab;
+    if (el.guideModal) {
+      el.guideModal.querySelectorAll('[data-guide-tab]').forEach((btn) => {
+        const active = btn.dataset.guideTab === tab;
+        btn.classList.toggle('is-active', active);
+        btn.setAttribute('aria-selected', String(active));
+      });
+    }
+    renderGuideBody();
+  }
+
+  function openGuide() {
+    if (state.guideOpen || !el.guideModal) return;
+    if (state.drawerOpen) closeDrawer();
+    state.guideOpen = true;
+    state.lastFocusedElement = document.activeElement;
+    renderGuideBody();
+    el.guideBackdrop.hidden = false;
+    el.guideModal.setAttribute('aria-hidden', 'false');
+    el.openGuideBtn?.setAttribute('aria-expanded', 'true');
+    document.body.style.overflow = 'hidden';
+    requestAnimationFrame(() => {
+      el.guideBackdrop.classList.add('is-open');
+      el.guideModal.classList.add('is-open');
+      el.closeGuideBtn?.focus();
+    });
+  }
+
+  function closeGuide() {
+    if (!state.guideOpen || !el.guideModal) return;
+    state.guideOpen = false;
+    el.guideBackdrop.classList.remove('is-open');
+    el.guideModal.classList.remove('is-open');
+    el.guideModal.setAttribute('aria-hidden', 'true');
+    el.openGuideBtn?.setAttribute('aria-expanded', 'false');
+    document.body.style.overflow = '';
+    setTimeout(() => {
+      if (!state.guideOpen) el.guideBackdrop.hidden = true;
+    }, 240);
     if (state.lastFocusedElement && typeof state.lastFocusedElement.focus === 'function') {
       state.lastFocusedElement.focus();
     }
@@ -1742,8 +2102,41 @@
     el.closeDrawerBtn.addEventListener('click', closeDrawer);
     el.drawerBackdrop.addEventListener('click', closeDrawer);
 
+    // Buyer's Field Guide modal events
+    if (el.openGuideBtn) el.openGuideBtn.addEventListener('click', openGuide);
+    if (el.closeGuideBtn) el.closeGuideBtn.addEventListener('click', closeGuide);
+    if (el.guideBackdrop) el.guideBackdrop.addEventListener('click', closeGuide);
+    if (el.guideModal) {
+      el.guideModal.addEventListener('click', (event) => {
+        const tabBtn = event.target.closest('button[data-guide-tab]');
+        if (tabBtn) {
+          setGuideTab(tabBtn.dataset.guideTab);
+          return;
+        }
+        const empBtn = event.target.closest('button[data-guide-state]');
+        if (empBtn) {
+          const targetStateId = empBtn.dataset.guideState;
+          closeGuide();
+          selectState(targetStateId, { scrollToDetail: true });
+          return;
+        }
+        const seasonBtn = event.target.closest('button[data-guide-query]');
+        if (seasonBtn) {
+          const query = seasonBtn.dataset.guideQuery;
+          closeGuide();
+          applySearchQuery(query);
+          showToast(`Showing "${query}" across India`);
+        }
+      });
+    }
+
     document.addEventListener('keydown', (event) => {
-      if (event.key === 'Escape' && state.drawerOpen) closeDrawer();
+      if (event.key !== 'Escape') return;
+      if (state.guideOpen) {
+        closeGuide();
+      } else if (state.drawerOpen) {
+        closeDrawer();
+      }
     });
 
     el.drawerBody.addEventListener('change', (event) => {

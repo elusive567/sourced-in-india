@@ -2286,3 +2286,375 @@ a { color: var(--accent); }
     scroll-behavior: auto !important;
   }
 }
+
+/* ==================== Header Buyer's Guide Button ==================== */
+.btn-guide {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.42rem;
+  padding: 0.5rem 0.86rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-strong);
+  background-color: var(--bg-well);
+  color: var(--ink);
+  font-size: 0.82rem;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease;
+}
+
+.btn-guide svg {
+  color: var(--gi-ink);
+}
+
+.btn-guide:hover {
+  border-color: var(--gi-border);
+  background-color: var(--gi-bg);
+  color: var(--gi-ink);
+}
+
+/* ==================== Specialty Thumbnail & Season Badge ==================== */
+.specialty-top-main {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.95rem;
+  flex: 1;
+  min-width: 0;
+}
+
+.specialty-thumb-wrap {
+  width: 96px;
+  height: 96px;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background-color: var(--bg-well);
+  border: 1px solid var(--border-strong);
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.specialty-thumb {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 240ms ease;
+}
+
+.specialty-card:hover .specialty-thumb {
+  transform: scale(1.05);
+}
+
+.specialty-thumb-fallback {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
+  padding: 0.5rem;
+  color: var(--ink-subtle);
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  text-align: center;
+}
+
+.season-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.26rem;
+  padding: 0.16rem 0.5rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background-color: rgba(255, 255, 255, 0.04);
+  color: var(--ink-muted);
+  font-size: 0.69rem;
+  font-weight: 500;
+}
+
+.season-tag.is-seasonal {
+  border-color: rgba(235, 184, 82, 0.34);
+  background-color: rgba(235, 184, 82, 0.09);
+  color: #F2C974;
+}
+
+/* ==================== Drawer Trip Budget Box ==================== */
+.drawer-budget {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.62rem 0.8rem;
+  border-radius: var(--radius-md);
+  background-color: var(--bg-well);
+  border: 1px solid var(--border-strong);
+  font-size: 0.81rem;
+}
+
+.drawer-budget-label {
+  color: var(--ink-muted);
+  font-weight: 500;
+}
+
+.drawer-budget-value {
+  font-weight: 700;
+  color: #F2C974;
+  white-space: nowrap;
+}
+
+/* ==================== Buyer's Field Guide Modal ==================== */
+.guide-backdrop {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(5, 8, 12, 0.72);
+  backdrop-filter: blur(4px);
+  z-index: 95;
+  opacity: 0;
+  transition: opacity 220ms ease;
+}
+
+.guide-backdrop.is-open { opacity: 1; }
+
+.guide-modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -48%) scale(0.97);
+  width: min(760px, calc(100vw - 1.5rem));
+  max-height: min(86vh, 760px);
+  background-color: #12171F;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.65);
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 220ms ease, transform 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.guide-modal.is-open {
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1);
+  pointer-events: auto;
+}
+
+.guide-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.25rem 1.4rem 0.95rem;
+  background-color: var(--bg-card);
+  border-bottom: 1px solid var(--border);
+  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+}
+
+.guide-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.guide-subtitle {
+  margin: 0.2rem 0 0;
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+}
+
+.guide-tabs {
+  display: flex;
+  gap: 0.35rem;
+  padding: 0.7rem 1.4rem;
+  background-color: #0E1116;
+  border-bottom: 1px solid var(--border);
+  overflow-x: auto;
+  flex-shrink: 0;
+}
+
+.guide-tab {
+  padding: 0.38rem 0.82rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border);
+  background-color: var(--bg-card);
+  color: var(--ink-muted);
+  font-size: 0.8rem;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: background-color 140ms ease, color 140ms ease, border-color 140ms ease;
+}
+
+.guide-tab:hover {
+  color: var(--ink);
+  border-color: var(--border-strong);
+}
+
+.guide-tab.is-active {
+  background-color: var(--accent);
+  border-color: var(--accent);
+  color: #FFFFFF;
+}
+
+.guide-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 1.25rem 1.4rem 1.45rem;
+}
+
+.guide-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 0.9rem;
+}
+
+.guide-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 0.95rem 1.05rem;
+}
+
+.guide-card h3 {
+  margin: 0 0 0.38rem;
+  font-family: var(--font-display);
+  font-size: 1.02rem;
+  color: var(--ink);
+}
+
+.guide-card p {
+  margin: 0;
+  font-size: 0.83rem;
+  line-height: 1.5;
+  color: var(--ink-muted);
+}
+
+.guide-card .guide-test-label {
+  display: inline-block;
+  margin-bottom: 0.32rem;
+  font-size: 0.67rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--gi-ink);
+}
+
+.emporium-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 0.6rem;
+  margin-top: 0.85rem;
+}
+
+.emporium-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.14rem;
+  padding: 0.68rem 0.82rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  background-color: var(--bg-card);
+  text-align: left;
+  transition: border-color 140ms ease, background-color 140ms ease;
+}
+
+.emporium-btn:hover {
+  border-color: var(--accent);
+  background-color: var(--bg-well);
+}
+
+.emporium-name {
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.emporium-state {
+  font-size: 0.72rem;
+  color: #F59B7B;
+}
+
+.season-section + .season-section {
+  margin-top: 1.25rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+}
+
+.season-heading {
+  margin: 0 0 0.55rem;
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  color: var(--gi-ink);
+}
+
+.season-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.42rem;
+  margin-top: 0.5rem;
+}
+
+.season-jump-pill {
+  padding: 0.28rem 0.68rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-strong);
+  background-color: var(--bg-card);
+  color: var(--ink);
+  font-size: 0.78rem;
+  font-weight: 500;
+  transition: border-color 140ms ease, background-color 140ms ease, color 140ms ease;
+}
+
+.season-jump-pill:hover {
+  border-color: var(--accent);
+  background-color: var(--accent-soft);
+  color: #F8A588;
+}
+
+.customs-list {
+  list-style: none;
+  margin: 0.45rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.42rem;
+  font-size: 0.83rem;
+  color: var(--ink-muted);
+}
+
+.customs-list li strong { color: var(--ink); }
+
+.guide-card--ok { border-color: rgba(52, 211, 153, 0.35); }
+.guide-card--ok h3 { color: #6EE7B7; }
+.guide-card--warn { border-color: rgba(239, 68, 68, 0.38); }
+.guide-card--warn h3 { color: #FCA5A5; }
+
+.guide-section-title {
+  margin: 1.15rem 0 0.35rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-subtle);
+}
+
+@media (max-width: 640px) {
+  .specialty-top-main {
+    width: 100%;
+    gap: 0.78rem;
+  }
+
+  .specialty-thumb-wrap {
+    width: 80px;
+    height: 80px;
+  }
+
+  .btn-guide span { display: inline; }
+  .guide-header, .guide-tabs, .guide-body { padding-inline: 1rem; }
+}

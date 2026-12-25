@@ -41,6 +41,12 @@
           </svg>
           <span id="exploredBadgeText">Explored 1 / 36</span>
         </span>
+        <button type="button" class="btn-guide" id="openGuideBtn" aria-haspopup="dialog" aria-controls="guideModal" aria-expanded="false">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/>
+          </svg>
+          <span>Buyer&rsquo;s Guide</span>
+        </button>
         <button type="button" class="btn-shopping-list" id="openDrawerBtn" aria-haspopup="dialog" aria-controls="shoppingDrawer" aria-expanded="false">
           <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/>
@@ -231,6 +237,10 @@
     <div class="drawer-body" id="drawerBody"></div>
 
     <div class="drawer-footer">
+      <div class="drawer-budget" id="drawerBudget" hidden>
+        <span class="drawer-budget-label">Est. Trip Budget</span>
+        <span class="drawer-budget-value" id="drawerBudgetValue">₹0</span>
+      </div>
       <button type="button" class="btn-primary-copy" id="copyChecklistBtn">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <rect width="14" height="14" x="8" y="8" rx="2" ry="2"/>
@@ -244,6 +254,38 @@
       </div>
     </div>
   </aside>
+
+  <div class="guide-backdrop" id="guideBackdrop" hidden></div>
+  <div
+    class="guide-modal"
+    id="guideModal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="guideTitle"
+    aria-hidden="true"
+  >
+    <div class="guide-header">
+      <div>
+        <h2 id="guideTitle" class="guide-title">Buyer&rsquo;s Field Guide</h2>
+        <p class="guide-subtitle">Authenticity tests, official seals, seasonal harvest windows &amp; customs rules for smart sourcing in India.</p>
+      </div>
+      <button type="button" class="icon-close-btn" id="closeGuideBtn" aria-label="Close buyer's guide">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6 6 18"/>
+          <path d="m6 6 12 12"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="guide-tabs" role="tablist" aria-label="Buyer's guide sections">
+      <button type="button" class="guide-tab is-active" role="tab" aria-selected="true" data-guide-tab="authenticity">Authenticity Tests</button>
+      <button type="button" class="guide-tab" role="tab" aria-selected="false" data-guide-tab="emporiums">Seals &amp; Emporiums</button>
+      <button type="button" class="guide-tab" role="tab" aria-selected="false" data-guide-tab="seasons">Harvest Calendar</button>
+      <button type="button" class="guide-tab" role="tab" aria-selected="false" data-guide-tab="customs">Customs &amp; Packing</button>
+    </div>
+
+    <div class="guide-body" id="guideBody"></div>
+  </div>
 
   <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
 </body>

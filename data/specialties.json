@@ -79,7 +79,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Kashmiri pashmina shawl GI"
+        "onlineQuery": "Kashmiri pashmina shawl GI",
+        "bestSeason": "Oct – Feb (Winter)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Mandala_Chandar%2C_Kashmir_1840.jpg/500px-Mandala_Chandar%2C_Kashmir_1840.jpg",
+        "imageAlt": "Kani & Pashmina Shawls — Jammu & Kashmir"
       },
       {
         "name": "Pampore Mongra Saffron",
@@ -108,7 +111,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Kashmiri Mongra saffron GI"
+        "onlineQuery": "Kashmiri Mongra saffron GI",
+        "bestSeason": "Oct – Nov (Harvest)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Saffron_-_premium_spice.jpg/500px-Saffron_-_premium_spice.jpg",
+        "imageAlt": "Pampore Mongra Saffron — Jammu & Kashmir"
       },
       {
         "name": "Kashmiri Walnut Wood Carving",
@@ -135,7 +141,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Aug – Nov (Harvest)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Walnut_wood_carving.jpg/500px-Walnut_wood_carving.jpg",
+        "imageAlt": "Kashmiri Walnut Wood Carving — Jammu & Kashmir"
       },
       {
         "name": "Basohli Miniature Paintings",
@@ -161,7 +170,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Ganesha_Basohli_miniature_circa_1730_Dubost_p73.jpg/500px-Ganesha_Basohli_miniature_circa_1730_Dubost_p73.jpg",
+        "imageAlt": "Basohli Miniature Paintings — Jammu & Kashmir"
       },
       {
         "name": "Bhaderwah Rajmash (Heirloom Kidney Beans)",
@@ -188,7 +200,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Aug – Nov (Harvest)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Red_Rajma_BNC.jpg/500px-Red_Rajma_BNC.jpg",
+        "imageAlt": "Bhaderwah Rajmash (Heirloom Kidney Beans) — Jammu & Kashmir"
       },
       {
         "name": "Kahwa Tea Blend",
@@ -216,7 +231,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Kashmiri kahwa green tea saffron"
+        "onlineQuery": "Kashmiri kahwa green tea saffron",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Kashmir%27s_Kahwah_Tea.jpg/500px-Kashmir%27s_Kahwah_Tea.jpg",
+        "imageAlt": "Kahwa Tea Blend — Jammu & Kashmir"
       },
       {
         "name": "Kashmiri Mamra Almonds & Kagzi Walnuts",
@@ -245,7 +263,10 @@
             "type": "Growers' Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pulwama+Main+Market+Kashmir+India"
           }
-        ]
+        ],
+        "bestSeason": "Aug – Nov (Harvest)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Walnuts_-_whole_and_open_with_halved_kernel.jpg/500px-Walnuts_-_whole_and_open_with_halved_kernel.jpg",
+        "imageAlt": "Kashmiri Mamra Almonds & Kagzi Walnuts — Jammu & Kashmir"
       },
       {
         "name": "Kashmiri Willow Cricket Bats",
@@ -272,7 +293,10 @@
             "type": "Workshop Row",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kashmir+Willow+Bat+Factory+Pampore+India"
           }
-        ]
+        ],
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Cricket_Bat_Carpenters_%2814572515424%29.jpg/500px-Cricket_Bat_Carpenters_%2814572515424%29.jpg",
+        "imageAlt": "Kashmiri Willow Cricket Bats — Jammu & Kashmir"
       },
       {
         "name": "Kashmiri Papier-Mâché Decor",
@@ -300,35 +324,70 @@
             "type": "Government Emporium",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kashmir+Government+Arts+Emporium+Residency+Road+Srinagar+India"
           }
-        ]
+        ],
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Pen_Box_%28qalamdan%29_LACMA_M.89.160a-b.jpg/500px-Pen_Box_%28qalamdan%29_LACMA_M.89.160a-b.jpg",
+        "imageAlt": "Kashmiri Papier-Mâché Decor — Jammu & Kashmir"
       },
       {
-        "name": "Kashmiri Acacia Honey & Himalayan Shilajit",
+        "name": "Kashmiri Himalayan Shilajit Resin",
         "category": "Beauty & Wellness",
         "giTagged": false,
         "popularOnline": true,
-        "onlineQuery": "Kashmir acacia honey raw Himalayan shilajit",
+        "onlineQuery": "Kashmir Himalayan shilajit resin lab tested",
         "exportHighlight": "Natural Wellness Export — Middle East & Europe",
-        "priceRange": "₹480 – ₹2,200",
+        "priceRange": "₹950 – ₹2,600",
+        "bestSeason": "Year-round",
         "trails": [
-          "spice-tea",
-          "amazon-bestsellers",
-          "travel-gifts"
+          "amazon-bestsellers"
         ],
-        "description": "Pale translucent raw honey harvested from white acacia blossoms alongside mineral-rich high-altitude Shilajit resin purified in spring water across mountain cooperatives.",
-        "buyingTip": "Always purchase Shilajit with independent heavy-metal lab test reports and verify pale golden clarity on pure Kashmir Acacia honey.",
+        "description": "Purified pitch-dark mineral resin oozing from high-altitude Himalayan rock fissures in Kashmir and Jammu, valued in Ayurveda for natural fulvic acid and trace minerals.",
+        "buyingTip": "Always insist on independent NABL heavy-metal lab test reports and verify complete dissolution in warm water with zero sandy sediment.",
         "places": [
           {
-            "name": "Kashmir Honey Cooperative (Srinagar)",
-            "type": "Local Cooperative",
-            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Residency+Road+Srinagar+Honey+Store+India"
+            "name": "Residency Road Ayurvedic Stores (Srinagar)",
+            "type": "Specialty Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Residency+Road+Srinagar+Ayurvedic+Store+India"
           },
           {
             "name": "Raghunath Bazaar (Jammu)",
             "type": "Historic Bazaar",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Raghunath+Bazaar+Jammu+India"
           }
-        ]
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Shilajit%2C_Mohave_Lava_Tube%2C_2018.04.01_%2835%29.jpg/500px-Shilajit%2C_Mohave_Lava_Tube%2C_2018.04.01_%2835%29.jpg",
+        "imageAlt": "Kashmiri Himalayan Shilajit Resin — Jammu & Kashmir"
+      },
+      {
+        "name": "Kashmiri White Acacia Honey",
+        "category": "Spices & Food",
+        "giTagged": false,
+        "popularOnline": true,
+        "onlineQuery": "Kashmir pure white acacia honey raw",
+        "exportHighlight": "Gourmet Honey Export — Middle East & UK",
+        "priceRange": "₹420 – ₹1,150",
+        "bestSeason": "May – Jul (Harvest)",
+        "trails": [
+          "spice-tea",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Pale translucent, delicately floral raw honey harvested from white black-locust (acacia) blossoms across Kashmir Valley orchards—slow to crystallize with gentle vanilla-like sweetness.",
+        "buyingTip": "Choose raw unheated single-flora glass jars from local beekeeping cooperatives; true Kashmiri acacia honey glows light straw-gold.",
+        "places": [
+          {
+            "name": "Lal Chowk Dry Fruit & Honey Market",
+            "type": "Local Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lal+Chowk+Dry+Fruit+Market+Srinagar+India"
+          },
+          {
+            "name": "Pulwama Orchard Cooperatives",
+            "type": "Growers' Cooperative",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pulwama+Main+Market+Kashmir+India"
+          }
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Runny_hunny.jpg/500px-Runny_hunny.jpg",
+        "imageAlt": "Kashmiri White Acacia Honey — Jammu & Kashmir"
       }
     ]
   },
@@ -403,7 +462,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Ladakh Changthangi pashmina shawl"
+        "onlineQuery": "Ladakh Changthangi pashmina shawl",
+        "bestSeason": "Oct – Feb (Winter)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Mandala_Chandar%2C_Kashmir_1840.jpg/500px-Mandala_Chandar%2C_Kashmir_1840.jpg",
+        "imageAlt": "Changthangi Pashmina Wool — Ladakh"
       },
       {
         "name": "Ladakhi Wood Carving (Choktse)",
@@ -429,7 +491,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Patrick-damiaens-1323207754.jpg/500px-Patrick-damiaens-1323207754.jpg",
+        "imageAlt": "Ladakhi Wood Carving (Choktse) — Ladakh"
       },
       {
         "name": "Ladakh Sea Buckthorn (Leh Berry / Tsestalulu)",
@@ -458,7 +523,10 @@
             "type": "Valley Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Diskit+Market+Nubra+Valley+Ladakh+India"
           }
-        ]
+        ],
+        "bestSeason": "Aug – Oct (Harvest)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Hippophae_rhamnoides-01_%28xndr%29.JPG/500px-Hippophae_rhamnoides-01_%28xndr%29.JPG",
+        "imageAlt": "Ladakh Sea Buckthorn (Leh Berry / Tsestalulu) — Ladakh"
       },
       {
         "name": "Ladakhi Silver & Turquoise Jewelry",
@@ -485,7 +553,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Turquoise-40031.jpg",
+        "imageAlt": "Ladakhi Silver & Turquoise Jewelry — Ladakh"
       },
       {
         "name": "Raktsey Karpo White-Seed Apricots",
@@ -514,7 +585,10 @@
             "type": "Town Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Main+Bazaar+Leh+Ladakh+India"
           }
-        ]
+        ],
+        "bestSeason": "Aug – Nov (Harvest)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Apricot_and_cross_section.jpg/500px-Apricot_and_cross_section.jpg",
+        "imageAlt": "Raktsey Karpo White-Seed Apricots — Ladakh"
       },
       {
         "name": "Ladakhi Himalayan Shilajit Resin",
@@ -535,7 +609,10 @@
             "type": "Town Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Fort+Road+Leh+Ladakh+India"
           }
-        ]
+        ],
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Shilajit%2C_Mohave_Lava_Tube%2C_2018.04.01_%2835%29.jpg/500px-Shilajit%2C_Mohave_Lava_Tube%2C_2018.04.01_%2835%29.jpg",
+        "imageAlt": "Ladakhi Himalayan Shilajit Resin — Ladakh"
       }
     ]
   },
@@ -615,7 +692,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Phulkari dupatta Patiala GI"
+        "onlineQuery": "Phulkari dupatta Patiala GI",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Contemporary_Phulkari_design.jpg/500px-Contemporary_Phulkari_design.jpg",
+        "imageAlt": "Phulkari Dupattas & Bagh — Punjab"
       },
       {
         "name": "Punjabi Juttis (Tilla Work)",
@@ -643,7 +723,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Punjabi leather jutti handcrafted"
+        "onlineQuery": "Punjabi leather jutti handcrafted",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Jutti.jpg/500px-Jutti.jpg",
+        "imageAlt": "Punjabi Juttis (Tilla Work) — Punjab"
       },
       {
         "name": "Hoshiarpur Wood & Ivory-Alternative Inlay",
@@ -669,7 +752,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Andr%C3%A9-charles_boulle%2C_cofanetto_con_tartaruga%2C_1700-20_ca.jpg/500px-Andr%C3%A9-charles_boulle%2C_cofanetto_con_tartaruga%2C_1700-20_ca.jpg",
+        "imageAlt": "Hoshiarpur Wood & Ivory-Alternative Inlay — Punjab"
       },
       {
         "name": "Amritsari Wadiyan, Papad & Aged Basmati",
@@ -698,7 +784,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Amritsari papad wadiyan basmati rice"
+        "onlineQuery": "Amritsari papad wadiyan basmati rice",
+        "bestSeason": "Nov – Jan (New Harvest)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Roasted_Papad_-_Howrah_2013-11-02_4068.jpg/500px-Roasted_Papad_-_Howrah_2013-11-02_4068.jpg",
+        "imageAlt": "Amritsari Wadiyan, Papad & Aged Basmati — Punjab"
       },
       {
         "name": "Jalandhar Hand-Stitched Sports Goods",
@@ -720,7 +809,10 @@
             "type": "Wholesale Sports Hub",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Basti+Nau+Sports+Market+Jalandhar+Punjab+India"
           }
-        ]
+        ],
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Cricket-ball-red-madeinaustralia.jpg/500px-Cricket-ball-red-madeinaustralia.jpg",
+        "imageAlt": "Jalandhar Hand-Stitched Sports Goods — Punjab"
       },
       {
         "name": "Amritsari Achar, Pinni & Desi Ghee",
@@ -743,7 +835,10 @@
             "type": "Historic Bazaar",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Majith+Mandi+Amritsar+Punjab+India"
           }
-        ]
+        ],
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Chilli_pickle_in_a_plate_2.jpg/500px-Chilli_pickle_in_a_plate_2.jpg",
+        "imageAlt": "Amritsari Achar, Pinni & Desi Ghee — Punjab"
       }
     ]
   },
@@ -815,7 +910,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Thatiyan_Cuural_%28Malayalam-_%E0%B4%A4%E0%B4%9F%E0%B4%BF%E0%B4%AF%E0%B4%A8%E0%B5%8D%E2%80%8D_%E0%B4%9A%E0%B5%82%E0%B4%B0%E0%B4%B2%E0%B5%8D%E2%80%8D%29_%285661614812%29.jpg/500px-Thatiyan_Cuural_%28Malayalam-_%E0%B4%A4%E0%B4%9F%E0%B4%BF%E0%B4%AF%E0%B4%A8%E0%B5%8D%E2%80%8D_%E0%B4%9A%E0%B5%82%E0%B4%B0%E0%B4%B2%E0%B5%8D%E2%80%8D%29_%285661614812%29.jpg",
+        "imageAlt": "Jeanneret-Inspired Teak & Cane Crafts — Chandigarh"
       },
       {
         "name": "Kalagram Regional Handlooms",
@@ -841,10 +939,13 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Loom_2%2C_Lesbos_%28Skala_Sykamias%29.jpg/500px-Loom_2%2C_Lesbos_%28Skala_Sykamias%29.jpg",
+        "imageAlt": "Kalagram Regional Handlooms — Chandigarh"
       },
       {
-        "name": "Sector 22 Juttis & Bridal Accents",
+        "name": "Sector 22 Bridal Parandas & Kundan Accents",
         "category": "Jewelry",
         "giTagged": false,
         "exportHighlight": "",
@@ -867,16 +968,19 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/British_Museum_The_Islamic_world_Necklace_Kundan_India_21022019_7703.jpg/500px-British_Museum_The_Islamic_world_Necklace_Kundan_India_21022019_7703.jpg",
+        "imageAlt": "Sector 22 Bridal Parandas & Kundan Accents — Chandigarh"
       },
       {
-        "name": "Rose Garden Botanicals & Honey",
+        "name": "Chandigarh Rose Garden Hydrosol & Oils",
         "category": "Beauty & Wellness",
         "giTagged": false,
         "exportHighlight": "",
         "priceRange": "₹280 – ₹950",
         "trails": [
-          "spice-tea",
+          "amazon-bestsellers",
           "travel-gifts"
         ],
         "description": "Small-batch rosewater mists, gulab-infused gulkand preserves, and Shivalik foothill multiflora honey showcasing the fragrant botanical bounty of Asia's largest rose garden city.",
@@ -893,8 +997,11 @@
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Patel+Market+Sector+15+Chandigarh+India"
           }
         ],
-        "popularOnline": false,
-        "onlineQuery": ""
+        "popularOnline": true,
+        "onlineQuery": "pure steam distilled rose water hydrosol India",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Golab_being_make_in_Meymand_-_Fars_21.jpg/500px-Golab_being_make_in_Meymand_-_Fars_21.jpg",
+        "imageAlt": "Chandigarh Rose Garden Hydrosol & Oils — Chandigarh"
       }
     ]
   },
@@ -977,7 +1084,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Kullu shawl pure wool GI"
+        "onlineQuery": "Kullu shawl pure wool GI",
+        "bestSeason": "Oct – Feb (Winter)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Young_girl_in_shawl.jpg/500px-Young_girl_in_shawl.jpg",
+        "imageAlt": "Kullu & Kinnauri Shawls — Himachal Pradesh"
       },
       {
         "name": "Kangra Orthodox Tea",
@@ -1006,7 +1116,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Kangra orthodox tea leaf GI"
+        "onlineQuery": "Kangra orthodox tea leaf GI",
+        "bestSeason": "Mar – May (First Flush)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Tea_garden_at_Nagri_in_the_Kangra_Valley_of_Himachal_Pradesh%2C_India.jpg/500px-Tea_garden_at_Nagri_in_the_Kangra_Valley_of_Himachal_Pradesh%2C_India.jpg",
+        "imageAlt": "Kangra Orthodox Tea — Himachal Pradesh"
       },
       {
         "name": "Chamba Rumal",
@@ -1032,10 +1145,13 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Chamba_Rumal_.jpg/500px-Chamba_Rumal_.jpg",
+        "imageAlt": "Chamba Rumal — Himachal Pradesh"
       },
       {
-        "name": "Kinnauri Chulli (Apricot Oil) & Honey",
+        "name": "Himachali Chulli (Wild Apricot Oil)",
         "category": "Beauty & Wellness",
         "giTagged": true,
         "exportHighlight": "",
@@ -1060,33 +1176,63 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Himachali GI chulli wild apricot oil"
+        "onlineQuery": "Himachali GI chulli wild apricot oil",
+        "bestSeason": "Jul – Sep (Pressed Fresh)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Apricot_and_cross_section.jpg/500px-Apricot_and_cross_section.jpg",
+        "imageAlt": "Himachali Chulli (Wild Apricot Oil) — Himachal Pradesh"
       },
       {
-        "name": "Chamba Metalware (Thaal) & Kinnauri Silver",
-        "category": "Jewelry",
+        "name": "Chamba Metalware (Thaal)",
+        "category": "Handicrafts",
         "giTagged": true,
+        "popularOnline": false,
+        "onlineQuery": "",
         "exportHighlight": "",
-        "priceRange": "₹1,100 – ₹9,500",
+        "priceRange": "₹1,400 – ₹11,000",
+        "bestSeason": "Year-round",
         "trails": [
           "metal-stone"
         ],
-        "description": "Hand-embossed brass platters (thaal) and distinctive tribal silver chokers, hairpin ornaments, and enamelled nose rings worn across mountain festivals in Chamba and Kinnaur.",
-        "buyingTip": "Check crisp hand-chased repoussé depth on metal plates and ask reputable heritage jewelers about silver purity percentages.",
+        "description": "GI-tagged hand-embossed brass platters (thaal) and ceremonial temple vessels decorated in deep repoussé floral and mythological scenes by hereditary Chamba metalworkers.",
+        "buyingTip": "Inspect crisp hand-chased repoussé depth on the front and natural hammer dimples on the reverse side to distinguish craftwork from stamped factory plates.",
         "places": [
           {
-            "name": "Minjar Fair & Main Bazaar (Chamba)",
+            "name": "Main Bazaar (Chamba)",
             "type": "Town Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Main+Bazaar+Chamba+Himachal+Pradesh+India"
           },
+          {
+            "name": "Himachal Emporium (Shimla)",
+            "type": "Government Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Himachal+Emporium+Mall+Road+Shimla+India"
+          }
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Bidriware_Hookah.jpg/500px-Bidriware_Hookah.jpg",
+        "imageAlt": "Chamba Metalware (Thaal) — Himachal Pradesh"
+      },
+      {
+        "name": "Kinnauri Tribal Silver Jewelry",
+        "category": "Jewelry",
+        "giTagged": false,
+        "popularOnline": false,
+        "onlineQuery": "",
+        "exportHighlight": "",
+        "priceRange": "₹1,200 – ₹14,000",
+        "bestSeason": "Year-round",
+        "trails": [
+          "metal-stone"
+        ],
+        "description": "Distinctive mountain silver chokers, hairpin ornaments, coral-beaded necklaces, and engraved bangles traditionally worn during Kinnauri and Kullu valley festivals.",
+        "buyingTip": "Ask heritage jewelers for purity percentage marks and check hand-soldered silver hinges and clasp pins.",
+        "places": [
           {
             "name": "Reckong Peo Market (Kinnaur)",
             "type": "Mountain Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Reckong+Peo+Market+Kinnaur+Himachal+Pradesh+India"
           }
         ],
-        "popularOnline": false,
-        "onlineQuery": ""
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/British_Museum_The_Islamic_world_Necklace_Kundan_India_21022019_7703.jpg/500px-British_Museum_The_Islamic_world_Necklace_Kundan_India_21022019_7703.jpg",
+        "imageAlt": "Kinnauri Tribal Silver Jewelry — Himachal Pradesh"
       },
       {
         "name": "Spiti & Lahaul Sea Buckthorn (Chharma)",
@@ -1120,7 +1266,10 @@
             "type": "Government Emporium",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Himachal+Emporium+Mall+Road+Shimla+India"
           }
-        ]
+        ],
+        "bestSeason": "Aug – Oct (Harvest)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Hippophae_rhamnoides-01_%28xndr%29.JPG/500px-Hippophae_rhamnoides-01_%28xndr%29.JPG",
+        "imageAlt": "Spiti & Lahaul Sea Buckthorn (Chharma) — Himachal Pradesh"
       },
       {
         "name": "Himachali Kala Zeera (Wild Black Cumin)",
@@ -1149,23 +1298,26 @@
             "type": "Local Cooperative",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kalpa+Market+Kinnaur+Himachal+Pradesh+India"
           }
-        ]
+        ],
+        "bestSeason": "Nov – Mar (Harvest)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Spices1.jpg/500px-Spices1.jpg",
+        "imageAlt": "Himachali Kala Zeera (Wild Black Cumin) — Himachal Pradesh"
       },
       {
-        "name": "Kangra Miniature Paintings & Chamba Chukh",
+        "name": "Kangra Miniature Paintings",
         "category": "Handicrafts",
         "giTagged": true,
         "popularOnline": true,
-        "onlineQuery": "Kangra miniature painting GI Chamba chukh pickle",
+        "onlineQuery": "Kangra miniature painting GI art",
         "exportHighlight": "Collector Art Export — Global Galleries",
-        "priceRange": "₹350 – ₹28,000",
+        "priceRange": "₹2,200 – ₹32,000",
+        "bestSeason": "Year-round",
         "trails": [
           "metal-stone",
-          "amazon-bestsellers",
-          "travel-gifts"
+          "amazon-bestsellers"
         ],
-        "description": "Delicate GI-tagged Pahari miniature paintings famed for lyrical green hills and botanical linework on handmade paper, alongside beloved local Chamba chukh red-chili oil pickle sold in markets across Himachal.",
-        "buyingTip": "Check Kangra paintings for authentic stone-mineral pigment washes and tiny squirrel-hair brushwork; pick sealed glass jars of Chamba chukh from local women's cooperatives.",
+        "description": "Delicate GI-tagged Pahari miniature paintings celebrated for lyrical verdant hills, gentle shading, and fine botanical linework rendered with mineral pigments on handmade paper.",
+        "buyingTip": "Buy signed works painted with matte stone-mineral washes and tiny brush stippling rather than glossy digital reprints.",
         "places": [
           {
             "name": "McLeod Ganj & Dharamshala Craft Shops",
@@ -1173,29 +1325,58 @@
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=McLeod+Ganj+Market+Dharamshala+Himachal+Pradesh+India"
           },
           {
+            "name": "Kangra Museum Craft Counter",
+            "type": "Museum Shop",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kangra+Art+Museum+Dharamshala+India"
+          }
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Attributed_to_Khushala%2C_Indian%2C_active_late_18th_century_-_The_Gods_Sing_and_Dance_for_Shiva_and_Parvati_-_Google_Art_Project.jpg/500px-Attributed_to_Khushala%2C_Indian%2C_active_late_18th_century_-_The_Gods_Sing_and_Dance_for_Shiva_and_Parvati_-_Google_Art_Project.jpg",
+        "imageAlt": "Kangra Miniature Paintings — Himachal Pradesh"
+      },
+      {
+        "name": "Chamba Chukh (Spiced Chili Paste)",
+        "category": "Spices & Food",
+        "giTagged": false,
+        "popularOnline": true,
+        "onlineQuery": "Chamba chukh Himalayan chili pickle",
+        "exportHighlight": "",
+        "priceRange": "₹240 – ₹580 / jar",
+        "bestSeason": "Oct – Mar (Peak Batch)",
+        "trails": [
+          "spice-tea",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Beloved smoky-tangy mountain condiment slow-cooked from sun-dried Chamba red chilies, mustard oil, garlic, citrus juice, and roasted hill spices.",
+        "buyingTip": "Pick sealed glass jars produced by Chamba women's self-help cooperatives containing real coarse chili flakes and pure mustard oil.",
+        "places": [
+          {
             "name": "Chamba Main Bazaar",
             "type": "Historic Bazaar",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Main+Bazaar+Chamba+Himachal+Pradesh+India"
           }
-        ]
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Madame_Jeanette_and_other_chillies.jpg/500px-Madame_Jeanette_and_other_chillies.jpg",
+        "imageAlt": "Chamba Chukh (Spiced Chili Paste) — Himachal Pradesh"
       },
       {
-        "name": "Kinnauri Apples & Lahauli Knitted Woollens",
+        "name": "Lahauli Knitted Woollens & Kinnauri Topi",
         "category": "Textiles",
         "giTagged": true,
         "popularOnline": true,
         "onlineQuery": "Lahauli knitted wool socks gloves Kinnauri topi",
         "exportHighlight": "",
         "priceRange": "₹350 – ₹2,800",
+        "bestSeason": "Oct – Mar (Winter)",
         "trails": [
           "amazon-bestsellers",
           "travel-gifts"
         ],
-        "description": "Crisp ruby-cheeked high-altitude Kinnauri apples in autumn alongside ultra-warm GI-tagged Lahauli hand-knitted woollen socks, gloves, and velvet-banded Kinnauri Himachali topis (caps).",
-        "buyingTip": "Look for thick two-ply hand-knitted geometric folk motifs inside Lahauli woollens crafted by valley women's groups.",
+        "description": "Ultra-warm GI-tagged hand-knitted woollen socks and gloves crafted by women across Lahaul Valley, paired with iconic emerald-or-maroon velvet-banded GI Kinnauri Himachali topis (caps).",
+        "buyingTip": "Look for thick two-ply hand-knitted geometric folk motifs inside Lahauli woollens and genuine wool felt crowns on Kinnauri caps.",
         "places": [
           {
-            "name": "Mall Road (Manali & Shimla)",
+            "name": "Mall Road (Shimla & Manali)",
             "type": "Town Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mall+Road+Shimla+Himachal+Pradesh+India"
           },
@@ -1204,7 +1385,38 @@
             "type": "Cooperative Shop",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bhuntar+Market+Kullu+Himachal+Pradesh+India"
           }
-        ]
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Royal_Winter_Fair_Wool_2.jpg/500px-Royal_Winter_Fair_Wool_2.jpg",
+        "imageAlt": "Lahauli Knitted Woollens & Kinnauri Topi — Himachal Pradesh"
+      },
+      {
+        "name": "Kinnauri Highland Apples",
+        "category": "Spices & Food",
+        "giTagged": true,
+        "popularOnline": false,
+        "onlineQuery": "",
+        "exportHighlight": "Horticulture Export — South Asia & Gulf",
+        "priceRange": "₹180 – ₹360 / kg",
+        "bestSeason": "Sep – Nov (Harvest)",
+        "trails": [
+          "spice-tea"
+        ],
+        "description": "Crisp, intensely sweet ruby-cheeked GI-tagged apples grown between 2,000 and 3,000 m in Kinnaur's cold dry mountain air—famous for dense crunch and remarkable natural shelf life.",
+        "buyingTip": "Authentic Kinnauri apples peak from late September through November and display natural waxy sheen, firm heavy weight, and crisp snap.",
+        "places": [
+          {
+            "name": "Reckong Peo Fruit Mandi (Kinnaur)",
+            "type": "Growers' Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Reckong+Peo+Market+Kinnaur+Himachal+Pradesh+India"
+          },
+          {
+            "name": "Shimla Lower Bazaar Fruit Stalls",
+            "type": "Local Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lower+Bazaar+Shimla+Himachal+Pradesh+India"
+          }
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Apples_in_basket_2018_G1.jpg/500px-Apples_in_basket_2018_G1.jpg",
+        "imageAlt": "Kinnauri Highland Apples — Himachal Pradesh"
       }
     ]
   },
@@ -1280,7 +1492,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Lakshmi-maa.jpg/500px-Lakshmi-maa.jpg",
+        "imageAlt": "Aipan Ritual Art — Uttarakhand"
       },
       {
         "name": "Bhotiya Woollen Blankets & Dan Carpets",
@@ -1306,7 +1521,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Oct – Feb (Winter)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Royal_Winter_Fair_Wool_2.jpg/500px-Royal_Winter_Fair_Wool_2.jpg",
+        "imageAlt": "Bhotiya Woollen Blankets & Dan Carpets — Uttarakhand"
       },
       {
         "name": "Uttarakhand Tejpatta & Jakhiya Spice",
@@ -1334,7 +1552,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Indian_bay_leaf_-_tejpatta_-_indisches_Lorbeerblatt.jpg/500px-Indian_bay_leaf_-_tejpatta_-_indisches_Lorbeerblatt.jpg",
+        "imageAlt": "Uttarakhand Tejpatta & Jakhiya Spice — Uttarakhand"
       },
       {
         "name": "Buransh (Rhododendron) Squash & Tea",
@@ -1362,7 +1583,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Buransh rhododendron squash Uttarakhand"
+        "onlineQuery": "Buransh rhododendron squash Uttarakhand",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Alpenroos.jpg/500px-Alpenroos.jpg",
+        "imageAlt": "Buransh (Rhododendron) Squash & Tea — Uttarakhand"
       },
       {
         "name": "Almora Tamta Hand-Beaten Copperware",
@@ -1388,7 +1612,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/NatCopper.jpg/500px-NatCopper.jpg",
+        "imageAlt": "Almora Tamta Hand-Beaten Copperware — Uttarakhand"
       },
       {
         "name": "Uttarakhand Sea Buckthorn (Ames) Pulp & Berries",
@@ -1416,7 +1643,10 @@
             "type": "Historic Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Paltan+Bazaar+Dehradun+Uttarakhand+India"
           }
-        ]
+        ],
+        "bestSeason": "Aug – Oct (Harvest)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Hippophae_rhamnoides-01_%28xndr%29.JPG/500px-Hippophae_rhamnoides-01_%28xndr%29.JPG",
+        "imageAlt": "Uttarakhand Sea Buckthorn (Ames) Pulp & Berries — Uttarakhand"
       },
       {
         "name": "Munsiyari & Harshil Himalayan Rajma",
@@ -1444,35 +1674,61 @@
             "type": "Town Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Uttarkashi+Main+Market+Uttarakhand+India"
           }
-        ]
+        ],
+        "bestSeason": "Aug – Nov (Harvest)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Red_Rajma_BNC.jpg/500px-Red_Rajma_BNC.jpg",
+        "imageAlt": "Munsiyari & Harshil Himalayan Rajma — Uttarakhand"
       },
       {
-        "name": "Pahadi Pisyun Loon (Herb Salt) & Chyura Oil",
+        "name": "Pahadi Pisyun Loon (Herb Salt)",
         "category": "Spices & Food",
-        "giTagged": true,
+        "giTagged": false,
         "popularOnline": true,
         "onlineQuery": "Uttarakhand pahadi pisyun loon flavoured salt",
         "exportHighlight": "",
-        "priceRange": "₹180 – ₹580",
+        "priceRange": "₹180 – ₹450",
+        "bestSeason": "Year-round",
         "trails": [
           "spice-tea",
           "amazon-bestsellers",
           "travel-gifts"
         ],
-        "description": "Stone-ground Himalayan rock salt blended by Kumaoni households with wild garlic, hemp seed (bhang), mustard, cumin, and mountain chilies—paired with rich GI-tagged butter-tree Chyura oil.",
-        "buyingTip": "Choose small-batch stone-ground glass jars from women-led SHGs (Self-Help Groups) for bright fresh herb aroma.",
+        "description": "Stone-ground Himalayan rock salt blended by Kumaoni households with wild garlic, toasted hemp seed (bhang), mustard, cumin, coriander, and mountain chilies.",
+        "buyingTip": "Choose small-batch sil-batta (stone-ground) glass jars from women-led self-help groups for vibrant fresh herbal aroma.",
         "places": [
           {
             "name": "Lala Bazaar (Almora)",
             "type": "Historic Bazaar",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lala+Bazaar+Almora+Uttarakhand+India"
-          },
+          }
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Rock_salt_%28halitite%29_%28Billianwala_Salt_Member%2C_Salt_Range_Formation%2C_Ediacaran_to_Lower_Cambrian%3B_Khewra_Salt_Mine%2C_Salt_Range%2C_Pakistan%29_14.jpg/500px-Rock_salt_%28halitite%29_%28Billianwala_Salt_Member%2C_Salt_Range_Formation%2C_Ediacaran_to_Lower_Cambrian%3B_Khewra_Salt_Mine%2C_Salt_Range%2C_Pakistan%29_14.jpg",
+        "imageAlt": "Pahadi Pisyun Loon (Herb Salt) — Uttarakhand"
+      },
+      {
+        "name": "Uttarakhand Chyura Butter & Oil",
+        "category": "Beauty & Wellness",
+        "giTagged": true,
+        "popularOnline": true,
+        "onlineQuery": "Uttarakhand chyura butter oil GI",
+        "exportHighlight": "",
+        "priceRange": "₹350 – ₹980",
+        "bestSeason": "Year-round",
+        "trails": [
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Rich creamy wild-butter oil (GI-tagged Cheura Oil) cold-pressed from the seeds of the Indian butter tree (Diploknema butyracea) in Kumaon hills—cherished for winter skincare and natural balms.",
+        "buyingTip": "Genuine unrefined chyura solidifies gently into soft pale-ivory butter in cool weather and melts smoothly on contact with skin.",
+        "places": [
           {
             "name": "Bara Bazaar (Nainital)",
             "type": "Local Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bara+Bazaar+Mallital+Nainital+India"
           }
-        ]
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/M%C3%A9lange_du_Beurre_de_karit%C3%A9_et_huiles_essentielles_dans_une_boite_pour_massage_02.jpg/500px-M%C3%A9lange_du_Beurre_de_karit%C3%A9_et_huiles_essentielles_dans_une_boite_pour_massage_02.jpg",
+        "imageAlt": "Uttarakhand Chyura Butter & Oil — Uttarakhand"
       },
       {
         "name": "Almora Bal Mithai & Singori",
@@ -1494,7 +1750,10 @@
             "type": "Heritage Sweet Shop",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lala+Bazaar+Bal+Mithai+Almora+Uttarakhand+India"
           }
-        ]
+        ],
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Bal_mithai.jpg/500px-Bal_mithai.jpg",
+        "imageAlt": "Almora Bal Mithai & Singori — Uttarakhand"
       }
     ]
   },
@@ -1569,7 +1828,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Panipat cotton dhurrie rug"
+        "onlineQuery": "Panipat cotton dhurrie rug",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Durries.jpg/500px-Durries.jpg",
+        "imageAlt": "Panipat Handloom Dhurries & Khes — Haryana"
       },
       {
         "name": "Rewari Handcrafted Brassware",
@@ -1595,7 +1857,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Planispheric_Astrolabe_MET_DP105325.jpg/500px-Planispheric_Astrolabe_MET_DP105325.jpg",
+        "imageAlt": "Rewari Handcrafted Brassware — Haryana"
       },
       {
         "name": "Sarkanda Reed Baskets (Muddhas)",
@@ -1622,7 +1887,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Woman_weaving_baskets_near_Lake_Ossa.jpg/500px-Woman_weaving_baskets_near_Lake_Ossa.jpg",
+        "imageAlt": "Sarkanda Reed Baskets (Muddhas) — Haryana"
       },
       {
         "name": "Karnal Aged Basmati & Mustard Oil",
@@ -1651,7 +1919,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Karnal aged basmati rice mustard oil"
+        "onlineQuery": "Karnal aged basmati rice mustard oil",
+        "bestSeason": "Nov – Jan (New Harvest)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Khyma_and_Basmati_rice.jpg/500px-Khyma_and_Basmati_rice.jpg",
+        "imageAlt": "Karnal Aged Basmati & Mustard Oil — Haryana"
       },
       {
         "name": "Rewari Sesame Gajak & Revdi",
@@ -1674,30 +1945,60 @@
             "type": "Historic Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Moti+Chowk+Market+Rewari+Haryana+India"
           }
-        ]
+        ],
+        "bestSeason": "Oct – Feb (Winter)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Gachak.JPG/500px-Gachak.JPG",
+        "imageAlt": "Rewari Sesame Gajak & Revdi — Haryana"
       },
       {
-        "name": "Panipat Pure Cotton Bedsheets & A2 Ghee",
+        "name": "Panipat Pure Cotton Bedsheets",
         "category": "Textiles",
         "giTagged": false,
         "popularOnline": true,
         "onlineQuery": "Panipat pure cotton handloom bedsheet king size",
         "exportHighlight": "Major Home Linen Export — USA, UK & EU",
         "priceRange": "₹650 – ₹3,500",
+        "bestSeason": "Year-round",
         "trails": [
           "global-exports",
           "amazon-bestsellers",
           "travel-gifts"
         ],
-        "description": "One of India's bestselling online home-linen categories: breathable pure-cotton fitted sheets, waffle bath mats, and quilted throws direct from Panipat mills—paired in rural Haryana with grass-fed Murrah buffalo A2 bilona ghee.",
-        "buyingTip": "Check thread count (200–400 TC pure cotton for breathable Indian summers) and yarn-dyed weaves rather than pigment-printed poly-cotton.",
+        "description": "One of India's bestselling online home-linen categories: breathable pure-cotton fitted sheets, waffle bath mats, and quilted throws straight from Panipat looms.",
+        "buyingTip": "Check thread count (200–400 TC pure cotton for breathable Indian summers) and yarn-dyed weaves over pigment-printed poly-cotton.",
         "places": [
           {
             "name": "Pachranga Bazaar (Panipat)",
             "type": "Textile Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pachranga+Bazaar+Panipat+Haryana+India"
           }
-        ]
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Prze%C5%9Bcierad%C5%82o.jpg/500px-Prze%C5%9Bcierad%C5%82o.jpg",
+        "imageAlt": "Panipat Pure Cotton Bedsheets — Haryana"
+      },
+      {
+        "name": "Murrah A2 Bilona Desi Ghee",
+        "category": "Spices & Food",
+        "giTagged": false,
+        "popularOnline": true,
+        "onlineQuery": "Haryana Murrah buffalo A2 bilona desi ghee",
+        "exportHighlight": "",
+        "priceRange": "₹850 – ₹2,100 / liter",
+        "bestSeason": "Year-round",
+        "trails": [
+          "amazon-bestsellers"
+        ],
+        "description": "Rich nutty cultured desi ghee hand-churned using the traditional wooden bilona method from milk of Haryana's prized indigenous Murrah buffaloes.",
+        "buyingTip": "Real cultured bilona ghee holds a grainy danedar texture at room temperature and smells intensely nutty when gently warmed.",
+        "places": [
+          {
+            "name": "Karnal Dairy Cooperative Outlets",
+            "type": "Dairy Hub",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Anaj+Mandi+Karnal+Haryana+India"
+          }
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Food_Fair_%282025%29_11.jpg/500px-Food_Fair_%282025%29_11.jpg",
+        "imageAlt": "Murrah A2 Bilona Desi Ghee — Haryana"
       }
     ]
   },
@@ -1773,7 +2074,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Khari Baoli whole spices cardamom"
+        "onlineQuery": "Khari Baoli whole spices cardamom",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Spices1.jpg/500px-Spices1.jpg",
+        "imageAlt": "Khari Baoli Whole Spices & Dry Fruits — Delhi"
       },
       {
         "name": "Curated State Crafts & Handlooms",
@@ -1805,7 +2109,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Women_Making_Batik%2C_Ketelan_crop.jpg/500px-Women_Making_Batik%2C_Ketelan_crop.jpg",
+        "imageAlt": "Curated State Crafts & Handlooms — Delhi"
       },
       {
         "name": "Dariba Kalan Silver & Meenakari Jewelry",
@@ -1831,7 +2138,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/British_Museum_The_Islamic_world_Necklace_Kundan_India_21022019_7703.jpg/500px-British_Museum_The_Islamic_world_Necklace_Kundan_India_21022019_7703.jpg",
+        "imageAlt": "Dariba Kalan Silver & Meenakari Jewelry — Delhi"
       },
       {
         "name": "Rosewater & Artisanal Attars",
@@ -1858,7 +2168,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Minyak_atar_%28attar%29_yang_dijual_di_dataran_puncak_Jabal_Rahmah%2C_Mekah.jpg/500px-Minyak_atar_%28attar%29_yang_dijual_di_dataran_puncak_Jabal_Rahmah%2C_Mekah.jpg",
+        "imageAlt": "Rosewater & Artisanal Attars — Delhi"
       },
       {
         "name": "Old Delhi Chaat & Garam Masala Blends",
@@ -1881,7 +2194,10 @@
             "type": "Historic Wholesale Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Khari+Baoli+Spice+Market+Old+Delhi+India"
           }
-        ]
+        ],
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Garammasalaphoto.jpg/500px-Garammasalaphoto.jpg",
+        "imageAlt": "Old Delhi Chaat & Garam Masala Blends — Delhi"
       }
     ]
   },
@@ -1964,7 +2280,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Banarasi silk saree GI"
+        "onlineQuery": "Banarasi silk saree GI",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/%27Sari%27_from_Varanasi_%28north-central_India%29%2C_silk_and_gold-wrapped_silk_yarn_with_supplementary_weft_brocade.jpg/500px-%27Sari%27_from_Varanasi_%28north-central_India%29%2C_silk_and_gold-wrapped_silk_yarn_with_supplementary_weft_brocade.jpg",
+        "imageAlt": "Banarasi Silk Brocade — Uttar Pradesh"
       },
       {
         "name": "Lucknowi Chikankari",
@@ -1992,7 +2311,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Lucknowi chikankari kurta cotton"
+        "onlineQuery": "Lucknowi chikankari kurta cotton",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Craft_Artisans_of_India_02.jpg/500px-Craft_Artisans_of_India_02.jpg",
+        "imageAlt": "Lucknowi Chikankari — Uttar Pradesh"
       },
       {
         "name": "Kannauj Attar (Mitti & Rose)",
@@ -2021,7 +2343,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Kannauj mitti attar rose sandalwood"
+        "onlineQuery": "Kannauj mitti attar rose sandalwood",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Minyak_atar_%28attar%29_yang_dijual_di_dataran_puncak_Jabal_Rahmah%2C_Mekah.jpg/500px-Minyak_atar_%28attar%29_yang_dijual_di_dataran_puncak_Jabal_Rahmah%2C_Mekah.jpg",
+        "imageAlt": "Kannauj Attar (Mitti & Rose) — Uttar Pradesh"
       },
       {
         "name": "Moradabad Brassware (Pital Nagri)",
@@ -2049,7 +2374,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Moradabad brass urli decor"
+        "onlineQuery": "Moradabad brass urli decor",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Kindi.jpg/500px-Kindi.jpg",
+        "imageAlt": "Moradabad Brassware (Pital Nagri) — Uttar Pradesh"
       },
       {
         "name": "Agra Pietra Dura Marble Inlay",
@@ -2076,7 +2404,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Art_Work_inside_Taj_Mahal_01.JPG/500px-Art_Work_inside_Taj_Mahal_01.JPG",
+        "imageAlt": "Agra Pietra Dura Marble Inlay — Uttar Pradesh"
       },
       {
         "name": "Firozabad Glass & Khurja Pottery",
@@ -2103,7 +2434,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Khurja_Pottery.jpg/500px-Khurja_Pottery.jpg",
+        "imageAlt": "Firozabad Glass & Khurja Pottery — Uttar Pradesh"
       },
       {
         "name": "Bhadohi Hand-Knotted Carpets & Rugs",
@@ -2125,7 +2459,10 @@
             "type": "Carpet Export Hub",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bhadohi+Carpet+Market+Uttar+Pradesh+India"
           }
-        ]
+        ],
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Mantes_carpet_Louvre_OA6610_detail1.jpg/500px-Mantes_carpet_Louvre_OA6610_detail1.jpg",
+        "imageAlt": "Bhadohi Hand-Knotted Carpets & Rugs — Uttar Pradesh"
       },
       {
         "name": "Kalanamak Aromatic Black-Husk Rice",
@@ -2149,7 +2486,10 @@
             "type": "Local Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Golghar+Market+Gorakhpur+Uttar+Pradesh+India"
           }
-        ]
+        ],
+        "bestSeason": "Nov – Jan (New Harvest)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Kalanamak_rice.jpg/500px-Kalanamak_rice.jpg",
+        "imageAlt": "Kalanamak Aromatic Black-Husk Rice — Uttar Pradesh"
       },
       {
         "name": "Agra Petha & Mathura Peda",
@@ -2176,7 +2516,10 @@
             "type": "Historic Sweet Street",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Holi+Gate+Market+Mathura+India"
           }
-        ]
+        ],
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Petha_kesari.JPG/500px-Petha_kesari.JPG",
+        "imageAlt": "Agra Petha & Mathura Peda — Uttar Pradesh"
       },
       {
         "name": "Gorakhpur Terracotta & Saharanpur Woodwork",
@@ -2204,7 +2547,10 @@
             "type": "Woodcarving Hub",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Wood+Carving+Market+Saharanpur+Uttar+Pradesh+India"
           }
-        ]
+        ],
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Bishnupur_Terracotta_Horse_2.JPG/500px-Bishnupur_Terracotta_Horse_2.JPG",
+        "imageAlt": "Gorakhpur Terracotta & Saharanpur Woodwork — Uttar Pradesh"
       }
     ]
   },
@@ -2290,7 +2636,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Jaipur blue pottery ceramic GI"
+        "onlineQuery": "Jaipur blue pottery ceramic GI",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Jaipur_Blue_Pottery_Vase_with_Raja-Rani_Design.jpg/500px-Jaipur_Blue_Pottery_Vase_with_Raja-Rani_Design.jpg",
+        "imageAlt": "Jaipur Blue Pottery — Rajasthan"
       },
       {
         "name": "Bagru & Sanganer Block Prints",
@@ -2324,7 +2673,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Bagru Sanganer block print cotton"
+        "onlineQuery": "Bagru Sanganer block print cotton",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/bd/Woodblock_Printing_Craft_of_Bagh%2C_Madhya_Pradesh%2C_India.jpg/500px-Woodblock_Printing_Craft_of_Bagh%2C_Madhya_Pradesh%2C_India.jpg",
+        "imageAlt": "Bagru & Sanganer Block Prints — Rajasthan"
       },
       {
         "name": "Kota Doria Sarees",
@@ -2352,7 +2704,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Kota Doria saree GI"
+        "onlineQuery": "Kota Doria saree GI",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Genuine_handloom_kota_doria_masterpiece.jpg/500px-Genuine_handloom_kota_doria_masterpiece.jpg",
+        "imageAlt": "Kota Doria Sarees — Rajasthan"
       },
       {
         "name": "Thewa Gold-on-Glass Jewelry",
@@ -2378,7 +2733,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/en/0/0b/Thewa.jpg",
+        "imageAlt": "Thewa Gold-on-Glass Jewelry — Rajasthan"
       },
       {
         "name": "Meenakari & Polki Jewelry",
@@ -2405,7 +2763,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/British_Museum_The_Islamic_world_Necklace_Kundan_India_21022019_7703.jpg/500px-British_Museum_The_Islamic_world_Necklace_Kundan_India_21022019_7703.jpg",
+        "imageAlt": "Meenakari & Polki Jewelry — Rajasthan"
       },
       {
         "name": "Bikaneri Bhujia & Mathania Chili",
@@ -2434,7 +2795,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Bikaneri bhujia GI Mathania chili"
+        "onlineQuery": "Bikaneri bhujia GI Mathania chili",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Shop_selling_Bikaneri_bhujia_in_Jaipur.jpg/500px-Shop_selling_Bikaneri_bhujia_in_Jaipur.jpg",
+        "imageAlt": "Bikaneri Bhujia & Mathania Chili — Rajasthan"
       },
       {
         "name": "Sojat Mehndi (Natural Henna)",
@@ -2458,7 +2822,10 @@
             "type": "Asia's Largest Henna Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sojat+City+Mehndi+Mandi+Pali+Rajasthan+India"
           }
-        ]
+        ],
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Henna_on_foot_in_Morocco.jpg/500px-Henna_on_foot_in_Morocco.jpg",
+        "imageAlt": "Sojat Mehndi (Natural Henna) — Rajasthan"
       },
       {
         "name": "Jaipur Razai (Feather-Light Cotton Quilts)",
@@ -2480,10 +2847,13 @@
             "type": "Iconic Bazaar",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bapu+Bazaar+Jaipur+Rajasthan+India"
           }
-        ]
+        ],
+        "bestSeason": "Oct – Feb (Winter)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Russellquilter.jpg/500px-Russellquilter.jpg",
+        "imageAlt": "Jaipur Razai (Feather-Light Cotton Quilts) — Rajasthan"
       },
       {
-        "name": "Pushkar Damask Rose Water & Gulkand",
+        "name": "Pushkar Damask Rose Water",
         "category": "Beauty & Wellness",
         "giTagged": false,
         "popularOnline": true,
@@ -2503,7 +2873,10 @@
             "type": "Historic Town Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Main+Bazaar+Pushkar+Rajasthan+India"
           }
-        ]
+        ],
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Golab_being_make_in_Meymand_-_Fars_21.jpg/500px-Golab_being_make_in_Meymand_-_Fars_21.jpg",
+        "imageAlt": "Pushkar Damask Rose Water — Rajasthan"
       }
     ]
   },
@@ -2580,7 +2953,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/%27Patola%27_%28ritual_heirloom_cloth%29_from_Gujarat%2C_India%2C_late_18th_or_early_19th_century.jpg/500px-%27Patola%27_%28ritual_heirloom_cloth%29_from_Gujarat%2C_India%2C_late_18th_or_early_19th_century.jpg",
+        "imageAlt": "Patan Patola Double-Ikat Silk — Gujarat"
       },
       {
         "name": "Kutch Ajrakh Block Prints",
@@ -2614,7 +2990,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Kutch ajrakh block print stole GI"
+        "onlineQuery": "Kutch ajrakh block print stole GI",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Ajrak.jpg/500px-Ajrak.jpg",
+        "imageAlt": "Kutch Ajrakh Block Prints — Gujarat"
       },
       {
         "name": "Jamnagar Bandhani Tie-Dye",
@@ -2642,7 +3021,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Jamnagar bandhani dupatta GI"
+        "onlineQuery": "Jamnagar bandhani dupatta GI",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Bandhani_print_open.JPG/500px-Bandhani_print_open.JPG",
+        "imageAlt": "Jamnagar Bandhani Tie-Dye — Gujarat"
       },
       {
         "name": "Rogan Art & Kutchi Mirrorwork",
@@ -2668,7 +3050,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Rogan-art-Tree-of-Life-Abdul-Gafur-Khatri-29-12-2013.jpg/500px-Rogan-art-Tree-of-Life-Abdul-Gafur-Khatri-29-12-2013.jpg",
+        "imageAlt": "Rogan Art & Kutchi Mirrorwork — Gujarat"
       },
       {
         "name": "Gir Kesar Mango, Unjha Cumin & Khakhra",
@@ -2697,7 +3082,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Unjha cumin seeds methi khakhra"
+        "onlineQuery": "Unjha cumin seeds methi khakhra",
+        "bestSeason": "Apr – Jun (Summer)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Mangos_-_single_and_halved.jpg/500px-Mangos_-_single_and_halved.jpg",
+        "imageAlt": "Gir Kesar Mango, Unjha Cumin & Khakhra — Gujarat"
       },
       {
         "name": "Surat Diamond & Fine Jewelry",
@@ -2723,7 +3111,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Diamant_gisements.jpg/500px-Diamant_gisements.jpg",
+        "imageAlt": "Surat Diamond & Fine Jewelry — Gujarat"
       },
       {
         "name": "Gir A2 Bilona Cow Ghee",
@@ -2744,10 +3135,13 @@
             "type": "Farm Cooperative",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Junagadh+Main+Market+Gujarat+India"
           }
-        ]
+        ],
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Food_Fair_%282025%29_11.jpg/500px-Food_Fair_%282025%29_11.jpg",
+        "imageAlt": "Gir A2 Bilona Cow Ghee — Gujarat"
       },
       {
-        "name": "Unjha Isabgol (Psyllium Husk) & Fennel Seeds",
+        "name": "Unjha Isabgol (Psyllium Husk)",
         "category": "Beauty & Wellness",
         "giTagged": false,
         "popularOnline": true,
@@ -2768,33 +3162,59 @@
             "type": "Global Spice Exchange",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Unjha+APMC+Market+Mehsana+Gujarat+India"
           }
-        ]
+        ],
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Plantago_afra_kz6.jpg/500px-Plantago_afra_kz6.jpg",
+        "imageAlt": "Unjha Isabgol (Psyllium Husk) — Gujarat"
       },
       {
-        "name": "Kachchh Handwoven Wool Shawls & Sankheda Wood",
+        "name": "Kachchh Handwoven Wool Shawls",
         "category": "Textiles",
         "giTagged": true,
         "popularOnline": true,
-        "onlineQuery": "Kutchi handloom shawl Bhujodi GI",
+        "onlineQuery": "Kutchi handloom wool shawl Bhujodi GI",
         "exportHighlight": "Artisan Wool Export — Europe & Japan",
         "priceRange": "₹1,400 – ₹12,500",
+        "bestSeason": "Oct – Mar (Rann Utsav)",
         "trails": [
-          "amazon-bestsellers"
+          "amazon-bestsellers",
+          "global-exports"
         ],
-        "description": "Graphic diamond-and-dot woollen and kala-cotton shawls handwoven by Vankar artisans of Bhujodi alongside jewel-bright lacquered Sankheda woodware turned on traditional hand lathes.",
+        "description": "Graphic GI-tagged diamond-and-dot woollen and kala-cotton shawls handwoven by Vankar artisans of Bhujodi using extra-weft tapestry motifs and natural dyes.",
         "buyingTip": "Check the reverse face of Bhujodi weaves for neat extra-weft floating accents and buy directly from cooperative weaver homes.",
         "places": [
           {
             "name": "Bhujodi Weavers Village",
             "type": "Weaving Village",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bhujodi+Village+Kutch+Gujarat+India"
-          },
+          }
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Young_girl_in_shawl.jpg/500px-Young_girl_in_shawl.jpg",
+        "imageAlt": "Kachchh Handwoven Wool Shawls — Gujarat"
+      },
+      {
+        "name": "Sankheda Lacquered Woodcraft",
+        "category": "Handicrafts",
+        "giTagged": true,
+        "popularOnline": false,
+        "onlineQuery": "",
+        "exportHighlight": "Heritage Furniture Export — Global Diaspora",
+        "priceRange": "₹1,200 – ₹38,000",
+        "bestSeason": "Year-round",
+        "trails": [
+          "metal-stone"
+        ],
+        "description": "Jewel-bright maroon, emerald, and gold lacquered teak stools, swings, and side tables lathe-turned by hand in Sankheda and finished with glossy natural lacquer and tin-foil brushwork.",
+        "buyingTip": "Look for warm luminous metallic brushwork sealed smoothly beneath multiple coats of natural lacquer.",
+        "places": [
           {
             "name": "Sankheda Furniture Market",
             "type": "Craft Town",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sankheda+Furniture+Market+Chhota+Udepur+Gujarat+India"
           }
-        ]
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Sankheda_furniture_in_a_living_room_setting.jpg/500px-Sankheda_furniture_in_a_living_room_setting.jpg",
+        "imageAlt": "Sankheda Lacquered Woodcraft — Gujarat"
       }
     ]
   },
@@ -2867,7 +3287,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Painted_prayers%2C_Warli_paintings%2C_at_Sanskriti_Kendra%2C_Anandagram%2C_New_Delhi.jpg/500px-Painted_prayers%2C_Warli_paintings%2C_at_Sanskriti_Kendra%2C_Anandagram%2C_New_Delhi.jpg",
+        "imageAlt": "Silvassa Warli Art & Tribal Bamboo Craft — Dadra & Nagar Haveli and Daman & Diu"
       },
       {
         "name": "Diu Palm-Leaf Weaving & Coir Craft",
@@ -2893,7 +3316,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Warp_and_weft_2.jpg",
+        "imageAlt": "Diu Palm-Leaf Weaving & Coir Craft — Dadra & Nagar Haveli and Daman & Diu"
       },
       {
         "name": "Daman Coastal Textiles & Handloom Mats",
@@ -2920,7 +3346,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/CottonPlant.JPG/500px-CottonPlant.JPG",
+        "imageAlt": "Daman Coastal Textiles & Handloom Mats — Dadra & Nagar Haveli and Daman & Diu"
       },
       {
         "name": "Coastal Spiced Cashews & Kokum Syrup",
@@ -2947,10 +3376,13 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Cashew_apples.jpg/500px-Cashew_apples.jpg",
+        "imageAlt": "Coastal Spiced Cashews & Kokum Syrup — Dadra & Nagar Haveli and Daman & Diu"
       },
       {
-        "name": "Silvassa Wild Forest Honey & Tribal Crafts",
+        "name": "Silvassa Wild Forest Honey",
         "category": "Spices & Food",
         "giTagged": false,
         "popularOnline": true,
@@ -2969,7 +3401,10 @@
             "type": "Local Cooperative",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Khanvel+Market+Silvassa+India"
           }
-        ]
+        ],
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Runny_hunny.jpg/500px-Runny_hunny.jpg",
+        "imageAlt": "Silvassa Wild Forest Honey — Dadra & Nagar Haveli and Daman & Diu"
       }
     ]
   },
@@ -3058,7 +3493,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Paithani_Bridal_Sari_LACMA_M.75.4.23_%282_of_2%29.jpg/500px-Paithani_Bridal_Sari_LACMA_M.75.4.23_%282_of_2%29.jpg",
+        "imageAlt": "Paithani Handloom Sarees — Maharashtra"
       },
       {
         "name": "Kolhapuri Leather Chappals",
@@ -3086,7 +3524,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Kolhapuri leather chappal GI"
+        "onlineQuery": "Kolhapuri leather chappal GI",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Indian_chappal%2C_Kolhapur%2C_late_20th_century_-_Bata_Shoe_Museum_-_DSC00445.JPG/500px-Indian_chappal%2C_Kolhapur%2C_late_20th_century_-_Bata_Shoe_Museum_-_DSC00445.JPG",
+        "imageAlt": "Kolhapuri Leather Chappals — Maharashtra"
       },
       {
         "name": "Warli Tribal Paintings",
@@ -3113,7 +3554,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Warli painting framed art"
+        "onlineQuery": "Warli painting framed art",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Painted_prayers%2C_Warli_paintings%2C_at_Sanskriti_Kendra%2C_Anandagram%2C_New_Delhi.jpg/500px-Painted_prayers%2C_Warli_paintings%2C_at_Sanskriti_Kendra%2C_Anandagram%2C_New_Delhi.jpg",
+        "imageAlt": "Warli Tribal Paintings — Maharashtra"
       },
       {
         "name": "Solapur Jacquard Chaddar & Towels",
@@ -3141,7 +3585,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Solapur cotton chaddar GI"
+        "onlineQuery": "Solapur cotton chaddar GI",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Zusammengelegte_Handt%C3%BCcher.jpg/500px-Zusammengelegte_Handt%C3%BCcher.jpg",
+        "imageAlt": "Solapur Jacquard Chaddar & Towels — Maharashtra"
       },
       {
         "name": "Ratnagiri Alphonso & Kolhapuri Masala",
@@ -3170,7 +3617,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Ratnagiri Alphonso pulp Kolhapuri masala"
+        "onlineQuery": "Ratnagiri Alphonso pulp Kolhapuri masala",
+        "bestSeason": "Apr – Jun (Summer)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Indian_chappal%2C_Kolhapur%2C_late_20th_century_-_Bata_Shoe_Museum_-_DSC00445.JPG/500px-Indian_chappal%2C_Kolhapur%2C_late_20th_century_-_Bata_Shoe_Museum_-_DSC00445.JPG",
+        "imageAlt": "Ratnagiri Alphonso & Kolhapuri Masala — Maharashtra"
       },
       {
         "name": "Himroo Shawls (Aurangabad)",
@@ -3196,7 +3646,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Himroo.jpg/500px-Himroo.jpg",
+        "imageAlt": "Himroo Shawls (Aurangabad) — Maharashtra"
       },
       {
         "name": "Sangli & Waigaon Turmeric (Haldi)",
@@ -3225,7 +3678,10 @@
             "type": "Wholesale Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mahatma+Phule+Mandai+Pune+Maharashtra+India"
           }
-        ]
+        ],
+        "bestSeason": "Feb – Apr (Harvest)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Turmeric_inflorescence.jpg/500px-Turmeric_inflorescence.jpg",
+        "imageAlt": "Sangli & Waigaon Turmeric (Haldi) — Maharashtra"
       },
       {
         "name": "Lonavala Chikki & Mahabaleshwar Strawberry",
@@ -3252,7 +3708,10 @@
             "type": "Fruit & Preserve Hub",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mapro+Garden+Mahabaleshwar+Maharashtra+India"
           }
-        ]
+        ],
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Peanut_Chikki.JPG/500px-Peanut_Chikki.JPG",
+        "imageAlt": "Lonavala Chikki & Mahabaleshwar Strawberry — Maharashtra"
       },
       {
         "name": "Nagpur Oranges & Nashik Valley Raisins",
@@ -3281,7 +3740,10 @@
             "type": "Vineyard District",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sula+Vineyards+Nashik+Maharashtra+India"
           }
-        ]
+        ],
+        "bestSeason": "Nov – Feb (Winter)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Oranges_-_whole-halved-segment.jpg/500px-Oranges_-_whole-halved-segment.jpg",
+        "imageAlt": "Nagpur Oranges & Nashik Valley Raisins — Maharashtra"
       }
     ]
   },
@@ -3354,7 +3816,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Azulejos_Parque_Eduardo_VII-2.jpg/500px-Azulejos_Parque_Eduardo_VII-2.jpg",
+        "imageAlt": "Hand-Painted Azulejo Ceramic Tiles — Goa"
       },
       {
         "name": "Goan Kunbi Handloom Cotton",
@@ -3381,7 +3846,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Loom_2%2C_Lesbos_%28Skala_Sykamias%29.jpg/500px-Loom_2%2C_Lesbos_%28Skala_Sykamias%29.jpg",
+        "imageAlt": "Goan Kunbi Handloom Cotton — Goa"
       },
       {
         "name": "Goan Bebinca & Khola Red Chili",
@@ -3408,7 +3876,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Nov – Mar (Harvest)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Bebinca_com_gelado.jpg/500px-Bebinca_com_gelado.jpg",
+        "imageAlt": "Goan Bebinca & Khola Red Chili — Goa"
       },
       {
         "name": "Roasted Goan Cashews & Recheado Paste",
@@ -3437,7 +3908,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Goan roasted cashews W240 recheado masala"
+        "onlineQuery": "Goan roasted cashews W240 recheado masala",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Cashew_apples.jpg/500px-Cashew_apples.jpg",
+        "imageAlt": "Roasted Goan Cashews & Recheado Paste — Goa"
       },
       {
         "name": "Goan Kokum Agal & Mankurad Mango",
@@ -3460,7 +3934,34 @@
             "type": "Historic Weekly Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mapusa+Municipal+Market+Goa+India"
           }
-        ]
+        ],
+        "bestSeason": "Apr – Jun (Summer)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Garcinia_indica_-_fruits%2C_seeds%2C_pulp_and_rinds.jpg/500px-Garcinia_indica_-_fruits%2C_seeds%2C_pulp_and_rinds.jpg",
+        "imageAlt": "Goan Kokum Agal & Mankurad Mango — Goa"
+      },
+      {
+        "name": "Goan Cashew Feni",
+        "category": "Spices & Food",
+        "giTagged": true,
+        "popularOnline": false,
+        "onlineQuery": "",
+        "exportHighlight": "Craft Spirit Export — EU & UK",
+        "priceRange": "₹450 – ₹1,800 / bottle",
+        "bestSeason": "Mar – May (Distillation)",
+        "trails": [
+          "spice-tea"
+        ],
+        "description": "India's first GI-tagged heritage spirit, traditionally double-distilled inside copper pots from naturally fermented ripe cashew apples harvested across Goan orchards each spring.",
+        "buyingTip": "Purchase state-sealed glass bottles displaying the official Goa GI Feni hologram; check airline/interstate liquor carry limits before traveling.",
+        "places": [
+          {
+            "name": "Fontainhas & Panjim Heritage Wine Shops",
+            "type": "Licensed Merchant",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cazulo+Feni+Distillery+Cansaulim+Goa+India"
+          }
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Cashew_apples.jpg/500px-Cashew_apples.jpg",
+        "imageAlt": "Goan Cashew Feni — Goa"
       }
     ]
   },
@@ -3541,7 +4042,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Chanderi Maheshwari saree GI"
+        "onlineQuery": "Chanderi Maheshwari saree GI",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Chanderi_Silk_Sari_outside_a_village_home_in_Pranpur._%287045778685%29.jpg/500px-Chanderi_Silk_Sari_outside_a_village_home_in_Pranpur._%287045778685%29.jpg",
+        "imageAlt": "Chanderi & Maheshwari Sarees — Madhya Pradesh"
       },
       {
         "name": "Bagh Hand Block Prints",
@@ -3570,7 +4074,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Bagh block print cotton stole"
+        "onlineQuery": "Bagh block print cotton stole",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Traditional_Bagh_hand_block_print_master_craftsman-artisan-artist_Mohammed_Bilal_Khatri%2C_Madhya_Pradesh%2C_India.jpg/500px-Traditional_Bagh_hand_block_print_master_craftsman-artisan-artist_Mohammed_Bilal_Khatri%2C_Madhya_Pradesh%2C_India.jpg",
+        "imageAlt": "Bagh Hand Block Prints — Madhya Pradesh"
       },
       {
         "name": "Gond Paintings (Pardhan Art)",
@@ -3596,7 +4103,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Gond_art_of_India_MG_8704.jpg/500px-Gond_art_of_India_MG_8704.jpg",
+        "imageAlt": "Gond Paintings (Pardhan Art) — Madhya Pradesh"
       },
       {
         "name": "Ratlami Sev & Malwa Spices",
@@ -3624,34 +4134,59 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Ratlami laung sev GI"
+        "onlineQuery": "Ratlami laung sev GI",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Sev_2013-12-01_16-57.jpg/500px-Sev_2013-12-01_16-57.jpg",
+        "imageAlt": "Ratlami Sev & Malwa Spices — Madhya Pradesh"
       },
       {
-        "name": "Bhairavgarh Batik & Bell Metal (Tikamgarh)",
-        "category": "Handicrafts",
+        "name": "Bhairavgarh Wax-Resist Batik",
+        "category": "Textiles",
         "giTagged": true,
+        "popularOnline": false,
+        "onlineQuery": "",
         "exportHighlight": "",
-        "priceRange": "₹600 – ₹6,500",
+        "priceRange": "₹650 – ₹4,200",
+        "bestSeason": "Year-round",
         "trails": [
           "block-dye",
-          "metal-stone"
+          "travel-gifts"
         ],
-        "description": "Crackle-textured wax-resist batik textiles from Ujjain's Bhairavgarh cluster alongside resonant bronze oil lamps and figurines cast using ancestral sand-and-clay molds in Tikamgarh.",
+        "description": "Crackle-textured GI-tagged wax-resist batik sarees, dupattas, and cotton yardage created along the Shipra river in Ujjain's historic Bhairavgarh cluster.",
         "buyingTip": "Real wax batik displays natural branching crackle lines visible identically front and back, unlike flat machine marbling.",
         "places": [
           {
             "name": "Bhairavgarh Batik Cluster (Ujjain)",
             "type": "Craft Village",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bhairavgarh+Batik+Print+Village+Ujjain+India"
-          },
+          }
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Batik_Trusmi_Cirebon_%2823%29.jpg/500px-Batik_Trusmi_Cirebon_%2823%29.jpg",
+        "imageAlt": "Bhairavgarh Wax-Resist Batik — Madhya Pradesh"
+      },
+      {
+        "name": "Tikamgarh Bell Metalware",
+        "category": "Handicrafts",
+        "giTagged": true,
+        "popularOnline": false,
+        "onlineQuery": "",
+        "exportHighlight": "",
+        "priceRange": "₹950 – ₹11,000",
+        "bestSeason": "Year-round",
+        "trails": [
+          "metal-stone"
+        ],
+        "description": "Resonant GI-tagged bronze oil lamps, temple bells, and tribal figurines cast using ancestral clay-and-sand molds by Bundelkhand metalworkers in Tikamgarh.",
+        "buyingTip": "Tap bell-metal pieces lightly—authentic high-tin bronze rings clearly and feels denser than brass-plated castings.",
+        "places": [
           {
-            "name": "Mrignayani Emporium (Indore)",
+            "name": "Mrignayani Emporium (Bhopal & Indore)",
             "type": "Government Emporium",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mrignayani+Emporium+Indore+Madhya+Pradesh+India"
           }
         ],
-        "popularOnline": false,
-        "onlineQuery": ""
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Malik_E_Maidan.jpg/500px-Malik_E_Maidan.jpg",
+        "imageAlt": "Tikamgarh Bell Metalware — Madhya Pradesh"
       },
       {
         "name": "MP Sharbati Wheat (Sehore)",
@@ -3673,7 +4208,10 @@
             "type": "Grain Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sehore+Mandi+Madhya+Pradesh+India"
           }
-        ]
+        ],
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Vehn%C3%A4pelto_6.jpg/500px-Vehn%C3%A4pelto_6.jpg",
+        "imageAlt": "MP Sharbati Wheat (Sehore) — Madhya Pradesh"
       },
       {
         "name": "Morena Sesame Gajak & Indori Jeeravan Masala",
@@ -3701,7 +4239,10 @@
             "type": "Town Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Morena+Main+Market+Madhya+Pradesh+India"
           }
-        ]
+        ],
+        "bestSeason": "Oct – Feb (Winter)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Gachak.JPG/500px-Gachak.JPG",
+        "imageAlt": "Morena Sesame Gajak & Indori Jeeravan Masala — Madhya Pradesh"
       }
     ]
   },
@@ -3775,7 +4316,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Malik_E_Maidan.jpg/500px-Malik_E_Maidan.jpg",
+        "imageAlt": "Bastar Dhokra Bell Metal — Chhattisgarh"
       },
       {
         "name": "Champa Kosa Silk",
@@ -3802,7 +4346,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Tussore_Sarees_-_Phulia_2016-11-12_1891.JPG/500px-Tussore_Sarees_-_Phulia_2016-11-12_1891.JPG",
+        "imageAlt": "Champa Kosa Silk — Chhattisgarh"
       },
       {
         "name": "Bastar Wrought Iron Craft",
@@ -3830,7 +4377,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Balcon_d%27un_immeuble_parisien.jpg/500px-Balcon_d%27un_immeuble_parisien.jpg",
+        "imageAlt": "Bastar Wrought Iron Craft — Chhattisgarh"
       },
       {
         "name": "Jeeraphool & Nagri Dubraj Aromatic Rice",
@@ -3857,7 +4407,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Nov – Jan (New Harvest)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Half_a_cup_of_rice._Brown_rice_is_the_best_choice.JPG/500px-Half_a_cup_of_rice._Brown_rice_is_the_best_choice.JPG",
+        "imageAlt": "Jeeraphool & Nagri Dubraj Aromatic Rice — Chhattisgarh"
       },
       {
         "name": "Bastar Forest Honey, Tamarind & Mahua",
@@ -3880,7 +4433,10 @@
             "type": "Tribal Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Jagdalpur+Main+Market+Bastar+Chhattisgarh+India"
           }
-        ]
+        ],
+        "bestSeason": "Apr – Jun (Summer)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Runny_hunny.jpg/500px-Runny_hunny.jpg",
+        "imageAlt": "Bastar Forest Honey, Tamarind & Mahua — Chhattisgarh"
       }
     ]
   },
@@ -3960,7 +4516,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Madhubani painting handmade GI"
+        "onlineQuery": "Madhubani painting handmade GI",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Madhubani_Mahavidyas.jpg/500px-Madhubani_Mahavidyas.jpg",
+        "imageAlt": "Madhubani (Mithila) Paintings — Bihar"
       },
       {
         "name": "Bhagalpuri Tussar Silk",
@@ -3988,7 +4547,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Bhagalpuri tussar silk saree GI"
+        "onlineQuery": "Bhagalpuri tussar silk saree GI",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Tussore_Sarees_-_Phulia_2016-11-12_1891.JPG/500px-Tussore_Sarees_-_Phulia_2016-11-12_1891.JPG",
+        "imageAlt": "Bhagalpuri Tussar Silk — Bihar"
       },
       {
         "name": "Mithila Makhana (Popped Fox Nuts)",
@@ -4017,60 +4579,109 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Mithila makhana GI fox nuts"
+        "onlineQuery": "Mithila makhana GI fox nuts",
+        "bestSeason": "Sep – Dec (Harvest)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Junicho-Gata_lagoon_Euryale_feroxe_habitat_07.jpg/500px-Junicho-Gata_lagoon_Euryale_feroxe_habitat_07.jpg",
+        "imageAlt": "Mithila Makhana (Popped Fox Nuts) — Bihar"
       },
       {
-        "name": "Sujani Quilts & Sikki Grass Craft",
-        "category": "Handicrafts",
+        "name": "Sujani Embroidery Quilts",
+        "category": "Textiles",
         "giTagged": true,
+        "popularOnline": false,
+        "onlineQuery": "",
         "exportHighlight": "",
-        "priceRange": "₹450 – ₹12,000",
+        "priceRange": "₹1,200 – ₹12,000",
+        "bestSeason": "Year-round",
         "trails": [
           "travel-gifts"
         ],
-        "description": "Narrative running-stitch quilts embroidered from layered vintage cottons by women artisans of Muzaffarpur, paired with golden coiled baskets and ceremonial boxes woven from riverine sikki grass.",
-        "buyingTip": "Check that Sujani story panels are stitched cleanly through multiple cotton layers with fine tiny running stitches rather than machine quilting.",
+        "description": "GI-tagged narrative running-stitch quilts embroidered from layered cotton fabrics by women artisans of Muzaffarpur to depict village scenes, flora, and social stories.",
+        "buyingTip": "Check that story panels are stitched cleanly through multiple cotton layers with fine tiny running stitches rather than machine quilting.",
         "places": [
           {
             "name": "Bhusura Village (Muzaffarpur)",
             "type": "Artisan Cooperative",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Muzaffarpur+Sujani+Craft+Market+Bihar+India"
-          },
+          }
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Russellquilter.jpg/500px-Russellquilter.jpg",
+        "imageAlt": "Sujani Embroidery Quilts — Bihar"
+      },
+      {
+        "name": "Sikki Grass Woven Baskets",
+        "category": "Handicrafts",
+        "giTagged": true,
+        "popularOnline": false,
+        "onlineQuery": "",
+        "exportHighlight": "",
+        "priceRange": "₹420 – ₹2,800",
+        "bestSeason": "Year-round",
+        "trails": [
+          "travel-gifts"
+        ],
+        "description": "Golden coiled boxes, trays, and ceremonial figurines hand-stitched by Mithila women from sun-dried riverine sikki grass wrapped tightly with dyed munj fibers.",
+        "buyingTip": "Well-cured sikki feels smoothly polished and glows warm honey-gold without brittle broken stalks.",
+        "places": [
           {
             "name": "Bihar Museum Shop (Patna)",
             "type": "Museum Shop",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bihar+Museum+Bailey+Road+Patna+India"
           }
         ],
-        "popularOnline": false,
-        "onlineQuery": ""
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Woman_weaving_baskets_near_Lake_Ossa.jpg/500px-Woman_weaving_baskets_near_Lake_Ossa.jpg",
+        "imageAlt": "Sikki Grass Woven Baskets — Bihar"
       },
       {
-        "name": "Silao Khaja & Muzaffarpur Lac Bangles",
+        "name": "Silao Khaja",
         "category": "Spices & Food",
         "giTagged": true,
+        "popularOnline": true,
+        "onlineQuery": "Silao khaja Bihar GI sweet",
         "exportHighlight": "",
-        "priceRange": "₹180 – ₹650",
+        "priceRange": "₹180 – ₹520 / box",
+        "bestSeason": "Year-round",
         "trails": [
           "spice-tea",
+          "amazon-bestsellers",
           "travel-gifts"
         ],
-        "description": "Famous since Buddhist antiquity in Nalanda, GI-tagged Silao khaja stacks 52 whisper-thin crisp pastry layers dipped in light cardamom syrup—accompanied across Bihar by sparkling stone-studded lac bangles.",
+        "description": "Famous since Buddhist antiquity in Nalanda, GI-tagged Silao khaja stacks 52 whisper-thin crisp pastry layers dipped in light cardamom syrup.",
         "buyingTip": "Buy freshly fried khaja directly in Silao between Nalanda and Rajgir for the crispiest, least soggy layers.",
         "places": [
           {
             "name": "Silao Khaja Market (Nalanda)",
             "type": "Historic Sweet Town",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Silao+Khaja+Market+Nalanda+Bihar+India"
-          },
+          }
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Baleswari_khaja_pheni_Oriya_cuisine.jpg/500px-Baleswari_khaja_pheni_Oriya_cuisine.jpg",
+        "imageAlt": "Silao Khaja — Bihar"
+      },
+      {
+        "name": "Muzaffarpur Lac Bangles",
+        "category": "Jewelry",
+        "giTagged": false,
+        "popularOnline": true,
+        "onlineQuery": "Muzaffarpur handmade lac bangles bridal",
+        "exportHighlight": "",
+        "priceRange": "₹220 – ₹1,400 / set",
+        "bestSeason": "Year-round",
+        "trails": [
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Vibrant bridal and festive bangles sculpted over charcoal flames from natural forest lac resin and inlaid by hand with shimmering stones, beads, and brass filigree.",
+        "buyingTip": "Real lac bangles feel warm against skin rather than cold like glass or brittle acrylic; carry inside rigid bangle boxes.",
+        "places": [
           {
             "name": "Motijheel Market (Muzaffarpur)",
             "type": "Town Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Motijheel+Market+Muzaffarpur+Bihar+India"
           }
         ],
-        "popularOnline": false,
-        "onlineQuery": ""
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Women_wearing_bangles_in_Chittagong_%2802%29.jpg/500px-Women_wearing_bangles_in_Chittagong_%2802%29.jpg",
+        "imageAlt": "Muzaffarpur Lac Bangles — Bihar"
       },
       {
         "name": "Muzaffarpur Shahi Litchi Honey & Sattu",
@@ -4099,7 +4710,10 @@
             "type": "Historic Bazaar",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Patna+Market+Ashok+Rajpath+Bihar+India"
           }
-        ]
+        ],
+        "bestSeason": "Apr – Jun (Summer)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Litchi_chinensis_fruits.JPG/500px-Litchi_chinensis_fruits.JPG",
+        "imageAlt": "Muzaffarpur Shahi Litchi Honey & Sattu — Bihar"
       },
       {
         "name": "Bhagalpuri Katarni Aromatic Rice",
@@ -4122,7 +4736,10 @@
             "type": "Wholesale Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bhagalpur+Main+Market+Bihar+India"
           }
-        ]
+        ],
+        "bestSeason": "Nov – Jan (New Harvest)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Half_a_cup_of_rice._Brown_rice_is_the_best_choice.JPG/500px-Half_a_cup_of_rice._Brown_rice_is_the_best_choice.JPG",
+        "imageAlt": "Bhagalpuri Katarni Aromatic Rice — Bihar"
       }
     ]
   },
@@ -4196,7 +4813,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Sohrai_painting%2C_Jharkhand.jpg/500px-Sohrai_painting%2C_Jharkhand.jpg",
+        "imageAlt": "Sohrai & Khovar Paintings — Jharkhand"
       },
       {
         "name": "Kuchai Organic Tussar Silk",
@@ -4223,7 +4843,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Tussore_Sarees_-_Phulia_2016-11-12_1891.JPG/500px-Tussore_Sarees_-_Phulia_2016-11-12_1891.JPG",
+        "imageAlt": "Kuchai Organic Tussar Silk — Jharkhand"
       },
       {
         "name": "Santhali Paitkar Scroll Art",
@@ -4249,10 +4872,13 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Jadupatua_painting.jpg/500px-Jadupatua_painting.jpg",
+        "imageAlt": "Santhali Paitkar Scroll Art — Jharkhand"
       },
       {
-        "name": "Jharkhand Lac Bangles & Wild Forest Honey",
+        "name": "Jharkhand Handcrafted Lac Bangles",
         "category": "Jewelry",
         "giTagged": false,
         "exportHighlight": "Natural Lac Resin Export — Global Markets",
@@ -4276,10 +4902,13 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Women_wearing_bangles_in_Chittagong_%2802%29.jpg/500px-Women_wearing_bangles_in_Chittagong_%2802%29.jpg",
+        "imageAlt": "Jharkhand Handcrafted Lac Bangles — Jharkhand"
       },
       {
-        "name": "Jharkhand Chironji Nuts & Wild Lac Crafts",
+        "name": "Chironji Forest Nuts & Wild Honey",
         "category": "Spices & Food",
         "giTagged": false,
         "popularOnline": true,
@@ -4299,7 +4928,10 @@
             "type": "Local Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Upper+Bazaar+Ranchi+Jharkhand+India"
           }
-        ]
+        ],
+        "bestSeason": "Apr – Jun (Summer)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Runny_hunny.jpg/500px-Runny_hunny.jpg",
+        "imageAlt": "Chironji Forest Nuts & Wild Honey — Jharkhand"
       }
     ]
   },
@@ -4380,7 +5012,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Darjeeling first flush tea GI"
+        "onlineQuery": "Darjeeling first flush tea GI",
+        "bestSeason": "Mar – May (First Flush)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Darjeeling%2C_India%2C_Darjeeling_tea_in_variety%2C_Black_tea.jpg/500px-Darjeeling%2C_India%2C_Darjeeling_tea_in_variety%2C_Black_tea.jpg",
+        "imageAlt": "Darjeeling First & Second Flush Tea — West Bengal"
       },
       {
         "name": "Baluchari & Kantha Silk Sarees",
@@ -4412,7 +5047,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Baluchari_saree_of_Bishnupur_DSC06029.jpg/500px-Baluchari_saree_of_Bishnupur_DSC06029.jpg",
+        "imageAlt": "Baluchari & Kantha Silk Sarees — West Bengal"
       },
       {
         "name": "Bankura Terracotta & Bikna Dokra",
@@ -4440,7 +5078,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Bankura terracotta horse Dokra"
+        "onlineQuery": "Bankura terracotta horse Dokra",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Bishnupur_Terracotta_Horse_2.JPG/500px-Bishnupur_Terracotta_Horse_2.JPG",
+        "imageAlt": "Bankura Terracotta & Bikna Dokra — West Bengal"
       },
       {
         "name": "Shantiniketan Leather Goods",
@@ -4468,7 +5109,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Shantiniketan embossed leather bag GI"
+        "onlineQuery": "Shantiniketan embossed leather bag GI",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Leathertools.jpg/500px-Leathertools.jpg",
+        "imageAlt": "Shantiniketan Leather Goods — West Bengal"
       },
       {
         "name": "Gobindobhog Rice, Nolen Gur & Sundarban Honey",
@@ -4496,7 +5140,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Gobindobhog rice Sundarban honey nolen gur"
+        "onlineQuery": "Gobindobhog rice Sundarban honey nolen gur",
+        "bestSeason": "Oct – Feb (Winter)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Half_a_cup_of_rice._Brown_rice_is_the_best_choice.JPG/500px-Half_a_cup_of_rice._Brown_rice_is_the_best_choice.JPG",
+        "imageAlt": "Gobindobhog Rice, Nolen Gur & Sundarban Honey — West Bengal"
       },
       {
         "name": "Bengal Jamdani & Tangail Muslin",
@@ -4522,7 +5169,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/%E0%A6%9C%E0%A6%BE%E0%A6%AE%E0%A6%A6%E0%A6%BE%E0%A6%A8%E0%A6%BF_%E0%A6%B6%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF.jpg/500px-%E0%A6%9C%E0%A6%BE%E0%A6%AE%E0%A6%A6%E0%A6%BE%E0%A6%A8%E0%A6%BF_%E0%A6%B6%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF.jpg",
+        "imageAlt": "Bengal Jamdani & Tangail Muslin — West Bengal"
       },
       {
         "name": "Bengal Kasundi & Kachi Ghani Mustard Oil",
@@ -4545,7 +5195,10 @@
             "type": "Historic Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=New+Market+Hogg+Market+Kolkata+West+Bengal+India"
           }
-        ]
+        ],
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Mustard.JPG/500px-Mustard.JPG",
+        "imageAlt": "Bengal Kasundi & Kachi Ghani Mustard Oil — West Bengal"
       },
       {
         "name": "Joynagar Moa & Bardhaman Mihidana",
@@ -4567,7 +5220,10 @@
             "type": "Government Emporium",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Biswa+Bangla+Store+Park+Street+Kolkata+India"
           }
-        ]
+        ],
+        "bestSeason": "Oct – Feb (Winter)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Indian_Sweets_Vark.jpg/500px-Indian_Sweets_Vark.jpg",
+        "imageAlt": "Joynagar Moa & Bardhaman Mihidana — West Bengal"
       }
     ]
   },
@@ -4643,7 +5299,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Sambalpuri ikat saree GI"
+        "onlineQuery": "Sambalpuri ikat saree GI",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Sambalpuri_saree1.jpg/500px-Sambalpuri_saree1.jpg",
+        "imageAlt": "Sambalpuri Ikat (Bandha) — Odisha"
       },
       {
         "name": "Cuttack Silver Filigree (Tarakasi)",
@@ -4671,7 +5330,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Cuttack silver filigree tarakasi earrings"
+        "onlineQuery": "Cuttack silver filigree tarakasi earrings",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Portuguese_filigree_intricate_work.jpg/500px-Portuguese_filigree_intricate_work.jpg",
+        "imageAlt": "Cuttack Silver Filigree (Tarakasi) — Odisha"
       },
       {
         "name": "Raghurajpur Pattachitra & Pipli Appliqué",
@@ -4698,7 +5360,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Odisha_Pattachitara_Depicting_Unconditional_Love_between_Radha_Krushna.jpg/500px-Odisha_Pattachitara_Depicting_Unconditional_Love_between_Radha_Krushna.jpg",
+        "imageAlt": "Raghurajpur Pattachitra & Pipli Appliqué — Odisha"
       },
       {
         "name": "Kandhamal Organic Turmeric (Haldi)",
@@ -4727,7 +5392,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Kandhamal GI organic turmeric powder"
+        "onlineQuery": "Kandhamal GI organic turmeric powder",
+        "bestSeason": "Feb – Apr (Harvest)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Turmeric_inflorescence.jpg/500px-Turmeric_inflorescence.jpg",
+        "imageAlt": "Kandhamal Organic Turmeric (Haldi) — Odisha"
       },
       {
         "name": "Koraput Kalajeera Rice",
@@ -4755,7 +5423,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Koraput Kalajeera black rice GI"
+        "onlineQuery": "Koraput Kalajeera black rice GI",
+        "bestSeason": "Nov – Jan (New Harvest)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Half_a_cup_of_rice._Brown_rice_is_the_best_choice.JPG/500px-Half_a_cup_of_rice._Brown_rice_is_the_best_choice.JPG",
+        "imageAlt": "Koraput Kalajeera Rice — Odisha"
       },
       {
         "name": "Koraput Organic Highland Coffee",
@@ -4778,35 +5449,59 @@
             "type": "Specialty Roastery",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Koraput+Coffee+Bhubaneswar+Odisha+India"
           }
-        ]
+        ],
+        "bestSeason": "Nov – Feb (Harvest)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Latte_and_dark_coffee.jpg/500px-Latte_and_dark_coffee.jpg",
+        "imageAlt": "Koraput Organic Highland Coffee — Odisha"
       },
       {
-        "name": "Odisha Rasagola & Konark Stoneware",
+        "name": "Odisha Rasagola & Chhena Poda",
         "category": "Spices & Food",
         "giTagged": true,
         "popularOnline": true,
-        "onlineQuery": "Odisha GI Pahala rasagola tin Konark stone carving",
+        "onlineQuery": "Odisha GI Pahala rasagola tin",
         "exportHighlight": "",
-        "priceRange": "₹240 – ₹2,800",
+        "priceRange": "₹220 – ₹620 / tin",
+        "bestSeason": "Year-round",
         "trails": [
-          "metal-stone",
           "amazon-bestsellers",
           "travel-gifts"
         ],
-        "description": "Melt-in-the-mouth warm amber-caramel GI Odisha Rasagola made from soft chhena cottage cheese—paired in Puri/Konark with finely chiselled soapstone temple carvings.",
-        "buyingTip": "Pick Pahala-origin sealed travel tins for rasagola and smooth oiled soapstone carvings free of artificial wax fill.",
+        "description": "Warm, pillow-soft amber-caramel GI Odisha Rasagola made from fresh chhena cottage cheese alongside baked caramelized cardamom Chhena Poda.",
+        "buyingTip": "Pick Pahala-origin sealed travel tins for rasagola so it packs cleanly without syrupy leaks.",
         "places": [
           {
             "name": "Pahala Rasagola Market (Bhubaneswar)",
             "type": "Historic Sweet Row",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pahala+Rasagola+Market+Bhubaneswar+Odisha+India"
-          },
+          }
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Bengali_Sponge_Roshogolla_in_date_palm_jaggery_syrup.jpg/500px-Bengali_Sponge_Roshogolla_in_date_palm_jaggery_syrup.jpg",
+        "imageAlt": "Odisha Rasagola & Chhena Poda — Odisha"
+      },
+      {
+        "name": "Konark Soapstone Carving",
+        "category": "Handicrafts",
+        "giTagged": true,
+        "popularOnline": false,
+        "onlineQuery": "",
+        "exportHighlight": "",
+        "priceRange": "₹650 – ₹12,000",
+        "bestSeason": "Year-round",
+        "trails": [
+          "metal-stone"
+        ],
+        "description": "Finely chiselled wheels, temple dancers, and miniature sculptures carved from smooth greenish-grey soapstone and khondalite rock along Konark and Puri's historic artisan streets.",
+        "buyingTip": "Verify smooth oiled stone texture without excessive black wax polish hiding hairline cracks.",
+        "places": [
           {
             "name": "Konark Stone Carving Shops",
             "type": "Artisan Quarter",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Konark+Stone+Carving+Market+Puri+Odisha+India"
           }
-        ]
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Konarka_Temple.jpg/500px-Konarka_Temple.jpg",
+        "imageAlt": "Konark Soapstone Carving — Odisha"
       }
     ]
   },
@@ -4889,7 +5584,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Pochampally ikat saree GI"
+        "onlineQuery": "Pochampally ikat saree GI",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Hermann_Linde_-_Girl_standing_in_a_veranda_wearing_a_Pochampalli_sari_%28ca.1895%29.jpg/500px-Hermann_Linde_-_Girl_standing_in_a_veranda_wearing_a_Pochampalli_sari_%28ca.1895%29.jpg",
+        "imageAlt": "Pochampally Ikat & Telia Rumal — Telangana"
       },
       {
         "name": "Karimnagar Silver Filigree",
@@ -4915,7 +5613,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Portuguese_filigree_intricate_work.jpg/500px-Portuguese_filigree_intricate_work.jpg",
+        "imageAlt": "Karimnagar Silver Filigree — Telangana"
       },
       {
         "name": "Pembarthi Brass Sheet Craft",
@@ -4941,7 +5642,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Thatheras.png/500px-Thatheras.png",
+        "imageAlt": "Pembarthi Brass Sheet Craft — Telangana"
       },
       {
         "name": "Hyderabadi Pearls & Lac Bangles",
@@ -4967,34 +5671,60 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Women_wearing_bangles_in_Chittagong_%2802%29.jpg/500px-Women_wearing_bangles_in_Chittagong_%2802%29.jpg",
+        "imageAlt": "Hyderabadi Pearls & Lac Bangles — Telangana"
       },
       {
-        "name": "Nirmal Painted Woodwork & Warangal Durries",
+        "name": "Nirmal Painted Woodwork",
         "category": "Handicrafts",
         "giTagged": true,
-        "exportHighlight": "Decor Rug Export — EU & USA",
-        "priceRange": "₹650 – ₹9,500",
+        "popularOnline": false,
+        "onlineQuery": "",
+        "exportHighlight": "",
+        "priceRange": "₹850 – ₹14,000",
+        "bestSeason": "Year-round",
         "trails": [
-          "global-exports",
-          "travel-gifts"
+          "metal-stone"
         ],
-        "description": "Silky matte gold-leaf Nirmal plaques painted with birds and Ajanta motifs alongside tightly woven reversible geometric cotton durries from Warangal's historic loom clusters.",
-        "buyingTip": "Check Nirmal artworks for authentic soft duco-free mineral finishes and inspect Warangal durries for tight weft weight.",
+        "description": "GI-tagged softwood plaques, animal figurines, and trays painted with luminous matte mineral pigments and warm antique gold leaf depicting birds and Ajanta motifs.",
+        "buyingTip": "Buy signed cooperative pieces with natural gold-leaf finish rather than glossy factory stickers.",
         "places": [
           {
             "name": "Nirmal Toys & Art Co-op",
             "type": "Craft Town",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nirmal+Toys+Cooperative+Telangana+India"
-          },
+          }
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Nirmal_toys1.jpg/500px-Nirmal_toys1.jpg",
+        "imageAlt": "Nirmal Painted Woodwork — Telangana"
+      },
+      {
+        "name": "Warangal Handwoven Durries",
+        "category": "Textiles",
+        "giTagged": true,
+        "popularOnline": true,
+        "onlineQuery": "Warangal GI cotton handloom durrie rug",
+        "exportHighlight": "Decor Rug Export — EU & USA",
+        "priceRange": "₹650 – ₹5,800",
+        "bestSeason": "Year-round",
+        "trails": [
+          "global-exports",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Tightly woven reversible geometric cotton floor rugs crafted by historic loom clusters in Warangal using crisp block-printed accents and natural vegetable dyes.",
+        "buyingTip": "Inspect weft weight and neat fringed ends; authentic GI Warangal durries lie flat and reverse cleanly on both sides.",
+        "places": [
           {
             "name": "Warangal Kothawada Durrie Market",
             "type": "Weaving Cluster",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kothawada+Durrie+Market+Warangal+Telangana+India"
           }
         ],
-        "popularOnline": false,
-        "onlineQuery": ""
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Durries.jpg/500px-Durries.jpg",
+        "imageAlt": "Warangal Handwoven Durries — Telangana"
       },
       {
         "name": "Nizamabad Turmeric (National Turmeric Capital)",
@@ -5023,7 +5753,10 @@
             "type": "Historic Spice Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Begum+Bazaar+Hyderabad+Telangana+India"
           }
-        ]
+        ],
+        "bestSeason": "Feb – Apr (Harvest)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Turmeric_inflorescence.jpg/500px-Turmeric_inflorescence.jpg",
+        "imageAlt": "Nizamabad Turmeric (National Turmeric Capital) — Telangana"
       },
       {
         "name": "Gadwal & Narayanpet Handloom Sarees",
@@ -5050,7 +5783,10 @@
             "type": "Government Emporium",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Golconda+Handicrafts+Emporium+Abids+Hyderabad+India"
           }
-        ]
+        ],
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Sari_on_mannequin_for_demo.jpg/500px-Sari_on_mannequin_for_demo.jpg",
+        "imageAlt": "Gadwal & Narayanpet Handloom Sarees — Telangana"
       },
       {
         "name": "Hyderabadi Osmania Biscuits & Irani Chai",
@@ -5073,7 +5809,10 @@
             "type": "Historic Bazaar",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Moazzam+Jahi+Market+Hyderabad+India"
           }
-        ]
+        ],
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Subhan_osmania_biscuits.jpg/500px-Subhan_osmania_biscuits.jpg",
+        "imageAlt": "Hyderabadi Osmania Biscuits & Irani Chai — Telangana"
       }
     ]
   },
@@ -5155,7 +5894,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Srikalahasti hand painted Kalamkari"
+        "onlineQuery": "Srikalahasti hand painted Kalamkari",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Kalamkari_painting_of_Lord_Vishnu_on_serpent_Ananta.jpg/500px-Kalamkari_painting_of_Lord_Vishnu_on_serpent_Ananta.jpg",
+        "imageAlt": "Srikalahasti Hand-Painted Kalamkari — Andhra Pradesh"
       },
       {
         "name": "Kondapalli & Etikoppaka Toys",
@@ -5182,7 +5924,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Etikoppaka wooden lacquer toys GI"
+        "onlineQuery": "Etikoppaka wooden lacquer toys GI",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Kondapalli_toys_at_a_house_in_Vijayawada.jpg/500px-Kondapalli_toys_at_a_house_in_Vijayawada.jpg",
+        "imageAlt": "Kondapalli & Etikoppaka Toys — Andhra Pradesh"
       },
       {
         "name": "Araku Valley Organic Coffee",
@@ -5211,7 +5956,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Araku Valley organic coffee beans GI"
+        "onlineQuery": "Araku Valley organic coffee beans GI",
+        "bestSeason": "Nov – Feb (Harvest)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Latte_and_dark_coffee.jpg/500px-Latte_and_dark_coffee.jpg",
+        "imageAlt": "Araku Valley Organic Coffee — Andhra Pradesh"
       },
       {
         "name": "Guntur Sannam Chili & Pickles",
@@ -5240,7 +5988,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Guntur Sannam red chili whole GI"
+        "onlineQuery": "Guntur Sannam red chili whole GI",
+        "bestSeason": "Nov – Mar (Harvest)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Madame_Jeanette_and_other_chillies.jpg/500px-Madame_Jeanette_and_other_chillies.jpg",
+        "imageAlt": "Guntur Sannam Chili & Pickles — Andhra Pradesh"
       },
       {
         "name": "Mangalagiri Handloom Cotton",
@@ -5266,7 +6017,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Mangalagiri_Sarees.jpg/500px-Mangalagiri_Sarees.jpg",
+        "imageAlt": "Mangalagiri Handloom Cotton — Andhra Pradesh"
       },
       {
         "name": "Atreyapuram Pootharekulu (Paper Sweet)",
@@ -5288,7 +6042,10 @@
             "type": "Craft Sweet Village",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Atreyapuram+Pootharekulu+East+Godavari+India"
           }
-        ]
+        ],
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Pootharekulu_dry_fruits.jpg/500px-Pootharekulu_dry_fruits.jpg",
+        "imageAlt": "Atreyapuram Pootharekulu (Paper Sweet) — Andhra Pradesh"
       },
       {
         "name": "Duggirala Turmeric & Andhra Gongura Pickle",
@@ -5312,7 +6069,10 @@
             "type": "Spice Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Duggirala+Turmeric+Market+Guntur+Andhra+Pradesh+India"
           }
-        ]
+        ],
+        "bestSeason": "Feb – Apr (Harvest)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Turmeric_inflorescence.jpg/500px-Turmeric_inflorescence.jpg",
+        "imageAlt": "Duggirala Turmeric & Andhra Gongura Pickle — Andhra Pradesh"
       },
       {
         "name": "Uppada Jamdani Silk Sarees",
@@ -5334,7 +6094,10 @@
             "type": "Weaving Village",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Uppada+Silk+Sarees+Kakinada+Andhra+Pradesh+India"
           }
-        ]
+        ],
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/%E0%A6%9C%E0%A6%BE%E0%A6%AE%E0%A6%A6%E0%A6%BE%E0%A6%A8%E0%A6%BF_%E0%A6%B6%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF.jpg/500px-%E0%A6%9C%E0%A6%BE%E0%A6%AE%E0%A6%A6%E0%A6%BE%E0%A6%A8%E0%A6%BF_%E0%A6%B6%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF.jpg",
+        "imageAlt": "Uppada Jamdani Silk Sarees — Andhra Pradesh"
       }
     ]
   },
@@ -5412,7 +6175,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "KSIC Mysore silk saree GI"
+        "onlineQuery": "KSIC Mysore silk saree GI",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Mysore_Silk_Saree.jpg/500px-Mysore_Silk_Saree.jpg",
+        "imageAlt": "Mysore Silk Sarees — Karnataka"
       },
       {
         "name": "Chikmagalur & Coorg Arabica Coffee",
@@ -5441,7 +6207,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Chikmagalur Coorg Arabica filter coffee"
+        "onlineQuery": "Chikmagalur Coorg Arabica filter coffee",
+        "bestSeason": "Nov – Feb (Harvest)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Latte_and_dark_coffee.jpg/500px-Latte_and_dark_coffee.jpg",
+        "imageAlt": "Chikmagalur & Coorg Arabica Coffee — Karnataka"
       },
       {
         "name": "Mysore Sandalwood Soap & Oil",
@@ -5470,7 +6239,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Mysore Sandal soap GI sandalwood"
+        "onlineQuery": "Mysore Sandal soap GI sandalwood",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Santalum_paniculatum_1326.jpg/500px-Santalum_paniculatum_1326.jpg",
+        "imageAlt": "Mysore Sandalwood Soap & Oil — Karnataka"
       },
       {
         "name": "Channapatna Lacquerware Toys",
@@ -5498,7 +6270,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Channapatna wooden toys GI"
+        "onlineQuery": "Channapatna wooden toys GI",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Wooden_toys.JPG/500px-Wooden_toys.JPG",
+        "imageAlt": "Channapatna Lacquerware Toys — Karnataka"
       },
       {
         "name": "Bidriware Silver-Inlay Metalwork",
@@ -5524,7 +6299,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Bidriware_Hookah.jpg/500px-Bidriware_Hookah.jpg",
+        "imageAlt": "Bidriware Silver-Inlay Metalwork — Karnataka"
       },
       {
         "name": "Byadagi Wrinkled Red Chili",
@@ -5553,7 +6331,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Byadagi whole red chili GI"
+        "onlineQuery": "Byadagi whole red chili GI",
+        "bestSeason": "Nov – Mar (Harvest)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Madame_Jeanette_and_other_chillies.jpg/500px-Madame_Jeanette_and_other_chillies.jpg",
+        "imageAlt": "Byadagi Wrinkled Red Chili — Karnataka"
       },
       {
         "name": "Ilkal Sarees & Kasuti Embroidery",
@@ -5580,7 +6361,10 @@
             "type": "Government Emporium",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cauvery+Handicrafts+Emporium+MG+Road+Bengaluru+India"
           }
-        ]
+        ],
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Weaving_ilkal_saree.jpg/500px-Weaving_ilkal_saree.jpg",
+        "imageAlt": "Ilkal Sarees & Kasuti Embroidery — Karnataka"
       },
       {
         "name": "Coorg Wild Honey & Dharwad Peda",
@@ -5608,7 +6392,10 @@
             "type": "Historic Sweet Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Dharwad+Peda+Market+Karnataka+India"
           }
-        ]
+        ],
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Runny_hunny.jpg/500px-Runny_hunny.jpg",
+        "imageAlt": "Coorg Wild Honey & Dharwad Peda — Karnataka"
       }
     ]
   },
@@ -5692,7 +6479,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Kanchipuram silk saree GI"
+        "onlineQuery": "Kanchipuram silk saree GI",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Kanchipuram_sarees_%287642282772%29.jpg/500px-Kanchipuram_sarees_%287642282772%29.jpg",
+        "imageAlt": "Kanchipuram (Kanjivaram) Silk — Tamil Nadu"
       },
       {
         "name": "Swamimalai Chola Bronzes",
@@ -5718,7 +6508,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Shiva_as_the_Lord_of_Dance_LACMA_edit.jpg/500px-Shiva_as_the_Lord_of_Dance_LACMA_edit.jpg",
+        "imageAlt": "Swamimalai Chola Bronzes — Tamil Nadu"
       },
       {
         "name": "Thanjavur Art Plates",
@@ -5744,7 +6537,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Thanjavur_2.jpg/500px-Thanjavur_2.jpg",
+        "imageAlt": "Thanjavur Art Plates — Tamil Nadu"
       },
       {
         "name": "Madurai Sungudi Tie-Dye Cotton",
@@ -5771,10 +6567,13 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Bandhani_print_open.JPG/500px-Bandhani_print_open.JPG",
+        "imageAlt": "Madurai Sungudi Tie-Dye Cotton — Tamil Nadu"
       },
       {
-        "name": "Nilgiri Frost Tea & Brass Filter Sets",
+        "name": "Nilgiri Orthodox & Frost Tea",
         "category": "Tea & Coffee",
         "giTagged": true,
         "exportHighlight": "High-Altitude Tea Export — Russia, EU & Japan",
@@ -5800,33 +6599,59 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Nilgiri frost tea South Indian brass coffee filter"
+        "onlineQuery": "Nilgiri frost tea South Indian brass coffee filter",
+        "bestSeason": "Dec – Feb (Frost Flush)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Nilgiritea.jpg/500px-Nilgiritea.jpg",
+        "imageAlt": "Nilgiri Orthodox & Frost Tea — Tamil Nadu"
       },
       {
-        "name": "Chettinad Cotton & Athangudi Tiles",
+        "name": "Chettinad Handloom Cotton",
         "category": "Textiles",
         "giTagged": false,
+        "popularOnline": true,
+        "onlineQuery": "Chettinad pure cotton handloom saree Karaikudi",
+        "exportHighlight": "",
+        "priceRange": "₹950 – ₹4,800",
+        "bestSeason": "Year-round",
+        "trails": [
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Boldly checked and striped Karaikudi pure cotton sarees famed for vivid mustard, maroon, and emerald borders designed to breathe effortlessly in tropical summers.",
+        "buyingTip": "True Chettinad cotton softens noticeably after its first gentle cold wash and carries thick contrast temple-border stripes.",
+        "places": [
+          {
+            "name": "Karaikudi Antique & Handloom Street",
+            "type": "Heritage Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Karaikudi+Antique+Market+Chettinad+Tamil+Nadu+India"
+          }
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Weaving-.Chettinad-Tamil_Nadu.jpg/500px-Weaving-.Chettinad-Tamil_Nadu.jpg",
+        "imageAlt": "Chettinad Handloom Cotton — Tamil Nadu"
+      },
+      {
+        "name": "Athangudi Handcrafted Floor Tiles",
+        "category": "Handicrafts",
+        "giTagged": false,
+        "popularOnline": false,
+        "onlineQuery": "",
         "exportHighlight": "Boutique Architectural Tile Export",
-        "priceRange": "₹750 – ₹5,500",
+        "priceRange": "₹90 – ₹220 / tile",
+        "bestSeason": "Year-round",
         "trails": [
           "metal-stone"
         ],
-        "description": "Boldly checked Karaikudi cottons crafted to breathe effortlessly in tropical heat—paired across Chettinad mansions with handmade sun-cured Athangudi glass-molded cement tiles.",
-        "buyingTip": "Pure Chettinad cotton softens notably after its first gentle wash; visit Karaikudi's antique lanes to compare tile patterns and vintage brassware.",
+        "description": "Handmade glass-molded cement tiles poured with natural mineral oxides, cured in water tanks, and sun-dried to a luminous mirror patina unique to Chettinad mansions.",
+        "buyingTip": "Order sample tiles for coasters or tabletop inlays when flying, or arrange direct crated shipping for full room floors.",
         "places": [
-          {
-            "name": "Karaikudi Antique Street (Chettinad)",
-            "type": "Heritage Market",
-            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Karaikudi+Antique+Market+Chettinad+Tamil+Nadu+India"
-          },
           {
             "name": "Athangudi Tile Factory Road",
             "type": "Craft Village",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Athangudi+Tiles+Village+Sivaganga+Tamil+Nadu+India"
           }
         ],
-        "popularOnline": false,
-        "onlineQuery": ""
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Attangudi_Palace-Athangudi_Tiles-WUS04306.jpg/500px-Attangudi_Palace-Athangudi_Tiles-WUS04306.jpg",
+        "imageAlt": "Athangudi Handcrafted Floor Tiles — Tamil Nadu"
       },
       {
         "name": "Erode Turmeric (Erode Manjal)",
@@ -5855,7 +6680,10 @@
             "type": "Wholesale Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Koyambedu+Wholesale+Market+Chennai+India"
           }
-        ]
+        ],
+        "bestSeason": "Feb – Apr (Harvest)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Turmeric_inflorescence.jpg/500px-Turmeric_inflorescence.jpg",
+        "imageAlt": "Erode Turmeric (Erode Manjal) — Tamil Nadu"
       },
       {
         "name": "Kovilpatti Kadalai Mittai",
@@ -5877,7 +6705,10 @@
             "type": "Heritage Sweet Town",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kovilpatti+Kadalai+Mittai+Market+Thoothukudi+India"
           }
-        ]
+        ],
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Peanut_Chikki.JPG/500px-Peanut_Chikki.JPG",
+        "imageAlt": "Kovilpatti Kadalai Mittai — Tamil Nadu"
       },
       {
         "name": "Kodaikanal Malai Poondu & Palani Panchamirtham",
@@ -5905,10 +6736,13 @@
             "type": "Heritage Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Palani+Murugan+Temple+Market+Tamil+Nadu+India"
           }
-        ]
+        ],
+        "bestSeason": "Year-round",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/39/Allium_sativum_Woodwill_1793.jpg",
+        "imageAlt": "Kodaikanal Malai Poondu & Palani Panchamirtham — Tamil Nadu"
       },
       {
-        "name": "Nagercoil Temple Jewelry & Madurai Malli",
+        "name": "Nagercoil Temple Jewelry",
         "category": "Jewelry",
         "giTagged": true,
         "popularOnline": true,
@@ -5932,7 +6766,10 @@
             "type": "Historic Jasmine Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mattuthavani+Flower+Market+Madurai+India"
           }
-        ]
+        ],
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Detail_of_a_fresco_of_a_woman%2C_showcasing_her_jewellery%2C_ornaments%2C_fashion%2C_and_style%2C_from_a_Krishna_temple%2C_ca.1815.jpg/500px-Detail_of_a_fresco_of_a_woman%2C_showcasing_her_jewellery%2C_ornaments%2C_fashion%2C_and_style%2C_from_a_Krishna_temple%2C_ca.1815.jpg",
+        "imageAlt": "Nagercoil Temple Jewelry — Tamil Nadu"
       }
     ]
   },
@@ -6005,7 +6842,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Auroville handmade cotton paper journal"
+        "onlineQuery": "Auroville handmade cotton paper journal",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Various_products_made_from_paper.JPG/500px-Various_products_made_from_paper.JPG",
+        "imageAlt": "Auroville Handmade Paper & Stationery — Puducherry"
       },
       {
         "name": "Studio Pottery & Glazed Stoneware",
@@ -6031,7 +6871,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Khurja_Pottery.jpg/500px-Khurja_Pottery.jpg",
+        "imageAlt": "Studio Pottery & Glazed Stoneware — Puducherry"
       },
       {
         "name": "Botanical Incense & Essential Oils",
@@ -6060,16 +6903,20 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Maroma Auroville natural incense"
+        "onlineQuery": "Maroma Auroville natural incense",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Shanipaar_Agarbatti_stand.jpg/500px-Shanipaar_Agarbatti_stand.jpg",
+        "imageAlt": "Botanical Incense & Essential Oils — Puducherry"
       },
       {
-        "name": "Villupuram-Border Terracotta & Organic Chocolate",
+        "name": "Auroville Bean-to-Bar Craft Chocolate",
         "category": "Spices & Food",
         "giTagged": false,
         "exportHighlight": "",
         "priceRange": "₹280 – ₹950",
         "trails": [
           "spice-tea",
+          "amazon-bestsellers",
           "travel-gifts"
         ],
         "description": "Small-batch bean-to-bar craft chocolates infused with cardamom, roasted coffee, and sea salt from South Indian cacao farms—paired in White Town with coastal organic preserves.",
@@ -6086,11 +6933,14 @@
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Goubert+Market+Puducherry+India"
           }
         ],
-        "popularOnline": false,
-        "onlineQuery": ""
+        "popularOnline": true,
+        "onlineQuery": "Auroville Mason and Co single origin dark chocolate",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Three_Bars_%281%29.jpg/500px-Three_Bars_%281%29.jpg",
+        "imageAlt": "Auroville Bean-to-Bar Craft Chocolate — Puducherry"
       },
       {
-        "name": "White Town Block-Printed Linens & Coffee",
+        "name": "White Town Block-Printed Linens",
         "category": "Textiles",
         "giTagged": false,
         "popularOnline": true,
@@ -6110,7 +6960,10 @@
             "type": "Boutique Quarter",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=White+Town+Puducherry+India"
           }
-        ]
+        ],
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/bd/Woodblock_Printing_Craft_of_Bagh%2C_Madhya_Pradesh%2C_India.jpg/500px-Woodblock_Printing_Craft_of_Bagh%2C_Madhya_Pradesh%2C_India.jpg",
+        "imageAlt": "White Town Block-Printed Linens — Puducherry"
       }
     ]
   },
@@ -6193,7 +7046,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Tellicherry extra bold black pepper GI"
+        "onlineQuery": "Tellicherry extra bold black pepper GI",
+        "bestSeason": "Nov – Mar (Harvest)",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Piper_nigrum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-107.jpg",
+        "imageAlt": "Malabar & Tellicherry Black Pepper — Kerala"
       },
       {
         "name": "Kasavu & Balaramapuram Handlooms",
@@ -6220,7 +7076,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Kerala kasavu cotton saree GI"
+        "onlineQuery": "Kerala kasavu cotton saree GI",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Vasthram_udippikkuva.jpg/500px-Vasthram_udippikkuva.jpg",
+        "imageAlt": "Kasavu & Balaramapuram Handlooms — Kerala"
       },
       {
         "name": "Aranmula Kannadi Metal Mirror",
@@ -6246,64 +7105,114 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Aranmula_mirror_high_quality_bronze_mirror.jpg/500px-Aranmula_mirror_high_quality_bronze_mirror.jpg",
+        "imageAlt": "Aranmula Kannadi Metal Mirror — Kerala"
       },
       {
-        "name": "Wayanad Robusta Coffee & Marayoor Jaggery",
+        "name": "Wayanad Robusta Coffee",
         "category": "Tea & Coffee",
         "giTagged": true,
+        "popularOnline": true,
+        "onlineQuery": "Wayanad GI Robusta coffee beans",
         "exportHighlight": "Specialty Robusta Export — Italy & Europe",
-        "priceRange": "₹260 – ₹920",
+        "priceRange": "₹320 – ₹980",
+        "bestSeason": "Nov – Feb (Harvest)",
         "trails": [
           "spice-tea",
           "global-exports",
-          "travel-gifts",
-          "amazon-bestsellers"
+          "amazon-bestsellers",
+          "travel-gifts"
         ],
-        "description": "Full-bodied, silky-crema GI Wayanad Robusta beans prized by European espresso roasters—paired with mineral-rich handcrafted GI Marayoor sugarcane jaggery free of chemical bleaches.",
-        "buyingTip": "Authentic Marayoor jaggery glows deep chocolate-gold and tastes gently caramel-sweet without salty harshness.",
+        "description": "Full-bodied, silky-crema GI-tagged Wayanad Robusta beans grown beneath rainforest shade and prized globally by Italian espresso roasters for low bitterness and cocoa richness.",
+        "buyingTip": "Choose single-estate whole-bean medium-dark roasts stamped with the harvest year from Kalpetta cooperatives.",
         "places": [
           {
             "name": "Kalpetta Market (Wayanad)",
             "type": "Plantation Town Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kalpetta+Market+Wayanad+Kerala+India"
-          },
+          }
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Latte_and_dark_coffee.jpg/500px-Latte_and_dark_coffee.jpg",
+        "imageAlt": "Wayanad Robusta Coffee — Kerala"
+      },
+      {
+        "name": "Marayoor Sugarcane Jaggery",
+        "category": "Spices & Food",
+        "giTagged": true,
+        "popularOnline": true,
+        "onlineQuery": "Marayoor GI organic jaggery Kerala",
+        "exportHighlight": "",
+        "priceRange": "₹180 – ₹450 / 500g",
+        "bestSeason": "Year-round",
+        "trails": [
+          "spice-tea",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Rich mineral-dense dark-brown GI-tagged sugarcane jaggery crafted traditionally without sulfur, sodium hydrosulfite, or bleaching agents in Idukki's rain-shadow valley.",
+        "buyingTip": "Authentic Marayoor jaggery glows deep chocolate-gold and tastes gently caramel-sweet without salty harshness.",
+        "places": [
           {
             "name": "Marayoor Jaggery Co-op (Idukki)",
             "type": "Growers' Cooperative",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Marayoor+Jaggery+Market+Idukki+Kerala+India"
           }
         ],
-        "popularOnline": true,
-        "onlineQuery": "Wayanad Robusta coffee Marayoor jaggery GI"
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Sa-indian-gud.jpg/500px-Sa-indian-gud.jpg",
+        "imageAlt": "Marayoor Sugarcane Jaggery — Kerala"
       },
       {
-        "name": "Ayurvedic Herbal Oils & Coir Mats",
+        "name": "Kerala Ayurvedic Oils & Kumkumadi Tailam",
         "category": "Beauty & Wellness",
         "giTagged": false,
-        "exportHighlight": "Wellness & Coir Export — USA, EU & Australia",
-        "priceRange": "₹250 – ₹2,400",
+        "popularOnline": true,
+        "onlineQuery": "Kerala Ayurvedic kumkumadi tailam Kottakkal oil",
+        "exportHighlight": "Wellness Export — USA, EU & Gulf",
+        "priceRange": "₹320 – ₹2,400",
+        "bestSeason": "Year-round",
         "trails": [
           "global-exports",
-          "travel-gifts",
-          "amazon-bestsellers"
+          "amazon-bestsellers",
+          "travel-gifts"
         ],
-        "description": "Time-honored Kerala wellness staples including kumkumadi saffron elixirs, cold-pressed virgin coconut oil, and vetiver bath scrubs—plus sustainable woven coir mats from Alappuzha.",
-        "buyingTip": "Choose certified GMP-licensed classical pharmacies (such as Arya Vaidya Sala) that disclose full botanical ingredient lists and batch dates.",
+        "description": "Time-honored classical Kerala wellness formulations including saffron kumkumadi facial elixirs, cold-pressed virgin coconut oil, and herbal hair oils prepared by licensed vaidyas.",
+        "buyingTip": "Buy strictly from GMP-certified classical pharmacies (such as Arya Vaidya Sala Kottakkal) disclosing complete botanical ingredient lists.",
         "places": [
           {
             "name": "Fort Kochi Heritage Boutiques",
             "type": "Historic District",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Princess+Street+Fort+Kochi+Kerala+India"
-          },
+          }
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Dhanvantari-at-Ayurveda-expo.jpg/500px-Dhanvantari-at-Ayurveda-expo.jpg",
+        "imageAlt": "Kerala Ayurvedic Oils & Kumkumadi Tailam — Kerala"
+      },
+      {
+        "name": "Alappuzha Coir Mats & Crafts",
+        "category": "Handicrafts",
+        "giTagged": false,
+        "popularOnline": true,
+        "onlineQuery": "Alappuzha natural coir doormat rug",
+        "exportHighlight": "World #1 Coir Export — USA, EU & Australia",
+        "priceRange": "₹380 – ₹2,800",
+        "bestSeason": "Year-round",
+        "trails": [
+          "global-exports",
+          "amazon-bestsellers"
+        ],
+        "description": "Sustainable braided coconut-husk coir doormats, runner rugs, and eco-planters crafted in Alappuzha—Kerala's global capital of biodegradable natural fiber homeware.",
+        "buyingTip": "Select dense hand-braided natural bristle mats with stitched cotton borders rather than loosely glued fiber sheets.",
+        "places": [
           {
-            "name": "Alappuzha Coir Emporium",
+            "name": "Alappuzha Coir Board Showroom",
             "type": "Government Coir Store",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Alappuzha+Coir+Board+Showroom+Kerala+India"
           }
         ],
-        "popularOnline": true,
-        "onlineQuery": "Kerala kumkumadi oil virgin coconut oil"
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Coir_fibery.jpg/500px-Coir_fibery.jpg",
+        "imageAlt": "Alappuzha Coir Mats & Crafts — Kerala"
       },
       {
         "name": "Alleppey Green Cardamom & Finger Turmeric",
@@ -6332,7 +7241,10 @@
             "type": "Historic Spice Port",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Jew+Town+Spice+Market+Mattancherry+Kochi+Kerala+India"
           }
-        ]
+        ],
+        "bestSeason": "Feb – Apr (Harvest)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Turmeric_inflorescence.jpg/500px-Turmeric_inflorescence.jpg",
+        "imageAlt": "Alleppey Green Cardamom & Finger Turmeric — Kerala"
       },
       {
         "name": "Kerala Nendran Banana & Jackfruit Chips",
@@ -6354,7 +7266,10 @@
             "type": "Historic Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Chalai+Bazaar+Thiruvananthapuram+Kerala+India"
           }
-        ]
+        ],
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Chips_de_bananes_de_S%C3%A3o_Tom%C3%A9-et-Pr%C3%ADncipe.jpg/500px-Chips_de_bananes_de_S%C3%A3o_Tom%C3%A9-et-Pr%C3%ADncipe.jpg",
+        "imageAlt": "Kerala Nendran Banana & Jackfruit Chips — Kerala"
       }
     ]
   },
@@ -6428,7 +7343,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Lakshadweep organic virgin coconut oil"
+        "onlineQuery": "Lakshadweep organic virgin coconut oil",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Coconut_and_oil.jpg/500px-Coconut_and_oil.jpg",
+        "imageAlt": "Organic Virgin Coconut Oil — Lakshadweep"
       },
       {
         "name": "Masmin (Smoked Tuna Flakes)",
@@ -6457,7 +7375,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Lakshadweep masmin smoked tuna"
+        "onlineQuery": "Lakshadweep masmin smoked tuna",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Katsuwonus_pelamis.png",
+        "imageAlt": "Masmin (Smoked Tuna Flakes) — Lakshadweep"
       },
       {
         "name": "Island Coconut-Husk Coir & Tortoise-Free Crafts",
@@ -6483,7 +7404,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Coir_fibery.jpg/500px-Coir_fibery.jpg",
+        "imageAlt": "Island Coconut-Husk Coir & Tortoise-Free Crafts — Lakshadweep"
       },
       {
         "name": "Coconut Palm Vinegar & Neera Jaggery",
@@ -6510,7 +7434,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Sa-indian-gud.jpg/500px-Sa-indian-gud.jpg",
+        "imageAlt": "Coconut Palm Vinegar & Neera Jaggery — Lakshadweep"
       }
     ]
   },
@@ -6582,7 +7509,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Hairpin_coconut_shells_Baclayon13.jpg/500px-Hairpin_coconut_shells_Baclayon13.jpg",
+        "imageAlt": "Sagarika Cane & Coconut-Shell Craft — Andaman & Nicobar"
       },
       {
         "name": "Island Cloves, Nutmeg & Cinnamon",
@@ -6610,7 +7540,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Andaman whole cloves nutmeg cinnamon"
+        "onlineQuery": "Andaman whole cloves nutmeg cinnamon",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Syzygium_aromaticum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-030.jpg",
+        "imageAlt": "Island Cloves, Nutmeg & Cinnamon — Andaman & Nicobar"
       },
       {
         "name": "Cold-Pressed Virgin Coconut Oil",
@@ -6636,7 +7569,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Coconut_and_oil.jpg/500px-Coconut_and_oil.jpg",
+        "imageAlt": "Cold-Pressed Virgin Coconut Oil — Andaman & Nicobar"
       },
       {
         "name": "Nicobari Pandanus Woven Mats",
@@ -6662,7 +7598,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Warp_and_weft_2.jpg",
+        "imageAlt": "Nicobari Pandanus Woven Mats — Andaman & Nicobar"
       }
     ]
   },
@@ -6739,7 +7678,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Temi organic Sikkim tea"
+        "onlineQuery": "Temi organic Sikkim tea",
+        "bestSeason": "Mar – May (First Flush)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Cup_of_black_tea.JPG/500px-Cup_of_black_tea.JPG",
+        "imageAlt": "Temi Organic Tea — Sikkim"
       },
       {
         "name": "Dalle Khursani & Large Cardamom",
@@ -6768,33 +7710,58 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Sikkim dalle khursani pickle large cardamom"
+        "onlineQuery": "Sikkim dalle khursani pickle large cardamom",
+        "bestSeason": "Nov – Mar (Harvest)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/02017_0119_Kardamom%2C_Winter_in_den_Beskiden.jpg/500px-02017_0119_Kardamom%2C_Winter_in_den_Beskiden.jpg",
+        "imageAlt": "Dalle Khursani & Large Cardamom — Sikkim"
       },
       {
-        "name": "Lepcha Weaves & Thangka Scrolls",
+        "name": "Sikkimese Thangka Scroll Paintings",
         "category": "Handicrafts",
         "giTagged": false,
+        "popularOnline": false,
+        "onlineQuery": "",
         "exportHighlight": "",
-        "priceRange": "₹1,200 – ₹35,000",
+        "priceRange": "₹2,500 – ₹38,000",
+        "bestSeason": "Year-round",
         "trails": [
           "metal-stone"
         ],
-        "description": "Bold striped cotton textiles woven on backstrap looms by the indigenous Lepcha community alongside detailed Buddhist thangka paintings rendered in mineral pigments on primed cotton canvas.",
-        "buyingTip": "Buy from the Directorate of Handicrafts and Handloom in Gangtok, where student and master artisans sign works at transparent fixed rates.",
+        "description": "Exquisitely detailed Buddhist scroll paintings rendered in ground mineral pigments and gold highlights on primed cotton canvas inside Gangtok monastery art schools.",
+        "buyingTip": "Purchase directly from the Directorate of Handicrafts and Handloom in Gangtok, where student and master artists sign authentic works.",
         "places": [
           {
             "name": "Directorate of Handicrafts & Handloom",
             "type": "Government Emporium",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Directorate+of+Handicrafts+and+Handloom+Gangtok+Sikkim+India"
-          },
+          }
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Buddha_Vairocana_-_Google_Art_Project.jpg/500px-Buddha_Vairocana_-_Google_Art_Project.jpg",
+        "imageAlt": "Sikkimese Thangka Scroll Paintings — Sikkim"
+      },
+      {
+        "name": "Lepcha Backstrap Cotton Weaves",
+        "category": "Textiles",
+        "giTagged": false,
+        "popularOnline": false,
+        "onlineQuery": "",
+        "exportHighlight": "",
+        "priceRange": "₹1,100 – ₹5,500",
+        "bestSeason": "Year-round",
+        "trails": [
+          "travel-gifts"
+        ],
+        "description": "Bold striped cotton textiles, waist belts, and table runners woven on portable backstrap looms by Sikkim's indigenous Lepcha community in natural earthy tones.",
+        "buyingTip": "Authentic backstrap weaves show crisp tight selvedges and narrower panel widths sewn together cleanly by hand.",
+        "places": [
           {
             "name": "Namchi Central Park Market",
             "type": "Town Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Central+Park+Market+Namchi+Sikkim+India"
           }
         ],
-        "popularOnline": false,
-        "onlineQuery": ""
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Warp_and_weft_2.jpg",
+        "imageAlt": "Lepcha Backstrap Cotton Weaves — Sikkim"
       },
       {
         "name": "Sikkimese Hand-Knotted Carpets",
@@ -6820,7 +7787,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Wollteppich_1.jpg/500px-Wollteppich_1.jpg",
+        "imageAlt": "Sikkimese Hand-Knotted Carpets — Sikkim"
       },
       {
         "name": "North Sikkim Sea Buckthorn Berry Tea & Pulp",
@@ -6848,7 +7818,10 @@
             "type": "Mountain Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lachung+Market+North+Sikkim+India"
           }
-        ]
+        ],
+        "bestSeason": "Aug – Oct (Harvest)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Hippophae_rhamnoides-01_%28xndr%29.JPG/500px-Hippophae_rhamnoides-01_%28xndr%29.JPG",
+        "imageAlt": "North Sikkim Sea Buckthorn Berry Tea & Pulp — Sikkim"
       },
       {
         "name": "Sikkim Hard Churpi (Smoked Yak Cheese)",
@@ -6870,7 +7843,10 @@
             "type": "Local Farmers' Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lal+Bazaar+Gangtok+Sikkim+India"
           }
-        ]
+        ],
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Chhurpi_Nep.jpg/500px-Chhurpi_Nep.jpg",
+        "imageAlt": "Sikkim Hard Churpi (Smoked Yak Cheese) — Sikkim"
       }
     ]
   },
@@ -6946,10 +7922,13 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Warp_and_weft_2.jpg",
+        "imageAlt": "Apatani & Adi Handwoven Textiles — Arunachal Pradesh"
       },
       {
-        "name": "Monpa Handmade Paper & Carpets",
+        "name": "Monpa Handmade Bark Paper",
         "category": "Handicrafts",
         "giTagged": true,
         "exportHighlight": "",
@@ -6973,7 +7952,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Various_products_made_from_paper.JPG/500px-Various_products_made_from_paper.JPG",
+        "imageAlt": "Monpa Handmade Bark Paper — Arunachal Pradesh"
       },
       {
         "name": "Cane & Bamboo Basketry",
@@ -6999,7 +7981,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/BAMBOO_CRAFT_PURULIA_WEST_BENGAL_IMG_0256.jpg/500px-BAMBOO_CRAFT_PURULIA_WEST_BENGAL_IMG_0256.jpg",
+        "imageAlt": "Cane & Bamboo Basketry — Arunachal Pradesh"
       },
       {
         "name": "Ziro Organic Kiwi Preserves & Yak Churpi",
@@ -7026,38 +8011,65 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Chhurpi_Nep.jpg/500px-Chhurpi_Nep.jpg",
+        "imageAlt": "Ziro Organic Kiwi Preserves & Yak Churpi — Arunachal Pradesh"
       },
       {
-        "name": "Tawang Sea Buckthorn & Singpho Phalap Tea",
-        "category": "Tea & Coffee",
+        "name": "Tawang Sea Buckthorn Berries & Pulp",
+        "category": "Beauty & Wellness",
         "giTagged": false,
         "popularOnline": true,
-        "onlineQuery": "Singpho phalap smoked bamboo tea Arunachal sea buckthorn",
+        "onlineQuery": "Himalayan sea buckthorn berries pulp Arunachal",
         "exportHighlight": "",
-        "priceRange": "₹350 – ₹1,200",
+        "priceRange": "₹350 – ₹1,100",
+        "bestSeason": "Aug – Oct (Harvest)",
         "trails": [
           "spice-tea",
           "amazon-bestsellers",
           "travel-gifts"
         ],
-        "description": "Two remarkable alpine finds: wild sea buckthorn berries thriving in Tawang's high valleys (2,500–4,000 m), alongside historic smoky bamboo-tube-fermented Singpho Phalap tea—India's oldest indigenous tea heritage.",
-        "buyingTip": "Authentic Phalap comes compressed inside charred bamboo cylinders carrying gentle campfire sweetness and zero bitterness.",
+        "description": "Wild orange sea buckthorn berries thriving across Tawang's alpine river valleys (2,500–4,000 m), processed into tart vitamin-C-rich herbal teas, pulps, and skincare oils.",
+        "buyingTip": "Look for additive-free cooperative bottles from Tawang or Bomdila stalls harvested cleanly during late-summer bloom.",
         "places": [
           {
             "name": "Tawang Old Market",
             "type": "Mountain Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Old+Market+Tawang+Arunachal+Pradesh+India"
-          },
+          }
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Hippophae_rhamnoides-01_%28xndr%29.JPG/500px-Hippophae_rhamnoides-01_%28xndr%29.JPG",
+        "imageAlt": "Tawang Sea Buckthorn Berries & Pulp — Arunachal Pradesh"
+      },
+      {
+        "name": "Singpho Phalap Smoked Bamboo Tea",
+        "category": "Tea & Coffee",
+        "giTagged": false,
+        "popularOnline": true,
+        "onlineQuery": "Singpho phalap smoked bamboo tea Arunachal",
+        "exportHighlight": "",
+        "priceRange": "₹420 – ₹1,250",
+        "bestSeason": "Year-round",
+        "trails": [
+          "spice-tea",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "India's oldest indigenous tea tradition: forest-grown leaves fermented and smoke-cured tightly inside charred bamboo cylinders by the Singpho community, yielding warm sweet campfire aroma.",
+        "buyingTip": "Authentic Phalap arrives packed inside natural cured bamboo tubes—steep lightly to appreciate mellow zero-bitterness depth.",
+        "places": [
           {
             "name": "Namsai / Margherita Tea Belt",
             "type": "Indigenous Tea Cluster",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Namsai+Market+Arunachal+Pradesh+India"
           }
-        ]
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Assam-Tee_SFTGFOP1.jpg/500px-Assam-Tee_SFTGFOP1.jpg",
+        "imageAlt": "Singpho Phalap Smoked Bamboo Tea — Arunachal Pradesh"
       },
       {
-        "name": "Idu Mishmi Textiles & Wakro Oranges",
+        "name": "Idu Mishmi Handwoven Textiles",
         "category": "Textiles",
         "giTagged": true,
         "popularOnline": false,
@@ -7075,7 +8087,10 @@
             "type": "Craft Cooperative",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Roing+Main+Market+Arunachal+Pradesh+India"
           }
-        ]
+        ],
+        "bestSeason": "Year-round",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Warp_and_weft_2.jpg",
+        "imageAlt": "Idu Mishmi Handwoven Textiles — Arunachal Pradesh"
       }
     ]
   },
@@ -7150,7 +8165,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Assam Muga Eri silk stole GI"
+        "onlineQuery": "Assam Muga Eri silk stole GI",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Assamese_Muga_With_Japi.jpg/500px-Assamese_Muga_With_Japi.jpg",
+        "imageAlt": "Muga & Eri Golden Silk — Assam"
       },
       {
         "name": "Assam Orthodox & Second Flush Tea",
@@ -7179,7 +8197,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Assam orthodox second flush tea GI"
+        "onlineQuery": "Assam orthodox second flush tea GI",
+        "bestSeason": "May – Jul (Second Flush)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Assam-Tee_SFTGFOP1.jpg/500px-Assam-Tee_SFTGFOP1.jpg",
+        "imageAlt": "Assam Orthodox & Second Flush Tea — Assam"
       },
       {
         "name": "Sarthebari Bell Metal (Xorai & Bati)",
@@ -7205,33 +8226,59 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Tamulpanor_Xorai_Assam.JPG/500px-Tamulpanor_Xorai_Assam.JPG",
+        "imageAlt": "Sarthebari Bell Metal (Xorai & Bati) — Assam"
       },
       {
-        "name": "Jaapi Bamboo Hats & Assamese Gamosa",
+        "name": "Assam Jaapi Bamboo Hats",
         "category": "Handicrafts",
         "giTagged": true,
+        "popularOnline": false,
+        "onlineQuery": "",
         "exportHighlight": "",
-        "priceRange": "₹220 – ₹1,800",
+        "priceRange": "₹450 – ₹2,400",
+        "bestSeason": "Year-round",
         "trails": [
           "travel-gifts"
         ],
-        "description": "Conical woven bamboo and tokou-leaf sun hats accented with crimson, emerald, and silver mirrorwork, paired with iconic white-and-red handwoven cotton gamosa towels honoring Assamese hospitality.",
-        "buyingTip": "Authentic woven gamosas feature floral motifs locked into both faces of the cotton rather than printed onto a blank border.",
+        "description": "Iconic conical woven bamboo and tokou-leaf sun hats adorned with crimson, emerald, and silver mirrorwork—symbols of warm Assamese hospitality.",
+        "buyingTip": "Check for neat double-rimmed bamboo bindings and tightly tucked decorative fabric appliqués from Nalbari makers.",
         "places": [
           {
             "name": "Nalbari Jaapi Craft Market",
             "type": "Craft Village",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nalbari+Jaapi+Village+Assam+India"
-          },
+          }
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Jaapi%2CDhemaji.jpg/500px-Jaapi%2CDhemaji.jpg",
+        "imageAlt": "Assam Jaapi Bamboo Hats — Assam"
+      },
+      {
+        "name": "Assamese Gamosa (Handloom)",
+        "category": "Textiles",
+        "giTagged": true,
+        "popularOnline": true,
+        "onlineQuery": "Assamese GI handloom cotton gamosa red border",
+        "exportHighlight": "",
+        "priceRange": "₹220 – ₹1,100",
+        "bestSeason": "Year-round (Peak: Apr Bihu)",
+        "trails": [
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Sacred GI-tagged white-and-crimson handwoven cotton towels decorated with intricate geometric floral motifs offered as a gesture of honor across Assam.",
+        "buyingTip": "Authentic handloom gamosas weave the crimson floral motifs directly through both sides rather than printing onto plain cloth.",
+        "places": [
           {
             "name": "Fancy Bazaar (Guwahati)",
             "type": "Historic Bazaar",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Fancy+Bazaar+Guwahati+Assam+India"
           }
         ],
-        "popularOnline": false,
-        "onlineQuery": ""
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Gamosa.jpg/500px-Gamosa.jpg",
+        "imageAlt": "Assamese Gamosa (Handloom) — Assam"
       },
       {
         "name": "Joha Aromatic Rice & Kaji Nemu",
@@ -7259,7 +8306,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Assam Joha aromatic rice GI"
+        "onlineQuery": "Assam Joha aromatic rice GI",
+        "bestSeason": "Nov – Jan (New Harvest)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Half_a_cup_of_rice._Brown_rice_is_the_best_choice.JPG/500px-Half_a_cup_of_rice._Brown_rice_is_the_best_choice.JPG",
+        "imageAlt": "Joha Aromatic Rice & Kaji Nemu — Assam"
       },
       {
         "name": "Karbi Anglong Organic Ginger & Tezpur Litchi",
@@ -7283,30 +8333,60 @@
             "type": "Growers' Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Diphu+Main+Market+Karbi+Anglong+Assam+India"
           }
-        ]
+        ],
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Litchi_chinensis_fruits.JPG/500px-Litchi_chinensis_fruits.JPG",
+        "imageAlt": "Karbi Anglong Organic Ginger & Tezpur Litchi — Assam"
       },
       {
-        "name": "Majuli Bamboo Masks & Assamese Jewelry",
+        "name": "Majuli Bamboo & Clay Masks",
         "category": "Handicrafts",
         "giTagged": true,
         "popularOnline": true,
-        "onlineQuery": "Majuli clay bamboo mask Assam Assamese gohona",
+        "onlineQuery": "Majuli GI bamboo clay mask Assam",
         "exportHighlight": "",
         "priceRange": "₹650 – ₹6,500",
+        "bestSeason": "Year-round",
         "trails": [
           "metal-stone",
           "amazon-bestsellers",
           "travel-gifts"
         ],
-        "description": "Expressive GI-tagged theatrical masks handcrafted by monks of Majuli island's Samaguri Satra from split bamboo, river clay, and natural vegetable pigments.",
-        "buyingTip": "Purchase directly from Samaguri Satra artisans on Majuli or NEDFi Haat in Guwahati for authentic miniature display masks.",
+        "description": "Expressive GI-tagged theatrical Bhaona masks handcrafted by monks of Majuli island's Samaguri Satra using split bamboo, river clay, and natural vegetable pigments.",
+        "buyingTip": "Purchase directly from Samaguri Satra workshops or NEDFi Haat in Guwahati for authentic miniature display masks.",
         "places": [
           {
             "name": "Samaguri Satra Mask Workshops (Majuli)",
             "type": "Monastic Craft Atelier",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Samaguri+Satra+Majuli+Assam+India"
           }
-        ]
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Majuli_mask_making_culture.jpg/500px-Majuli_mask_making_culture.jpg",
+        "imageAlt": "Majuli Bamboo & Clay Masks — Assam"
+      },
+      {
+        "name": "Axomiya Gohona (Traditional Jewelry)",
+        "category": "Jewelry",
+        "giTagged": false,
+        "popularOnline": false,
+        "onlineQuery": "",
+        "exportHighlight": "",
+        "priceRange": "₹950 – ₹18,000",
+        "bestSeason": "Year-round",
+        "trails": [
+          "metal-stone"
+        ],
+        "description": "Signature Assamese crescent necklaces (joonbiri), drum-shaped pendants (dholbiri), and vibrant green-red enameled earrings inspired by riverine flora and Bihu music.",
+        "buyingTip": "Choose gold-plated silver-core artisanal sets from established Guwahati jewelers in Pan Bazaar or Jorhat.",
+        "places": [
+          {
+            "name": "Pan Bazaar Heritage Jewelers (Guwahati)",
+            "type": "Town Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pan+Bazaar+Guwahati+Assam+India"
+          }
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/British_Museum_The_Islamic_world_Necklace_Kundan_India_21022019_7703.jpg/500px-British_Museum_The_Islamic_world_Necklace_Kundan_India_21022019_7703.jpg",
+        "imageAlt": "Axomiya Gohona (Traditional Jewelry) — Assam"
       }
     ]
   },
@@ -7379,7 +8459,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Warp_and_weft_2.jpg",
+        "imageAlt": "Chakhesang & Ao Tribal Shawls — Nagaland"
       },
       {
         "name": "Naga Mircha (Bhut Jolokia)",
@@ -7408,7 +8491,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Naga Mircha bhut jolokia dried GI"
+        "onlineQuery": "Naga Mircha bhut jolokia dried GI",
+        "bestSeason": "Nov – Mar (Harvest)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Madame_Jeanette_and_other_chillies.jpg/500px-Madame_Jeanette_and_other_chillies.jpg",
+        "imageAlt": "Naga Mircha (Bhut Jolokia) — Nagaland"
       },
       {
         "name": "Carnelian & Glass Tribal Necklaces",
@@ -7434,35 +8520,62 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Carnelian_sard_%28mineral_specimen%29.jpg/500px-Carnelian_sard_%28mineral_specimen%29.jpg",
+        "imageAlt": "Carnelian & Glass Tribal Necklaces — Nagaland"
       },
       {
-        "name": "Nagaland Highland Arabica & Tree Tomato",
+        "name": "Nagaland Highland Arabica Coffee",
         "category": "Tea & Coffee",
-        "giTagged": true,
+        "giTagged": false,
+        "popularOnline": true,
+        "onlineQuery": "Nagaland organic Arabica coffee beans",
         "exportHighlight": "Specialty Coffee Export — South Africa & EU",
-        "priceRange": "₹380 – ₹1,100",
+        "priceRange": "₹420 – ₹1,150",
+        "bestSeason": "Nov – Feb (Harvest)",
         "trails": [
           "spice-tea",
           "global-exports",
+          "amazon-bestsellers",
           "travel-gifts"
         ],
-        "description": "Emerging shade-grown organic Arabica from Wokha, Zunheboto, and Mokokchung hills offering crisp cocoa-citrus cups—paired in town markets with tangy smoked GI Naga Tree Tomato chutneys.",
-        "buyingTip": "Pick locally roasted Naga coffee pouches stamped with village district origins directly from Kohima specialty cafes.",
+        "description": "Emerging shade-grown organic Arabica from Wokha, Zunheboto, and Mokokchung hills offering crisp cocoa-citrus cups roasted fresh by Naga specialty collectives.",
+        "buyingTip": "Pick freshly roasted pouches stamped with village district origins from Kohima specialty cafes.",
         "places": [
           {
-            "name": "BOC / Kohima Local Roasters",
+            "name": "Kohima Main Town Roasters",
             "type": "Town Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kohima+Main+Town+Market+Nagaland+India"
-          },
+          }
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Latte_and_dark_coffee.jpg/500px-Latte_and_dark_coffee.jpg",
+        "imageAlt": "Nagaland Highland Arabica Coffee — Nagaland"
+      },
+      {
+        "name": "Naga Tree Tomato (Tamarillo) Chutney",
+        "category": "Spices & Food",
+        "giTagged": true,
+        "popularOnline": false,
+        "onlineQuery": "",
+        "exportHighlight": "",
+        "priceRange": "₹220 – ₹540",
+        "bestSeason": "Oct – Mar",
+        "trails": [
+          "spice-tea",
+          "travel-gifts"
+        ],
+        "description": "Tangy, jewel-bright GI-tagged Naga Tree Tomato (tamarillo) roasted over wood smoke and pounded with garlic, herbs, and a whisper of fiery Naga Mircha.",
+        "buyingTip": "Buy sealed glass chutney jars from Kohima market cooperatives to carry cleanly in checked luggage.",
+        "places": [
           {
             "name": "Mokokchung Main Market",
             "type": "Local Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Main+Market+Mokokchung+Nagaland+India"
           }
         ],
-        "popularOnline": false,
-        "onlineQuery": ""
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Solanum_betaceum-IMG_0242.jpg/500px-Solanum_betaceum-IMG_0242.jpg",
+        "imageAlt": "Naga Tree Tomato (Tamarillo) Chutney — Nagaland"
       },
       {
         "name": "Axone (Fermented Soybean) & Smoked Bamboo Shoot",
@@ -7485,7 +8598,10 @@
             "type": "Produce Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Super+Market+Kohima+Nagaland+India"
           }
-        ]
+        ],
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Bamboo_shoot_pickles_with_%28left%29_and_without_%28right%29_chilli.jpg/500px-Bamboo_shoot_pickles_with_%28left%29_and_without_%28right%29_chilli.jpg",
+        "imageAlt": "Axone (Fermented Soybean) & Smoked Bamboo Shoot — Nagaland"
       }
     ]
   },
@@ -7560,7 +8676,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Lakadong GI organic turmeric 7% curcumin"
+        "onlineQuery": "Lakadong GI organic turmeric 7% curcumin",
+        "bestSeason": "Feb – Apr (Harvest)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Turmeric_inflorescence.jpg/500px-Turmeric_inflorescence.jpg",
+        "imageAlt": "Lakadong Heirloom Turmeric — Meghalaya"
       },
       {
         "name": "Khasi Ryndia Peace Silk",
@@ -7588,37 +8707,63 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Eri_cocoons.jpg/500px-Eri_cocoons.jpg",
+        "imageAlt": "Khasi Ryndia Peace Silk — Meghalaya"
       },
       {
-        "name": "Wild Khasi Forest Honey & Cane Craft",
-        "category": "Beauty & Wellness",
+        "name": "Wild Khasi Forest Honey",
+        "category": "Spices & Food",
         "giTagged": false,
+        "popularOnline": true,
+        "onlineQuery": "Meghalaya raw wild forest honey Khasi hills",
         "exportHighlight": "",
-        "priceRange": "₹320 – ₹1,450",
+        "priceRange": "₹320 – ₹1,200",
+        "bestSeason": "Year-round",
         "trails": [
           "spice-tea",
+          "amazon-bestsellers",
           "travel-gifts"
         ],
-        "description": "Unfiltered dark-amber raw honey foraged by wild rock bees across sacred groves—paired with delicately interlaced bamboo rain shields (knup), storage baskets, and serving trays.",
-        "buyingTip": "Raw wild honey naturally crystallizes slowly in cooler climates and carries complex floral-herbal notes rather than plain sugar sweetness.",
+        "description": "Unfiltered dark-amber raw honey foraged by wild rock bees across Meghalaya's sacred groves—rich in delicate herbal, citrus, and forest-blossom depth.",
+        "buyingTip": "Raw wild honey naturally crystallizes slowly in cooler climates instead of staying glassy liquid year-round.",
         "places": [
           {
             "name": "Sohra (Cherrapunji) Local Market",
             "type": "Town Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sohra+Local+Market+Cherrapunji+Meghalaya+India"
-          },
+          }
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Runny_hunny.jpg/500px-Runny_hunny.jpg",
+        "imageAlt": "Wild Khasi Forest Honey — Meghalaya"
+      },
+      {
+        "name": "Khasi Cane & Bamboo Craft (Knup)",
+        "category": "Handicrafts",
+        "giTagged": false,
+        "popularOnline": false,
+        "onlineQuery": "",
+        "exportHighlight": "",
+        "priceRange": "₹420 – ₹2,800",
+        "bestSeason": "Year-round",
+        "trails": [
+          "travel-gifts"
+        ],
+        "description": "Delicately interlaced bamboo rain shields (knup), storage baskets, and serving trays built traditionally to withstand the world's rainiest hills.",
+        "buyingTip": "Look for tight beveled rim bindings and double-layered leaf-lined waterproofing on authentic knup shields.",
+        "places": [
           {
             "name": "Purbashree Emporium (Shillong)",
             "type": "Regional Emporium",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Purbashree+Emporium+Police+Bazaar+Shillong+India"
           }
         ],
-        "popularOnline": false,
-        "onlineQuery": ""
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/BAMBOO_CRAFT_PURULIA_WEST_BENGAL_IMG_0256.jpg/500px-BAMBOO_CRAFT_PURULIA_WEST_BENGAL_IMG_0256.jpg",
+        "imageAlt": "Khasi Cane & Bamboo Craft (Knup) — Meghalaya"
       },
       {
-        "name": "Garo Dakmanda Handloom & Cinnamon",
+        "name": "Garo Dakmanda Handloom",
         "category": "Textiles",
         "giTagged": true,
         "exportHighlight": "",
@@ -7641,7 +8786,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Warp_and_weft_2.jpg",
+        "imageAlt": "Garo Dakmanda Handloom — Meghalaya"
       },
       {
         "name": "Khasi Mandarin & Sohiong Berry Preserves",
@@ -7664,7 +8812,10 @@
             "type": "Historic Tribal Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Iewduh+Bara+Bazaar+Shillong+Meghalaya+India"
           }
-        ]
+        ],
+        "bestSeason": "Nov – Feb (Winter)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Oranges_-_whole-halved-segment.jpg/500px-Oranges_-_whole-halved-segment.jpg",
+        "imageAlt": "Khasi Mandarin & Sohiong Berry Preserves — Meghalaya"
       }
     ]
   },
@@ -7739,7 +8890,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Longpi black pottery kettle mug Manipur"
+        "onlineQuery": "Longpi black pottery kettle mug Manipur",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Khurja_Pottery.jpg/500px-Khurja_Pottery.jpg",
+        "imageAlt": "Longpi Hamlei Black Pottery — Manipur"
       },
       {
         "name": "Chak-Hao Aromatic Black Rice",
@@ -7768,7 +8922,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Manipur Chak Hao black rice GI"
+        "onlineQuery": "Manipur Chak Hao black rice GI",
+        "bestSeason": "Nov – Jan (New Harvest)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Black_Rice.jpg/500px-Black_Rice.jpg",
+        "imageAlt": "Chak-Hao Aromatic Black Rice — Manipur"
       },
       {
         "name": "Shaphee Lanphee & Wangkhei Phee",
@@ -7794,35 +8951,62 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Warp_and_weft_2.jpg",
+        "imageAlt": "Shaphee Lanphee & Wangkhei Phee — Manipur"
       },
       {
-        "name": "Kouna Water-Reed Baskets & Hathei Chili",
+        "name": "Kouna Water-Reed Baskets",
         "category": "Handicrafts",
-        "giTagged": true,
+        "giTagged": false,
+        "popularOnline": true,
+        "onlineQuery": "Manipur Kouna grass reed woven basket tote",
         "exportHighlight": "Eco-Basketry Export — USA & Europe",
-        "priceRange": "₹320 – ₹2,400",
+        "priceRange": "₹350 – ₹2,400",
+        "bestSeason": "Year-round",
         "trails": [
-          "spice-tea",
           "global-exports",
+          "amazon-bestsellers",
           "travel-gifts"
         ],
-        "description": "Soft, sturdy golden mats, totes, and laundry baskets braided from wetland Kouna reeds—alongside vibrant mildly pungent crimson GI Sirarakhong Hathei chilies prized for color.",
+        "description": "Soft, sturdy golden mats, laundry baskets, and stylish totes braided from wetland Kouna reeds around Loktak Lake—naturally light and biodegradable.",
         "buyingTip": "Real Kouna reed mats feel silky and pliable, never crisp like dry straw, and carry a faint grassy lake fragrance.",
         "places": [
           {
             "name": "Singjamei Market (Imphal)",
             "type": "Local Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Singjamei+Market+Imphal+Manipur+India"
-          },
+          }
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Woman_weaving_baskets_near_Lake_Ossa.jpg/500px-Woman_weaving_baskets_near_Lake_Ossa.jpg",
+        "imageAlt": "Kouna Water-Reed Baskets — Manipur"
+      },
+      {
+        "name": "Sirarakhong Hathei Red Chili",
+        "category": "Spices & Food",
+        "giTagged": true,
+        "popularOnline": true,
+        "onlineQuery": "Manipur Sirarakhong GI Hathei red chili",
+        "exportHighlight": "",
+        "priceRange": "₹280 – ₹680",
+        "bestSeason": "Sep – Dec (Harvest)",
+        "trails": [
+          "spice-tea",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Celebrated crimson GI-tagged chili cultivated in Ukhrul's Sirarakhong village—prized for brilliant ruby natural color, rich sweetness, and gentle aromatic warmth.",
+        "buyingTip": "Look for sun-dried slender glossy scarlet pods sealed airtight by Ukhrul grower collectives.",
+        "places": [
           {
             "name": "Ukhrul Town Market",
             "type": "Hill Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ukhrul+Main+Market+Manipur+India"
           }
         ],
-        "popularOnline": false,
-        "onlineQuery": ""
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Madame_Jeanette_and_other_chillies.jpg/500px-Madame_Jeanette_and_other_chillies.jpg",
+        "imageAlt": "Sirarakhong Hathei Red Chili — Manipur"
       },
       {
         "name": "Kachai Lemon & Tamenglong Orange Preserves",
@@ -7845,7 +9029,10 @@
             "type": "Women's Historic Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ima+Keithel+Market+Imphal+Manipur+India"
           }
-        ]
+        ],
+        "bestSeason": "Nov – Feb (Winter)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/P1030323.JPG/500px-P1030323.JPG",
+        "imageAlt": "Kachai Lemon & Tamenglong Orange Preserves — Manipur"
       }
     ]
   },
@@ -7919,7 +9106,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/BAMBOO_CRAFT_PURULIA_WEST_BENGAL_IMG_0256.jpg/500px-BAMBOO_CRAFT_PURULIA_WEST_BENGAL_IMG_0256.jpg",
+        "imageAlt": "Tripura Split-Bamboo Lamps & Baskets — Tripura"
       },
       {
         "name": "Risa & Pachra Tribal Textiles",
@@ -7945,7 +9135,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Warp_and_weft_2.jpg",
+        "imageAlt": "Risa & Pachra Tribal Textiles — Tripura"
       },
       {
         "name": "Queen Pineapple Preserves & Honey",
@@ -7974,7 +9167,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Tripura Queen pineapple preserve GI"
+        "onlineQuery": "Tripura Queen pineapple preserve GI",
+        "bestSeason": "Apr – Jun (Summer)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/%E0%B4%95%E0%B5%88%E0%B4%A4%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B4%95%E0%B5%8D%E0%B4%95.jpg/500px-%E0%B4%95%E0%B5%88%E0%B4%A4%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B4%95%E0%B5%8D%E0%B4%95.jpg",
+        "imageAlt": "Queen Pineapple Preserves & Honey — Tripura"
       },
       {
         "name": "Tripura Agarwood & Natural Oud Oil",
@@ -8000,7 +9196,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Agarwood.jpg",
+        "imageAlt": "Tripura Agarwood & Natural Oud Oil — Tripura"
       },
       {
         "name": "Matabari Pera & Bamboo Shoot Pickle",
@@ -8023,7 +9222,10 @@
             "type": "Heritage Sweet Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tripura+Sundari+Temple+Udaipur+Tripura+India"
           }
-        ]
+        ],
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Bamboo_shoot_pickles_with_%28left%29_and_without_%28right%29_chilli.jpg/500px-Bamboo_shoot_pickles_with_%28left%29_and_without_%28right%29_chilli.jpg",
+        "imageAlt": "Matabari Pera & Bamboo Shoot Pickle — Tripura"
       }
     ]
   },
@@ -8095,7 +9297,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Warp_and_weft_2.jpg",
+        "imageAlt": "Puanchei, Ngotekherh & Pawndum Wraps — Mizoram"
       },
       {
         "name": "Mizo Bird's Eye Chili",
@@ -8124,7 +9329,10 @@
           }
         ],
         "popularOnline": true,
-        "onlineQuery": "Mizo birds eye chili dried GI"
+        "onlineQuery": "Mizo birds eye chili dried GI",
+        "bestSeason": "Nov – Mar (Harvest)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Madame_Jeanette_and_other_chillies.jpg/500px-Madame_Jeanette_and_other_chillies.jpg",
+        "imageAlt": "Mizo Bird's Eye Chili — Mizoram"
       },
       {
         "name": "Khumbeu Ceremonial Bamboo Hats",
@@ -8150,7 +9358,10 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Paddy_Field_Farmer_A.JPG/500px-Paddy_Field_Farmer_A.JPG",
+        "imageAlt": "Khumbeu Ceremonial Bamboo Hats — Mizoram"
       },
       {
         "name": "Mizo Organic Passion Fruit & Ginger Tea",
@@ -8177,30 +9388,61 @@
           }
         ],
         "popularOnline": false,
-        "onlineQuery": ""
+        "onlineQuery": "",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Passion_fruits_-_whole_and_halved.jpg/500px-Passion_fruits_-_whole_and_halved.jpg",
+        "imageAlt": "Mizo Organic Passion Fruit & Ginger Tea — Mizoram"
       },
       {
-        "name": "Smoked Bamboo Kitchenware & Mizo Ginger",
+        "name": "Mizo Organic Ginger",
         "category": "Spices & Food",
         "giTagged": true,
         "popularOnline": true,
-        "onlineQuery": "Mizo GI organic ginger powder smoked bamboo",
+        "onlineQuery": "Mizo GI organic ginger powder",
         "exportHighlight": "",
-        "priceRange": "₹220 – ₹980",
+        "priceRange": "₹220 – ₹540",
+        "bestSeason": "Dec – Mar (Harvest)",
         "trails": [
           "spice-tea",
           "amazon-bestsellers",
           "travel-gifts"
         ],
-        "description": "Intensely fragrant organic GI Mizo ginger dried cleanly into warming spice powders, paired with handcrafted smoke-cured bamboo mugs, trays, and rice steamers.",
-        "buyingTip": "Look for ZOHANCO-certified kitchenware and sealed hill ginger pouches from Aizawl cooperatives.",
+        "description": "Intensely fragrant low-fiber organic GI-tagged Mizo ginger harvested on misty hill slopes and stone-milled into warming golden spice powders.",
+        "buyingTip": "Choose single-origin cooperative dry ginger powder stamped with Mizoram organic hill origin.",
         "places": [
           {
             "name": "Bara Bazaar (Aizawl)",
             "type": "Central Market",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bara+Bazaar+Dawrpui+Aizawl+Mizoram+India"
           }
-        ]
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Koeh-146-no_text.jpg/500px-Koeh-146-no_text.jpg",
+        "imageAlt": "Mizo Organic Ginger — Mizoram"
+      },
+      {
+        "name": "Mizo Smoked Bamboo Kitchenware",
+        "category": "Handicrafts",
+        "giTagged": false,
+        "popularOnline": true,
+        "onlineQuery": "smoked bamboo mug bottle tray northeast India",
+        "exportHighlight": "",
+        "priceRange": "₹320 – ₹1,200",
+        "bestSeason": "Year-round",
+        "trails": [
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Handcrafted smoke-cured bamboo mugs, tea tumblers, trays, and rice steamers prized across Mizoram for warm natural grain and plastic-free durability.",
+        "buyingTip": "Look for ZOHANCO-certified smoothly sanded bamboo free of synthetic chemical varnish inside drinking vessels.",
+        "places": [
+          {
+            "name": "ZOHANCO Craft Showroom (Aizawl)",
+            "type": "Artisan Showroom",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=ZOHANCO+Showroom+Dawrpui+Aizawl+India"
+          }
+        ],
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Craftmen_at_work%2C_bamboo_basket_weaving_and_textile_mobile_sculptures%2C_in_Heuan_Chan_heritage_house%2C_Luang_Prabang%2C_Laos.jpg/500px-Craftmen_at_work%2C_bamboo_basket_weaving_and_textile_mobile_sculptures%2C_in_Heuan_Chan_heritage_house%2C_Luang_Prabang%2C_Laos.jpg",
+        "imageAlt": "Mizo Smoked Bamboo Kitchenware — Mizoram"
       }
     ]
   }

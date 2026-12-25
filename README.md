@@ -2,29 +2,31 @@
 
 An interactive, client-side **36-state & UT regional craft, GI, produce, and global export atlas** for India built with **plain HTML, CSS, and vanilla JavaScript** — zero external frameworks, build steps, or backend services.
 
-Explore **all 28 Indian states and 8 union territories** on a real interactive SVG map of India, dive into **239 curated specialties** (**151 GI-tagged** and **88 non-GI regional icons**), discover what every state produces and exports globally, follow curated Craft Trails including **Online & Amazon Picks**, and build a persistent shopping checklist with direct Google Maps and Amazon.in search links.
+Explore **all 28 Indian states and 8 union territories** on a real interactive SVG map of India, dive into **263 curated specialties** (**160 GI-tagged** and **103 non-GI regional icons**) complete with **real Wikimedia Commons photography**, harvest seasons, global export dossiers, curated Craft Trails including **Online & Amazon Picks**, an essential **Buyer's Field Guide**, and a persistent shopping checklist with **Trip Budget Estimator** plus Google Maps and Amazon.in search links.
 
 ## Features
 
 - **Interactive Geographic India Map (`India Map`)** — Real SVG boundaries for all 28 states & 8 union territories with clickable margin callouts for smaller UTs (`CH`, `DL`, `DN`, `GA`, `PY`, `LD`, `AN`, `SK`), hover tooltips showing top exports, zoom controls (`+`, `−`, `1×`), and a **Map Lens** toggle between **Region** colors and **GI Density** choropleth.
 - **3-Way Explorer Switcher** — Switch seamlessly between **India Map**, a stylized 9×9 **Tile Map** (36 tiles), and an alphabetical **State List** displaying each state's top export and GI count.
+- **Verified Specialty Photography & Season Badges** — Every specialty card displays a lazy-loaded **Wikimedia Commons** thumbnail (`imageUrl` / `imageAlt`) with graceful fallback, plus a **`bestSeason`** harvest/buying window badge (`Year-round` or seasonal peak).
+- **Buyer's Field Guide Modal** — One click from the header opens four practical tabs: **Authenticity Tests** (Pashmina, Silk, Saffron, Turmeric, Block Prints, Handloom, Pearls/Marble), **Seals & Emporiums** (GI Tag, Silk Mark, Handloom Mark, Craftmark + 15 clickable state emporiums), **Harvest Calendar** (seasonal produce & craft-fair jump pills), and **Customs & Packing** (legal vs. restricted/illegal exports & luggage tips).
 - **Live Search & Smart Suggestions Dropdown** — Focus the search bar for curated GI, regional, produce, and export suggestions, or type for live grouped results across **States & UTs**, **Specialties**, and **Produces & Global Exports** (with full keyboard navigation).
 - **Curated Craft & Export Trails** — Filter India along seven thematic journeys: *Silk Route*, *Spice & Tea Trail*, *Global Export Icons*, *Block Prints & Dyes*, *Metal, Stone & Clay*, *Travel Gifts (< ₹1,500)*, and *Online & Amazon Picks*.
 - **Produces & Global Exports Dossier** — Every state displays clickable **What It Produces** tags (one click cross-searches India), structured **Key Global Exports** with destination markets, **Famous Craft & Trade Hubs**, and inline tabs (**All**, **GI-Tagged**, **Non-GI Regional**, **Global Exports**, **Online Picks**).
 - **Local Bazaar + Online Links** — Every specialty links directly to authentic markets/emporiums via Google Maps, and high-demand online staples (`popularOnline: true`) include a quick **Search on Amazon.in** link alongside a **Popular Online** badge.
 - **Interactive Discovery** — **"Surprise Me"** jumps to a random unexplored state/UT, and the header tracks your atlas progress (`Explored X / 36` saved in `localStorage` under `sourcedInIndiaExplored`).
-- **Persistent Shopping List Drawer** — Save or remove any specialty, check items off, jump directly to a state, and copy the checklist (with GI/Regional status and indicative price ranges) with one click. Stored in `localStorage` under `sourcedInIndiaList`.
+- **Persistent Shopping List Drawer & Trip Budget Estimator** — Save or remove any specialty, check items off, jump directly to a state, view an automatic **Est. Trip Budget** (₹ min–max parsed from indicative `priceRange`s), and copy the checklist with one click. Stored in `localStorage` under `sourcedInIndiaList`.
 - **Modern Dark Editorial Aesthetic** — Deep obsidian canvas (`#0E1116`), elevated charcoal cards (`#161B22`), saffron-terracotta accent (`#E26D45`), crisp off-white typography (`#F3F4F6`), `Playfair Display` headings, and `DM Sans` body text.
 
 ## File Structure
 
 ```text
 sourced-in-india/
-├── index.html            # App shell, search suggestions, trails, 3-way map & drawer
-├── styles.css            # Editorial block-print design system & responsive layouts
-├── app.js                # Vanilla JS atlas logic, SVG map, lenses, trails & storage
+├── index.html            # App shell, search suggestions, trails, 3-way map, modal & drawer
+├── styles.css            # Dark obsidian & saffron editorial design system & responsive layouts
+├── app.js                # Vanilla JS atlas logic, SVG map, Buyer's Guide, budget & storage
 ├── data/
-│   ├── specialties.json  # All 36 states & UTs, produces, exports & 239 specialties
+│   ├── specialties.json  # All 36 states & UTs, produces, exports & 263 specialties with photos
 │   └── india-map.json    # Compact SVG boundary paths & UT callout anchors (36 territories)
 ├── .gitlab-ci.yml        # GitLab Pages static deployment pipeline
 └── README.md             # Setup & data contribution guide
@@ -80,6 +82,9 @@ Each object in the top-level JSON array represents one state or union territory:
       "onlineQuery": "Tellicherry extra bold black pepper GI",
       "exportHighlight": "Iconic Spice Export — USA, EU & Japan",
       "priceRange": "₹280 – ₹980 / 250g",
+      "bestSeason": "Dec – Feb (Harvest)",
+      "imageUrl": "https://thumb.wikimedia.org/...",
+      "imageAlt": "Malabar & Tellicherry Black Pepper — Kerala",
       "trails": ["spice-tea", "global-exports", "amazon-bestsellers", "travel-gifts"],
       "description": "Sun-cured vine-ripened peppercorns...",
       "buyingTip": "Choose dense dark-brown Tellicherry Extra Bold peppercorns...",
@@ -102,6 +107,8 @@ Each object in the top-level JSON array represents one state or union territory:
 - **`trails`**: any subset of `"silk-route"`, `"spice-tea"`, `"global-exports"`, `"block-dye"`, `"metal-stone"`, `"travel-gifts"`, `"amazon-bestsellers"`
 - **`giTagged`**: `true` (GI-registered heritage) or `false` (non-GI regional specialty)
 - **`popularOnline`**: `true` or `false` (pair with concise `onlineQuery` when `true`)
+- **`bestSeason`**: `"Year-round"` or a concise harvest/buying window string (e.g., `"Oct – Nov (Harvest)"`)
+- **`imageUrl` / `imageAlt`**: Wikimedia Commons / Wikipedia thumbnail HTTPS URL and descriptive alt text
 
 ### 9×9 Tile Map Grid (All 36 States & UTs)
 
@@ -123,4 +130,5 @@ Row 9: [LD]  ·     ·     ·     ·     ·     ·    [AN]   ·
 ## Attribution & License Notes
 
 - Geographic boundary paths in `data/india-map.json` are simplified from [DataMeet](https://projects.datameet.org/maps/) / [covid19india](https://github.com/covid19india/covid19india-react) India state & UT TopoJSON (MIT License).
-- Always confirm store hours, seasonal harvest availability, and official GI / Silk Mark certifications locally.
+- Specialty thumbnail photos are sourced from [Wikimedia Commons](https://commons.wikimedia.org/) / Wikipedia PageImages under their respective Creative Commons / public domain licenses.
+- Always confirm store hours, seasonal harvest availability, customs restrictions, and official GI / Silk Mark certifications locally.
