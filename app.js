@@ -55,15 +55,15 @@
   ];
 
   const REGION_META = {
-    North: { className: 'region-north', dotColor: '#3B526B', fill: '#DCE5EE' },
-    West: { className: 'region-west', dotColor: '#C25232', fill: '#F4DDD4' },
-    Central: { className: 'region-central', dotColor: '#A66B1B', fill: '#F4E7CC' },
-    East: { className: 'region-east', dotColor: '#944051', fill: '#F0DCE0' },
-    South: { className: 'region-south', dotColor: '#316450', fill: '#D8E9E1' },
-    Northeast: { className: 'region-northeast', dotColor: '#26646C', fill: '#D5E8EA' },
+    North: { className: 'region-north', dotColor: '#74A3D4', fill: '#2B3E54' },
+    West: { className: 'region-west', dotColor: '#E26D45', fill: '#5B3025' },
+    Central: { className: 'region-central', dotColor: '#E2AE55', fill: '#544020' },
+    East: { className: 'region-east', dotColor: '#D97894', fill: '#542B38' },
+    South: { className: 'region-south', dotColor: '#5BB89A', fill: '#22453A' },
+    Northeast: { className: 'region-northeast', dotColor: '#54B6C4', fill: '#1F444B' },
   };
 
-  const CHORO_COLORS = ['#F3EAD8', '#F2D3BC', '#E5A684', '#CE6E49', '#9E3419'];
+  const CHORO_COLORS = ['#1F2630', '#4A3126', '#7A3E27', '#B54F2D', '#E26D45'];
 
   const POPULAR_SPECIALTIES = [
     'Sea Buckthorn',
@@ -708,11 +708,11 @@
     ].join('');
 
     // Render compass rose gently in lower-right open ocean corner
-    const compass = `<g transform="translate(530, 612)" opacity="0.42" aria-hidden="true">
-      <circle cx="0" cy="0" r="14" fill="none" stroke="#1F2A37" stroke-width="0.9"/>
-      <polygon points="0,-19 3,0 0,19 -3,0" fill="#C25232"/>
-      <polygon points="-16,0 0,-2.5 16,0 0,2.5" fill="#1F2A37"/>
-      <text x="0" y="-23" text-anchor="middle" font-size="8" font-weight="700" fill="#1F2A37">N</text>
+    const compass = `<g transform="translate(530, 612)" opacity="0.62" aria-hidden="true">
+      <circle cx="0" cy="0" r="14" fill="none" stroke="#94A3B8" stroke-width="0.9"/>
+      <polygon points="0,-19 3,0 0,19 -3,0" fill="#E26D45"/>
+      <polygon points="-16,0 0,-2.5 16,0 0,2.5" fill="#94A3B8"/>
+      <text x="0" y="-23" text-anchor="middle" font-size="8" font-weight="700" fill="#CBD5E1">N</text>
     </g>`;
 
     const pathsHtml = [];
@@ -748,7 +748,7 @@
         if (isSelected) callClasses.push('is-selected');
         if (isDimmed) callClasses.push('is-dimmed');
         const cFill = isChoro && !isSelected ? ` style="fill:${getChoroColor(giCount)}"` : '';
-        const textFill = isChoro && giCount >= 3 && !isSelected ? ' style="fill:#FFFDF9"' : '';
+        const textFill = isChoro && !isSelected ? (giCount >= 3 ? ' style="fill:#FFFFFF"' : ' style="fill:#E8ECF2"') : '';
 
         calloutsHtml.push(
           `<g class="${callClasses.join(' ')}" data-state-id="${escapeHtml(stateObj.id)}" tabindex="0" role="button" aria-label="${escapeHtml(ariaLabel)}" aria-pressed="${isSelected}">

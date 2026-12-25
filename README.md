@@ -14,7 +14,7 @@ Explore **all 28 Indian states and 8 union territories** on a real interactive S
 - **Local Bazaar + Online Links** — Every specialty links directly to authentic markets/emporiums via Google Maps, and high-demand online staples (`popularOnline: true`) include a quick **Search on Amazon.in** link alongside a **Popular Online** badge.
 - **Interactive Discovery** — **"Surprise Me"** jumps to a random unexplored state/UT, and the header tracks your atlas progress (`Explored X / 36` saved in `localStorage` under `sourcedInIndiaExplored`).
 - **Persistent Shopping List Drawer** — Save or remove any specialty, check items off, jump directly to a state, and copy the checklist (with GI/Regional status and indicative price ranges) with one click. Stored in `localStorage` under `sourcedInIndiaList`.
-- **Editorial Block-Print Aesthetic** — Parchment `#FBF7F0`, terracotta accent `#C25232`, deep indigo ink `#1F2A37`, subtle SVG paper grain, `Playfair Display` headings, and `DM Sans` body typography.
+- **Modern Dark Editorial Aesthetic** — Deep obsidian canvas (`#0E1116`), elevated charcoal cards (`#161B22`), saffron-terracotta accent (`#E26D45`), crisp off-white typography (`#F3F4F6`), `Playfair Display` headings, and `DM Sans` body text.
 
 ## File Structure
 
