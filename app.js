@@ -105,6 +105,111 @@
     'Carpets',
   ];
 
+  const SYNONYM_GROUPS = [
+    ['chilli', 'chili', 'chillies', 'chilies', 'mirch', 'mircha', 'mirchi'],
+    ['jewellery', 'jewelry', 'ornament', 'ornaments'],
+    ['saree', 'sarees', 'sari', 'saris'],
+    ['turmeric', 'haldi', 'haladi'],
+    ['cardamom', 'elaichi', 'elachi'],
+    ['saffron', 'kesar', 'zafran'],
+    ['tea', 'chai'],
+    ['coffee', 'kaapi', 'kapi'],
+    ['peda', 'pera', 'pedha'],
+    ['churpi', 'chhurpi'],
+    ['gamosa', 'gamusa'],
+    ['pashmina', 'cashmere'],
+    ['litchi', 'lychee'],
+    ['cashew', 'kaju'],
+    ['jaggery', 'gur', 'jaggary'],
+    ['mehndi', 'mehendi', 'henna'],
+    ['attar', 'ittar'],
+    ['kanchipuram', 'kanjeevaram', 'kanjivaram'],
+    ['cinnamon', 'dalchini'],
+    ['ginger', 'adrak'],
+    ['honey', 'shahad'],
+    ['mango', 'mangoes', 'aam'],
+    ['orange', 'oranges', 'mandarin', 'tangerine'],
+    ['lemon', 'lemons', 'lime', 'nimbu'],
+    ['woolen', 'woollen', 'wool'],
+    ['color', 'colour', 'colors', 'colours'],
+    ['flavor', 'flavour'],
+    ['pottery', 'ceramic', 'ceramics', 'terracotta', 'earthenware'],
+    ['carpet', 'carpets', 'rug', 'rugs', 'dhurrie', 'durrie'],
+    ['shawl', 'shawls', 'stole', 'stoles'],
+    ['bamboo', 'cane', 'rattan'],
+    ['pepper', 'peppercorn', 'peppercorns'],
+  ];
+
+  function normalizeSearchText(str) {
+    return String(str ?? '')
+      .toLowerCase()
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .replace(/[^a-z0-9\s]/g, ' ')
+      .replace(/\s+/g, ' ')
+      .trim();
+  }
+
+  function simpleSingular(token) {
+    if (token.length <= 3) return token;
+    if (token.endsWith('ies') && token.length > 4) return `${token.slice(0, -3)}y`;
+    if (/(ches|shes|xes|ses|oes)$/.test(token) && token.length > 4) return token.slice(0, -2);
+    if (token.endsWith('s') && !token.endsWith('ss')) return token.slice(0, -1);
+    return token;
+  }
+
+  const SYNONYM_LOOKUP = new Map();
+  for (const group of SYNONYM_GROUPS) {
+    const normalizedGroup = group.map(normalizeSearchText);
+    for (const term of normalizedGroup) {
+      if (!SYNONYM_LOOKUP.has(term)) SYNONYM_LOOKUP.set(term, new Set());
+      const set = SYNONYM_LOOKUP.get(term);
+      for (const member of normalizedGroup) set.add(member);
+    }
+  }
+
+  function expandTokenVariants(rawToken) {
+    const token = normalizeSearchText(rawToken);
+    const variants = new Set();
+    if (!token) return variants;
+    variants.add(token);
+    const sing = simpleSingular(token);
+    variants.add(sing);
+    const groupA = SYNONYM_LOOKUP.get(token);
+    if (groupA) for (const m of groupA) variants.add(m);
+    const groupB = SYNONYM_LOOKUP.get(sing);
+    if (groupB) for (const m of groupB) variants.add(m);
+    return variants;
+  }
+
+  function parseQueryTokens(rawQuery) {
+    const normalized = normalizeSearchText(rawQuery);
+    if (!normalized) return [];
+    const rawTokens = normalized.split(' ').filter(Boolean);
+    return rawTokens.map((token) => ({
+      token,
+      variants: Array.from(expandTokenVariants(token)),
+    }));
+  }
+
+  function variantMatchesText(normalizedText, variant) {
+    if (!variant) return false;
+    if (variant.length <= 2) {
+      return new RegExp(`(?:^| )${variant}(?: |$)`).test(normalizedText);
+    }
+    if (variant.length <= 6 || ['chilli', 'chili', 'chillies', 'chilies', 'mirch', 'mircha', 'mirchi', 'saree', 'sarees', 'sari', 'saris', 'naga'].includes(variant)) {
+      return new RegExp(`(?:^| )${variant}(?:s|es)?(?: |$)`).test(normalizedText);
+    }
+    return new RegExp(`(?:^| )${variant}`).test(normalizedText);
+  }
+
+  function textMatchesTokens(normalizedText, parsedTokens) {
+    if (!parsedTokens.length) return true;
+    return parsedTokens.every(({ variants }) =>
+      variants.some((v) => variantMatchesText(normalizedText, v))
+    );
+  }
+
   const AUTHENTICITY_TESTS = [
     {
       label: 'GI-Tagged Textile Test',
@@ -256,6 +361,7 @@
     statesData: [],
     mapData: null,
     selectedStateId: 'rajasthan',
+    searchScopeStateId: null,
     matchingStateIds: [],
     viewMode: 'geo', // 'geo' | 'tile' | 'list'
     mapLens: 'region', // 'region' | 'gi-density'
@@ -553,30 +659,53 @@
     showToast('Shopping list cleared');
   }
 
-  function stateMatchesMetadata(stateObj, queryLower) {
-    if (!queryLower) return false;
+  function stateIdentityMatches(stateObj, parsedTokens) {
+    if (!parsedTokens.length) return false;
+    const identityText = normalizeSearchText([
+      stateObj.name,
+      stateObj.code,
+      stateObj.capital,
+      stateObj.region,
+    ].join(' '));
+    return textMatchesTokens(identityText, parsedTokens);
+  }
+
+  function stateExportsMatches(stateObj, parsedTokens) {
+    if (!parsedTokens.length) return false;
     const exportsText = (stateObj.exports || [])
       .map((e) => `${e.item} ${e.markets} ${e.note}`)
       .join(' ');
     const producesText = (stateObj.produces || []).join(' ');
     const hubsText = (stateObj.craftHubs || []).join(' ');
-    const haystack = [
-      stateObj.name,
-      stateObj.code,
-      stateObj.capital,
-      stateObj.type,
-      stateObj.region,
+    const metaText = normalizeSearchText([
       stateObj.tagline,
       producesText,
       exportsText,
       hubsText,
-    ]
-      .join(' ')
-      .toLowerCase();
-    return haystack.includes(queryLower);
+    ].join(' '));
+    return textMatchesTokens(metaText, parsedTokens);
   }
 
-  function specialtyMatchesFilters(specialty, queryLower, skipQuery = false) {
+  function getSpecialtySearchHaystack(specialty, stateObj) {
+    const placeText = (specialty.places || [])
+      .map((p) => `${p.name} ${p.type || ''}`)
+      .join(' ');
+    return normalizeSearchText([
+      specialty.name,
+      specialty.originCity || '',
+      specialty.category,
+      specialty.description,
+      specialty.buyingTip,
+      specialty.exportHighlight || '',
+      specialty.onlineQuery || '',
+      placeText,
+      stateObj ? stateObj.name : '',
+      stateObj ? stateObj.region : '',
+      stateObj ? stateObj.capital : '',
+    ].join(' '));
+  }
+
+  function specialtyPassesFacets(specialty) {
     if (state.filters.category !== 'All' && specialty.category !== state.filters.category) {
       return false;
     }
@@ -586,28 +715,21 @@
     if (state.filters.trail && !(specialty.trails || []).includes(state.filters.trail)) {
       return false;
     }
-    if (!queryLower || skipQuery) {
+    return true;
+  }
+
+  function specialtyMatchesFilters(specialty, parsedTokens, stateObj, skipQuery = false) {
+    if (!specialtyPassesFacets(specialty)) {
+      return false;
+    }
+    if (!parsedTokens.length || skipQuery) {
       return true;
     }
-    const placeText = (specialty.places || [])
-      .map((p) => `${p.name} ${p.type || ''}`)
-      .join(' ');
-    const haystack = [
-      specialty.name,
-      specialty.originCity || '',
-      specialty.category,
-      specialty.description,
-      specialty.buyingTip,
-      specialty.exportHighlight || '',
-      placeText,
-    ]
-      .join(' ')
-      .toLowerCase();
-    return haystack.includes(queryLower);
+    return textMatchesTokens(getSpecialtySearchHaystack(specialty, stateObj), parsedTokens);
   }
 
   function computeFilteredResults() {
-    const queryLower = state.filters.query.trim().toLowerCase();
+    const parsedTokens = parseQueryTokens(state.filters.query);
     const matchMap = new Map();
     const matchingStates = [];
     let totalMatchingSpecialties = 0;
@@ -620,25 +742,75 @@
         continue;
       }
 
-      const metaMatched = stateMatchesMetadata(stateObj, queryLower);
-      const matchedSpecs = stateObj.specialties.filter((spec) =>
-        specialtyMatchesFilters(spec, queryLower, metaMatched)
+      if (!parsedTokens.length) {
+        const matchedSpecs = stateObj.specialties.filter((spec) => specialtyPassesFacets(spec));
+        if (matchedSpecs.length > 0) {
+          matchMap.set(stateObj.id, { matched: true, specialties: matchedSpecs });
+          matchingStates.push(stateObj);
+          totalMatchingSpecialties += matchedSpecs.length;
+        } else {
+          matchMap.set(stateObj.id, { matched: false, specialties: [] });
+        }
+        continue;
+      }
+
+      const directSpecs = stateObj.specialties.filter((spec) =>
+        specialtyMatchesFilters(spec, parsedTokens, stateObj, false)
       );
 
+      let matchedSpecs = directSpecs;
+      let isExportFallback = false;
+      if (directSpecs.length === 0 && stateIdentityMatches(stateObj, parsedTokens)) {
+        matchedSpecs = stateObj.specialties.filter((spec) => specialtyPassesFacets(spec));
+      } else if (directSpecs.length === 0 && stateExportsMatches(stateObj, parsedTokens)) {
+        isExportFallback = true;
+      }
+
       if (matchedSpecs.length > 0) {
-        matchMap.set(stateObj.id, { matched: true, specialties: matchedSpecs });
+        matchMap.set(stateObj.id, { matched: true, specialties: matchedSpecs, isExportFallback: false });
         matchingStates.push(stateObj);
         totalMatchingSpecialties += matchedSpecs.length;
+      } else if (isExportFallback) {
+        matchMap.set(stateObj.id, {
+          matched: false,
+          specialties: stateObj.specialties.filter((spec) => specialtyPassesFacets(spec)),
+          isExportFallback: true,
+        });
       } else {
-        matchMap.set(stateObj.id, { matched: false, specialties: [] });
+        matchMap.set(stateObj.id, { matched: false, specialties: [], isExportFallback: false });
       }
     }
 
-    return { matchMap, matchingStates, totalMatchingSpecialties };
+    if (totalMatchingSpecialties === 0 && parsedTokens.length > 0) {
+      for (const stateObj of state.statesData) {
+        const entry = matchMap.get(stateObj.id);
+        if (entry?.isExportFallback && entry.specialties.length > 0) {
+          entry.matched = true;
+          matchingStates.push(stateObj);
+          totalMatchingSpecialties += entry.specialties.length;
+        }
+      }
+    }
+
+    const isSingleStateIdentityQuery =
+      matchingStates.length === 1 && stateIdentityMatches(matchingStates[0], parsedTokens);
+    const isCrossStateSearch =
+      parsedTokens.length > 0 &&
+      state.searchScopeStateId === null &&
+      !isSingleStateIdentityQuery;
+
+    return {
+      matchMap,
+      matchingStates,
+      totalMatchingSpecialties,
+      parsedTokens,
+      isCrossStateSearch,
+    };
   }
 
-  function applySearchQuery(query) {
+  function applySearchQuery(query, { scopeStateId = null } = {}) {
     state.filters.query = query;
+    state.searchScopeStateId = scopeStateId;
     el.searchInput.value = query;
     state.showAllInSelectedState = false;
     state.stateTab = 'all';
@@ -650,6 +822,9 @@
     const target = state.statesData.find((s) => s.id === stateId);
     if (!target) return;
     state.selectedStateId = stateId;
+    if (state.filters.query.trim() !== '') {
+      state.searchScopeStateId = stateId;
+    }
     state.showAllInSelectedState = false;
     if (resetTab) state.stateTab = 'all';
     markExplored(stateId);
@@ -749,6 +924,7 @@
       giOnly: false,
       trail: null,
     };
+    state.searchScopeStateId = null;
     state.showAllInSelectedState = false;
     state.stateTab = 'all';
     state.budget = 'all';
@@ -1129,7 +1305,7 @@
   }
 
   function renderMatchStrip(results) {
-    const { matchingStates, matchMap } = results;
+    const { matchingStates, matchMap, totalMatchingSpecialties } = results;
     if (!hasActiveFilters() || matchingStates.length <= 1) {
       el.matchStrip.hidden = true;
       el.matchStateSelect.innerHTML = '';
@@ -1140,11 +1316,17 @@
     state.matchingStateIds = sorted.map((s) => s.id);
     el.matchStrip.hidden = false;
     el.matchStripLabel.textContent = `${sorted.length} matching states:`;
+    const hasTextQuery = state.filters.query.trim() !== '';
+    const allOption = hasTextQuery
+      ? `<option value="__all__">All ${sorted.length} matching states (${totalMatchingSpecialties} ${totalMatchingSpecialties === 1 ? 'item' : 'items'})</option>`
+      : '';
     const isSelectedMatched = state.matchingStateIds.includes(state.selectedStateId);
-    const placeholder = isSelectedMatched
-      ? ''
-      : '<option value="" disabled selected>Jump to a matching state…</option>';
+    const placeholder =
+      hasTextQuery || isSelectedMatched
+        ? ''
+        : '<option value="" disabled selected>Jump to a matching state…</option>';
     el.matchStateSelect.innerHTML =
+      allOption +
       placeholder +
       sorted
         .map((s) => {
@@ -1152,12 +1334,14 @@
           return `<option value="${escapeHtml(s.id)}">${escapeHtml(s.name)} (${cnt} ${cnt === 1 ? 'item' : 'items'})</option>`;
         })
         .join('');
-    if (isSelectedMatched) {
+    if (hasTextQuery && state.searchScopeStateId === null) {
+      el.matchStateSelect.value = '__all__';
+    } else if (isSelectedMatched) {
       el.matchStateSelect.value = state.selectedStateId;
     }
   }
 
-  function renderSpecialtyCard(stateObj, specialty, isMatched = true) {
+  function renderSpecialtyCard(stateObj, specialty, isMatched = true, { showStateBadge = false } = {}) {
     const itemId = makeItemId(stateObj.id, specialty.name);
     const saved = isSaved(itemId);
 
@@ -1169,6 +1353,11 @@
     const isSeasonal = seasonText.toLowerCase() !== 'year-round';
 
     const metaParts = [];
+    if (showStateBadge) {
+      metaParts.push(
+        `<button type="button" class="card-state-pill ${getRegionClass(stateObj.region)}" data-jump-state-card="${escapeHtml(stateObj.id)}" title="View all specialties in ${escapeHtml(stateObj.name)}"><span class="region-dot" style="background-color:${getRegionDot(stateObj.region)}" aria-hidden="true"></span><span>${escapeHtml(stateObj.name)}</span></button>`
+      );
+    }
     if (specialty.originCity) {
       metaParts.push(`<span class="meta-city">${escapeHtml(specialty.originCity)}</span>`);
     }
@@ -1298,13 +1487,137 @@
     const results = resultsOverride || computeFilteredResults();
     renderMatchStrip(results);
 
-    const { matchMap, matchingStates } = results;
+    const { matchMap, matchingStates, parsedTokens = [], isCrossStateSearch = false } = results;
     if (matchingStates.length === 0) {
       el.stateDetail.innerHTML = `<div class="empty-state">
         <h2 class="empty-state-title">No matching states or specialties found</h2>
-        <p class="empty-state-text">Try searching for a craft, export, or spice (like <em>diamonds</em>, <em>coffee</em>, <em>silk</em>, or <em>turmeric</em>), or reset your active filters.</p>
+        <p class="empty-state-text">Try searching for a craft, export, or spice (like <em>chilli</em>, <em>diamonds</em>, <em>coffee</em>, <em>silk</em>, or <em>turmeric</em>), or reset your active filters.</p>
         <button type="button" class="btn-reset-primary" data-action="reset-all">Reset all filters</button>
       </div>`;
+      return;
+    }
+
+    if (isCrossStateSearch) {
+      const rankPair = (stateObj, spec) => {
+        const nameHit = textMatchesTokens(normalizeSearchText(spec.name), parsedTokens) ? 0 : 1;
+        const metaHit =
+          textMatchesTokens(
+            normalizeSearchText(`${spec.originCity || ''} ${spec.category} ${stateObj.name}`),
+            parsedTokens
+          )
+            ? 0
+            : 1;
+        const giRank = spec.giTagged ? 0 : 1;
+        return nameHit * 4 + metaHit * 2 + giRank;
+      };
+
+      const allPairs = [];
+      for (const s of matchingStates) {
+        const info = matchMap.get(s.id);
+        if (!info || !info.matched) continue;
+        for (const spec of info.specialties) {
+          allPairs.push({ stateObj: s, spec, rank: rankPair(s, spec) });
+        }
+      }
+      allPairs.sort((a, b) => a.rank - b.rank);
+
+      const giTotal = allPairs.filter((p) => p.spec.giTagged).length;
+      const nonGiTotal = allPairs.length - giTotal;
+      const exportTotal = allPairs.filter((p) => p.spec.exportHighlight).length;
+      const onlineTotal = allPairs.filter((p) => p.spec.popularOnline).length;
+
+      const filteredPairs = allPairs
+        .filter(({ spec }) => {
+          if (state.stateTab === 'gi' && !spec.giTagged) return false;
+          if (state.stateTab === 'non-gi' && spec.giTagged) return false;
+          if (state.stateTab === 'export' && !spec.exportHighlight) return false;
+          if (state.stateTab === 'online' && !spec.popularOnline) return false;
+          if (state.budget !== 'all') {
+            const parsed = parsePriceRange(spec.priceRange);
+            if (!parsed) return false;
+            if (state.budget === 'under-500' && parsed.min > 500) return false;
+            if (state.budget === 'under-2000' && parsed.min > 2000) return false;
+            if (state.budget === 'luxury' && parsed.max < 5000) return false;
+          }
+          return true;
+        })
+        .sort((a, b) => {
+          if (state.sortBy === 'gi-first') {
+            const diff = Number(Boolean(b.spec.giTagged)) - Number(Boolean(a.spec.giTagged));
+            return diff !== 0 ? diff : a.rank - b.rank;
+          }
+          if (state.sortBy === 'price-asc' || state.sortBy === 'price-desc') {
+            const pa = parsePriceRange(a.spec.priceRange);
+            const pb = parsePriceRange(b.spec.priceRange);
+            const va = pa ? (state.sortBy === 'price-asc' ? pa.min : pa.max) : (state.sortBy === 'price-asc' ? Infinity : -1);
+            const vb = pb ? (state.sortBy === 'price-asc' ? pb.min : pb.max) : (state.sortBy === 'price-asc' ? Infinity : -1);
+            return state.sortBy === 'price-asc' ? va - vb : vb - va;
+          }
+          return a.rank - b.rank;
+        });
+
+      const scopeLabel = state.filters.region === 'All' ? 'All India' : `${state.filters.region} India`;
+      const queryLabel = state.filters.query.trim();
+      const tabsHtml = `<div class="state-controls-row">
+        <div class="state-tabs" role="tablist" aria-label="Filter search results">
+          <button type="button" class="state-tab-btn${state.stateTab === 'all' ? ' is-active' : ''}" data-state-tab="all" role="tab" aria-selected="${state.stateTab === 'all'}">All <span class="tab-count">(${allPairs.length})</span></button>
+          <button type="button" class="state-tab-btn${state.stateTab === 'gi' ? ' is-active' : ''}" data-state-tab="gi" role="tab" aria-selected="${state.stateTab === 'gi'}">GI <span class="tab-count">(${giTotal})</span></button>
+          <button type="button" class="state-tab-btn${state.stateTab === 'non-gi' ? ' is-active' : ''}" data-state-tab="non-gi" role="tab" aria-selected="${state.stateTab === 'non-gi'}">Regional <span class="tab-count">(${nonGiTotal})</span></button>
+          <button type="button" class="state-tab-btn${state.stateTab === 'export' ? ' is-active' : ''}" data-state-tab="export" role="tab" aria-selected="${state.stateTab === 'export'}">Exports <span class="tab-count">(${exportTotal})</span></button>
+          <button type="button" class="state-tab-btn${state.stateTab === 'online' ? ' is-active' : ''}" data-state-tab="online" role="tab" aria-selected="${state.stateTab === 'online'}">Online <span class="tab-count">(${onlineTotal})</span></button>
+        </div>
+        <div class="state-util-controls">
+          <select class="state-select" id="budgetFilterSelect" data-control="budget" aria-label="Filter by budget">
+            <option value="all"${state.budget === 'all' ? ' selected' : ''}>All Budgets</option>
+            <option value="under-500"${state.budget === 'under-500' ? ' selected' : ''}>Under ₹500</option>
+            <option value="under-2000"${state.budget === 'under-2000' ? ' selected' : ''}>Under ₹2,000</option>
+            <option value="luxury"${state.budget === 'luxury' ? ' selected' : ''}>₹5,000+</option>
+          </select>
+          <select class="state-select" id="sortSelect" data-control="sort" aria-label="Sort specialties">
+            <option value="featured"${state.sortBy === 'featured' ? ' selected' : ''}>Sort: Relevance</option>
+            <option value="gi-first"${state.sortBy === 'gi-first' ? ' selected' : ''}>GI-Tagged First</option>
+            <option value="price-asc"${state.sortBy === 'price-asc' ? ' selected' : ''}>Price: Low → High</option>
+            <option value="price-desc"${state.sortBy === 'price-desc' ? ' selected' : ''}>Price: High → Low</option>
+          </select>
+        </div>
+      </div>`;
+
+      const cardsHtml =
+        filteredPairs.length > 0
+          ? filteredPairs
+              .map(({ stateObj, spec }) =>
+                renderSpecialtyCard(stateObj, spec, true, { showStateBadge: true })
+              )
+              .join('')
+          : `<div class="empty-state">
+              <h3 class="empty-state-title">No search results match this tab or budget</h3>
+              <p class="empty-state-text">Reset the tab or budget filter to view all ${allPairs.length} results for &ldquo;${escapeHtml(queryLabel)}&rdquo;.</p>
+              <button type="button" class="btn-reset-primary" data-action="reset-local-controls">Show All ${allPairs.length} Results</button>
+            </div>`;
+
+      el.stateDetail.innerHTML = `
+        <header class="state-header search-results-header">
+          <div class="state-eyebrow-row">
+            <span class="state-eyebrow">Search Results · ${escapeHtml(scopeLabel)}</span>
+            <span class="state-type-pill">${matchingStates.length} ${matchingStates.length === 1 ? 'state' : 'states'} matched</span>
+          </div>
+          <div class="state-title-row">
+            <h2 class="state-name">&ldquo;${escapeHtml(queryLabel)}&rdquo;</h2>
+            <div class="state-title-right">
+              <span class="state-stats-badge">${allPairs.length} ${allPairs.length === 1 ? 'specialty' : 'specialties'} across ${matchingStates.length} ${matchingStates.length === 1 ? 'state' : 'states'}</span>
+              <button type="button" class="btn-share-state" data-action="share-view" title="Copy shareable link to this search">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
+                </svg>
+                <span>Share</span>
+              </button>
+            </div>
+          </div>
+          <p class="state-tagline">Click any state badge on a card or use the dropdown above to explore that state&rsquo;s full dossier.</p>
+        </header>
+        ${tabsHtml}
+        <div class="specialty-grid">${cardsHtml}</div>
+      `;
       return;
     }
 
@@ -1489,11 +1802,12 @@
 
   /* ==================== Search Suggestions ==================== */
   function buildSuggestions(rawQuery) {
-    const q = rawQuery.trim().toLowerCase();
+    const trimmed = rawQuery.trim();
+    const parsedTokens = parseQueryTokens(trimmed);
     state.suggestionActions = [];
     state.suggestionIndex = -1;
 
-    if (!q) {
+    if (!parsedTokens.length) {
       const html = `
         <div class="sug-section">
           <h4 class="sug-heading">Popular GI &amp; Regional Specialties</h4>
@@ -1519,39 +1833,39 @@
     }
 
     const matchedStates = state.statesData
-      .filter(
-        (s) =>
-          s.name.toLowerCase().includes(q) ||
-          s.code.toLowerCase().includes(q) ||
-          s.capital.toLowerCase().includes(q)
-      )
+      .filter((s) => stateIdentityMatches(s, parsedTokens))
       .slice(0, 5);
 
-    const matchedSpecs = [];
+    const specCandidates = [];
     for (const s of state.statesData) {
       for (const sp of s.specialties) {
-        if (
-          sp.name.toLowerCase().includes(q) ||
-          (sp.originCity || '').toLowerCase().includes(q) ||
-          sp.category.toLowerCase().includes(q)
-        ) {
-          matchedSpecs.push({ state: s, spec: sp });
-          if (matchedSpecs.length >= 6) break;
+        const nameNorm = normalizeSearchText(sp.name);
+        const metaNorm = normalizeSearchText(`${sp.originCity || ''} ${sp.category} ${s.name}`);
+        const nameHit = textMatchesTokens(nameNorm, parsedTokens);
+        const metaHit = !nameHit && textMatchesTokens(metaNorm, parsedTokens);
+        const bodyHit =
+          !nameHit &&
+          !metaHit &&
+          textMatchesTokens(getSpecialtySearchHaystack(sp, s), parsedTokens);
+        if (nameHit || metaHit || bodyHit) {
+          const rank = (nameHit ? 0 : metaHit ? 2 : 4) + (sp.giTagged ? 0 : 1);
+          specCandidates.push({ state: s, spec: sp, rank });
         }
       }
-      if (matchedSpecs.length >= 6) break;
     }
+    specCandidates.sort((a, b) => a.rank - b.rank);
+    const matchedSpecs = specCandidates.slice(0, 8);
 
     const exportTerms = new Map();
     for (const s of state.statesData) {
       for (const p of s.produces || []) {
-        if (p.toLowerCase().includes(q)) {
+        if (textMatchesTokens(normalizeSearchText(p), parsedTokens)) {
           const key = p.trim();
           exportTerms.set(key, (exportTerms.get(key) || new Set()).add(s.id));
         }
       }
       for (const ex of s.exports || []) {
-        if (ex.item.toLowerCase().includes(q)) {
+        if (textMatchesTokens(normalizeSearchText(ex.item), parsedTokens)) {
           const key = ex.item.trim();
           exportTerms.set(key, (exportTerms.get(key) || new Set()).add(s.id));
         }
@@ -1560,6 +1874,19 @@
     const matchedExports = Array.from(exportTerms.entries()).slice(0, 5);
 
     const sections = [];
+    const totalMatches = specCandidates.length;
+    const totalMatchedStates = new Set(specCandidates.map((c) => c.state.id)).size;
+
+    if (totalMatches > 0) {
+      const seeAllIdx =
+        state.suggestionActions.push(() => applySearchQuery(trimmed)) - 1;
+      sections.push(`<div class="sug-section sug-section--top">
+        <button type="button" class="sug-see-all-btn" data-sug-idx="${seeAllIdx}">
+          <span>See all <strong>${totalMatches}</strong> ${totalMatches === 1 ? 'result' : 'results'} for &ldquo;${escapeHtml(trimmed)}&rdquo; across ${totalMatchedStates} ${totalMatchedStates === 1 ? 'state' : 'states'}</span>
+          <span aria-hidden="true">&rarr;</span>
+        </button>
+      </div>`);
+    }
 
     if (matchedStates.length > 0) {
       sections.push(`<div class="sug-section">
@@ -1591,6 +1918,7 @@
               const idx =
                 state.suggestionActions.push(() => {
                   state.filters.query = spec.name;
+                  state.searchScopeStateId = s.id;
                   el.searchInput.value = spec.name;
                   state.selectedStateId = s.id;
                   state.stateTab = 'all';
@@ -1615,7 +1943,7 @@
         <ul class="sug-list">
           ${matchedExports
             .map(([label, stateIds]) => {
-              const idx = state.suggestionActions.push(() => applySearchQuery(rawQuery.trim())) - 1;
+              const idx = state.suggestionActions.push(() => applySearchQuery(trimmed)) - 1;
               return `<li><button type="button" class="sug-item-btn" data-sug-idx="${idx}">
                 <span class="sug-item-main">${escapeHtml(label)}</span>
                 <span class="sug-item-sub">${stateIds.size} ${stateIds.size === 1 ? 'state' : 'states'}</span>
@@ -1629,7 +1957,7 @@
     el.searchSuggestions.innerHTML =
       sections.length > 0
         ? sections.join('')
-        : `<p class="sug-empty">No quick suggestions for "${escapeHtml(rawQuery)}". Try <em>coffee</em>, <em>silk</em>, <em>diamonds</em>, or <em>turmeric</em>.</p>`;
+        : `<p class="sug-empty">No quick suggestions for "${escapeHtml(rawQuery)}". Try <em>chilli</em>, <em>coffee</em>, <em>silk</em>, <em>diamonds</em>, or <em>turmeric</em>.</p>`;
   }
 
   function openSuggestions() {
@@ -2120,6 +2448,7 @@
     el.searchInput.addEventListener('focus', () => openSuggestions());
     el.searchInput.addEventListener('input', (event) => {
       state.filters.query = event.target.value;
+      state.searchScopeStateId = null;
       state.showAllInSelectedState = false;
       buildSuggestions(state.filters.query);
       if (!state.suggestionsOpen) openSuggestions();
@@ -2137,10 +2466,21 @@
       } else if (event.key === 'ArrowUp') {
         event.preventDefault();
         highlightSuggestion(state.suggestionIndex - 1);
-      } else if (event.key === 'Enter' && state.suggestionsOpen && state.suggestionIndex >= 0) {
-        event.preventDefault();
-        const fn = state.suggestionActions[state.suggestionIndex];
-        if (fn) fn();
+      } else if (event.key === 'Enter') {
+        if (state.suggestionsOpen && state.suggestionIndex >= 0) {
+          event.preventDefault();
+          const fn = state.suggestionActions[state.suggestionIndex];
+          if (fn) fn();
+        } else {
+          event.preventDefault();
+          state.searchScopeStateId = null;
+          state.stateTab = 'all';
+          closeSuggestions();
+          renderAll({ autoSelectMatch: true });
+          if (window.innerWidth < 1024) {
+            el.detailPanel.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+        }
       } else if (event.key === 'Escape') {
         closeSuggestions();
       }
@@ -2161,6 +2501,7 @@
 
     el.clearSearchBtn.addEventListener('click', () => {
       state.filters.query = '';
+      state.searchScopeStateId = null;
       el.searchInput.value = '';
       state.showAllInSelectedState = false;
       closeSuggestions();
@@ -2295,8 +2636,14 @@
     }
 
     el.matchStateSelect.addEventListener('change', () => {
-      if (el.matchStateSelect.value) {
-        selectState(el.matchStateSelect.value, { scrollToDetail: false });
+      const val = el.matchStateSelect.value;
+      if (val === '__all__') {
+        state.searchScopeStateId = null;
+        state.stateTab = 'all';
+        renderAll();
+      } else if (val) {
+        state.searchScopeStateId = val;
+        selectState(val, { scrollToDetail: false });
       }
     });
 
@@ -2305,6 +2652,14 @@
 
     // Detail panel interactions
     el.stateDetail.addEventListener('click', (event) => {
+      const jumpCardBtn = event.target.closest('button[data-jump-state-card]');
+      if (jumpCardBtn) {
+        const targetId = jumpCardBtn.dataset.jumpStateCard;
+        state.searchScopeStateId = targetId;
+        selectState(targetId, { scrollToDetail: false });
+        return;
+      }
+
       const saveBtn = event.target.closest('button[data-save-state][data-save-name]');
       if (saveBtn) {
         const stateObj = state.statesData.find((s) => s.id === saveBtn.dataset.saveState);
