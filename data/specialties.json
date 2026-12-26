@@ -12602,13 +12602,11 @@
       "col": 6
     },
     "produces": [
-      "100% certified organic large cardamom",
-      "Temi Estate organic orthodox tea",
-      "Dalle Khursani fiery cherry chilies",
-      "Lepcha backstrap weaves & thangka scrolls",
-      "Organic ginger, turmeric & mandarin oranges",
-      "High-altitude Sea Buckthorn berries (North Sikkim)",
-      "Traditional Yak Churpi cheese"
+      "GI Sikkim large black cardamom & Dalle Khursani chili",
+      "Temi Estate organic tea & Sikkim mandarin oranges",
+      "Choktse carved tables, thangka scrolls & prayer flags",
+      "Lepcha weaves, carpets & monastery herbal incense",
+      "Rhododendron squash, buckwheat, gundruk & yak churpi"
     ],
     "exports": [
       {
@@ -12699,7 +12697,7 @@
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sikkim+Organic+Market+Gangtok+India"
           }
         ],
-        "originCity": "Darbhanga"
+        "originCity": "Gangtok"
       },
       {
         "name": "Sikkim Large Black Cardamom",
@@ -12732,7 +12730,7 @@
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sikkim+Organic+Market+Gangtok+India"
           }
         ],
-        "originCity": "Darbhanga"
+        "originCity": "Mangan"
       },
       {
         "name": "Sikkimese Thangka Scroll Paintings",
@@ -12757,7 +12755,7 @@
         ],
         "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Buddha_Vairocana_-_Google_Art_Project.jpg/960px-Buddha_Vairocana_-_Google_Art_Project.jpg",
         "imageAlt": "Sikkimese Thangka Scroll Paintings — Sikkim",
-        "originCity": "Darbhanga"
+        "originCity": "Gangtok"
       },
       {
         "name": "Lepcha Backstrap Cotton Weaves",
@@ -12812,7 +12810,7 @@
         "bestSeason": "Year-round",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Tibetan_wool_rug_with_Gau_%28amulet%29_design%2C_woven_about_1900.jpg",
         "imageAlt": "Sikkimese Hand-Knotted Carpets — Sikkim",
-        "originCity": "Darbhanga"
+        "originCity": "Gangtok"
       },
       {
         "name": "North Sikkim Sea Buckthorn Pulp",
@@ -12844,7 +12842,7 @@
         "bestSeason": "Aug – Oct (Harvest)",
         "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Original_sea_buckthorn_juice_and_5-times_diluted_sea_buckthorn_juice.jpg/960px-Original_sea_buckthorn_juice_and_5-times_diluted_sea_buckthorn_juice.jpg",
         "imageAlt": "North Sikkim Sea Buckthorn Pulp — Sikkim",
-        "originCity": "Darbhanga"
+        "originCity": "Lachen"
       },
       {
         "name": "Sikkim Hard Churpi (Smoked Yak Cheese)",
@@ -12870,7 +12868,260 @@
         "bestSeason": "Year-round",
         "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Chhurpi_Nep.jpg/960px-Chhurpi_Nep.jpg",
         "imageAlt": "Sikkim Hard Churpi (Smoked Yak Cheese) — Sikkim",
-        "originCity": "Darbhanga"
+        "originCity": "Lachung"
+      },
+      {
+        "name": "Sikkim Choktse Carved Folding Table",
+        "category": "Handicrafts",
+        "giTagged": false,
+        "exportHighlight": "Iconic Himalayan Painted Woodcraft",
+        "priceRange": "₹2,800 – ₹18,000",
+        "trails": [
+          "metal-stone",
+          "travel-gifts",
+          "small-town-gems"
+        ],
+        "description": "Hand-carved foldable low wooden tables crafted at Gangtok’s Directorate of Handicrafts and Handloom, brightly painted with auspicious Himalayan dragons, snow lions, endless knots, and blossoming lotus motifs.",
+        "buyingTip": "Request compact hinged travel-sized Choktse tables with crisp raised-gesso brushwork and secure brass folding latches.",
+        "places": [
+          {
+            "name": "Directorate of Handicrafts & Handloom (Gangtok)",
+            "type": "State Craft Centre",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Directorate+of+Handicrafts+and+Handloom+Gangtok+Sikkim+India"
+          },
+          {
+            "name": "MG Marg Emporium (Gangtok)",
+            "type": "Town Promenade",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=MG+Marg+Gangtok+Sikkim+India"
+          }
+        ],
+        "popularOnline": false,
+        "onlineQuery": "Sikkim Choktse carved folding wooden table",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Tibetan_message_boards_and_folding_table_Asian_Art_Museum_SF.JPG/960px-Tibetan_message_boards_and_folding_table_Asian_Art_Museum_SF.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAlt": "Sikkim Choktse Carved Folding Table — Sikkim",
+        "originCity": "Gangtok"
+      },
+      {
+        "name": "Sikkim Mandarin Orange",
+        "category": "Food",
+        "giTagged": false,
+        "exportHighlight": "100% Certified Organic Hill Citrus",
+        "priceRange": "₹120 – ₹320 / kg",
+        "trails": [
+          "spice-tea",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Harvested from India’s first 100%-organic state across steep sunlit orchards in West and South Sikkim, thin-peel Sikkim mandarins deliver vibrant sweet-tart juice and fragrant zest without synthetic sprays.",
+        "buyingTip": "Peak sweetness arrives late November through January; seek firm, bright glossy fruit at Gyalshing or Lal Bazaar farmers stalls.",
+        "places": [
+          {
+            "name": "Lal Bazaar (Gangtok)",
+            "type": "Farmers Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lal+Bazaar+Kanchenjunga+Shopping+Complex+Gangtok+Sikkim+India"
+          },
+          {
+            "name": "Gyalshing Town Market",
+            "type": "Orchard Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gyalshing+Market+West+Sikkim+India"
+          }
+        ],
+        "popularOnline": false,
+        "onlineQuery": "Sikkim organic mandarin orange",
+        "bestSeason": "Nov – Jan (Harvest)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Tangerine_Macro.JPG/960px-Tangerine_Macro.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAlt": "Sikkim Mandarin Orange — Sikkim",
+        "originCity": "Gyalshing"
+      },
+      {
+        "name": "Sikkim Rhododendron Squash",
+        "category": "Food",
+        "giTagged": false,
+        "exportHighlight": "Floral Himalayan Preserve",
+        "priceRange": "₹260 – ₹580 / bottle",
+        "trails": [
+          "spice-tea",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Ruby-crimson cordial gently simmered from hand-plucked Himalayan burans (rhododendron) petals carpeting West and South Sikkim slopes every spring. Mix chilled with sparkling water or warm tea for bright tart-floral refreshment.",
+        "buyingTip": "Check the ingredient label for real Rhododendron arboreum petal extract and buy sealed glass bottles from government-certified co-ops.",
+        "places": [
+          {
+            "name": "Ravangla Local Market",
+            "type": "Hill Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ravangla+Market+South+Sikkim+India"
+          },
+          {
+            "name": "MG Marg Organic Stores (Gangtok)",
+            "type": "Specialty Shop",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=MG+Marg+Gangtok+Sikkim+India"
+          }
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Sikkim rhododendron squash burans juice",
+        "bestSeason": "Mar – Jun (Spring Bloom)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Rhododendron_arboreum_subsp._nilagiricum_%281%29.jpg/960px-Rhododendron_arboreum_subsp._nilagiricum_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAlt": "Sikkim Rhododendron Squash — Sikkim",
+        "originCity": "Ravangla"
+      },
+      {
+        "name": "Sikkim Monastery Herbal Incense",
+        "category": "Wellness",
+        "giTagged": false,
+        "exportHighlight": "Pure Alpine Botanical Incense",
+        "priceRange": "₹180 – ₹650 / bundle",
+        "trails": [
+          "travel-gifts",
+          "amazon-bestsellers"
+        ],
+        "description": "Hand-rolled without bamboo cores or synthetic perfumes using high-altitude juniper needles, rhododendron leaves, cedarwood, saffron, and medicinal herbs from monastery workshops around Rumtek and Gangtok.",
+        "buyingTip": "Authentic Tibetan-style coreless sticks smell softly earthy and woody when unlit—never sharply perfumey—and break cleanly into ceramic burners.",
+        "places": [
+          {
+            "name": "Rumtek Monastery Craft Stalls",
+            "type": "Monastery Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Rumtek+Monastery+Gangtok+Sikkim+India"
+          },
+          {
+            "name": "MG Marg Tibetan Shops (Gangtok)",
+            "type": "Town Promenade",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=MG+Marg+Gangtok+Sikkim+India"
+          }
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Sikkim Tibetan herbal monastery incense",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Burning_incense_sticks_at_Wutai_Shan.jpg/960px-Burning_incense_sticks_at_Wutai_Shan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAlt": "Sikkim Monastery Herbal Incense — Sikkim",
+        "originCity": "Gangtok"
+      },
+      {
+        "name": "Sikkim Organic Buckwheat Flour",
+        "category": "Food",
+        "giTagged": false,
+        "exportHighlight": "100% Organic Ancient Grain",
+        "priceRange": "₹190 – ₹420 / 500g",
+        "trails": [
+          "spice-tea",
+          "amazon-bestsellers"
+        ],
+        "description": "Stone-milled from rosy-white phapar (buckwheat) grown across cool organic slopes around Namchi and West Sikkim. Naturally gluten-free with a rich nutty aroma ideal for Himalayan pancakes, momos, and noodles.",
+        "buyingTip": "Buy darker hull-flecked kutto/phapar flour for deeper mineral flavor and seal tightly in cool storage.",
+        "places": [
+          {
+            "name": "Namchi Central Market",
+            "type": "Produce Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Namchi+Central+Park+Market+South+Sikkim+India"
+          },
+          {
+            "name": "Sikkim Organic Retail Outlet (Gangtok)",
+            "type": "State Co-op",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lal+Bazaar+Gangtok+Sikkim+India"
+          }
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Sikkim organic buckwheat flour phapar",
+        "bestSeason": "Oct – Feb (Harvest)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Fagopyrum_esculentum_seeds_%28boekweit%29.jpg/960px-Fagopyrum_esculentum_seeds_%28boekweit%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAlt": "Sikkim Organic Buckwheat Flour — Sikkim",
+        "originCity": "Namchi"
+      },
+      {
+        "name": "Sikkim Gundruk Fermented Greens",
+        "category": "Food",
+        "giTagged": false,
+        "exportHighlight": "Heritage Fermented Mountain Staple",
+        "priceRange": "₹160 – ₹380 / 200g",
+        "trails": [
+          "spice-tea",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Naturally fermented mustard, cauliflower, and radish leaves carefully sun-dried into crisp dark flakes. Lightweight to pack and deeply tangy, gundruk anchors Sikkim’s beloved comfort soup, gundruk ko jhol.",
+        "buyingTip": "Sniff for a pleasant tangy-smoky pickle aroma with zero dampness; store dry packets airtight for up to a year.",
+        "places": [
+          {
+            "name": "Lal Bazaar Upper Floor (Gangtok)",
+            "type": "Farmers Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lal+Bazaar+Gangtok+Sikkim+India"
+          },
+          {
+            "name": "Pelling Market",
+            "type": "Hill Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pelling+Market+West+Sikkim+India"
+          }
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Sikkim gundruk dried fermented greens",
+        "bestSeason": "Dec – Mar (Sun-Dried Season)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Gundruk_NP.jpg/960px-Gundruk_NP.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAlt": "Sikkim Gundruk Fermented Greens — Sikkim",
+        "originCity": "Gangtok"
+      },
+      {
+        "name": "Sikkim Tibetan Prayer Flags",
+        "category": "Handicrafts",
+        "giTagged": false,
+        "exportHighlight": "Woodblock-Printed Himalayan Icon",
+        "priceRange": "₹120 – ₹550 / roll",
+        "trails": [
+          "travel-gifts",
+          "amazon-bestsellers"
+        ],
+        "description": "Hand-printed with carved woodblocks onto natural cotton squares in the five elemental hues—blue, white, red, green, and yellow—bearing Wind Horse (Lungta) prayers that flutter across mountain passes and courtyards.",
+        "buyingTip": "Choose woven cotton cloth rather than shiny polyester so prints weather softly and honor Himalayan monastery tradition.",
+        "places": [
+          {
+            "name": "MG Marg (Gangtok)",
+            "type": "Town Promenade",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=MG+Marg+Gangtok+Sikkim+India"
+          },
+          {
+            "name": "Enchey Monastery Gift Stalls",
+            "type": "Monastery Shop",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Enchey+Monastery+Gangtok+Sikkim+India"
+          }
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Sikkim cotton Tibetan prayer flags Lungta",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Tibetian_Pray_Flags.JPG/960px-Tibetian_Pray_Flags.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAlt": "Sikkim Tibetan Prayer Flags — Sikkim",
+        "originCity": "Gangtok"
+      },
+      {
+        "name": "Sikkim Organic Hill Ginger",
+        "category": "Spices",
+        "giTagged": false,
+        "exportHighlight": "Export-Grade Certified Organic Ginger",
+        "priceRange": "₹140 – ₹360 / 500g",
+        "trails": [
+          "spice-tea",
+          "global-exports",
+          "amazon-bestsellers"
+        ],
+        "description": "Sikkim’s bold organic Bhaise and Gorubathane ginger varieties flourish across red loamy slopes in Soreng and West Sikkim, prized globally for succulent crisp flesh, citrusy aroma, and clean zero-chemical certification.",
+        "buyingTip": "Look for dehydrated sliced flakes or certified organic ginger powder if flying internationally, since fresh soil-dusted roots face customs checks.",
+        "places": [
+          {
+            "name": "Soreng Organic Farmers Market",
+            "type": "Produce Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Soreng+Market+West+Sikkim+India"
+          },
+          {
+            "name": "Lal Bazaar (Gangtok)",
+            "type": "Farmers Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lal+Bazaar+Gangtok+Sikkim+India"
+          }
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Sikkim organic ginger powder flakes",
+        "bestSeason": "Dec – Mar (Harvest)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Ginger_roots_in_supermarket.JPG/960px-Ginger_roots_in_supermarket.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAlt": "Sikkim Organic Hill Ginger — Sikkim",
+        "originCity": "Soreng"
       }
     ]
   },
@@ -12887,14 +13138,11 @@
       "col": 8
     },
     "produces": [
-      "Apatani, Adi & Nyishi backstrap textiles",
-      "Monpa sukso bark paper & woollen carpets",
-      "Organic kiwi, oranges, large cardamom & ginger",
-      "Smoked bamboo & cane basketry",
-      "Yak cheese (churpi) & forest honey",
-      "Tawang wild Sea Buckthorn berries",
-      "Singpho Phalap bamboo-smoked tea",
-      "Idu Mishmi weaves & Wakro oranges"
+      "GI Apatani, Adi, Nyishi, Tangsa & Monpa textiles",
+      "GI Wancho wooden craft, Monpa bark paper & wool carpets",
+      "GI Wakro Arunachal orange, Adi Kiker ginger & Ziro kiwi",
+      "GI Khaw Tai Khamti rice & Angnyat foxtail millet",
+      "GI Tawang Yak Churpi, Singpho Phalap tea & sea buckthorn"
     ],
     "exports": [
       {
@@ -12949,12 +13197,12 @@
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hapoli+Market+Ziro+Arunachal+Pradesh+India"
           }
         ],
-        "originCity": "Patan"
+        "originCity": "Ziro"
       },
       {
         "name": "Adi Handwoven Textiles",
         "category": "Textiles",
-        "giTagged": false,
+        "giTagged": true,
         "popularOnline": false,
         "priceRange": "₹1,200 – ₹7,500",
         "bestSeason": "Year-round",
@@ -12977,7 +13225,7 @@
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hapoli+Market+Ziro+Arunachal+Pradesh+India"
           }
         ],
-        "originCity": "Itanagar"
+        "originCity": "Pasighat"
       },
       {
         "name": "Monpa Handmade Bark Paper",
@@ -13008,7 +13256,7 @@
         "bestSeason": "Year-round",
         "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Drying_handmade_paper.jpg/960px-Drying_handmade_paper.jpg",
         "imageAlt": "Monpa Handmade Bark Paper — Arunachal Pradesh",
-        "originCity": "Itanagar"
+        "originCity": "Tawang"
       },
       {
         "name": "Arunachal Bamboo Basketry",
@@ -13073,7 +13321,7 @@
       {
         "name": "Arunachal Yak Churpi",
         "category": "Food",
-        "giTagged": false,
+        "giTagged": true,
         "popularOnline": false,
         "priceRange": "₹320 – ₹680 / 250g",
         "bestSeason": "Year-round",
@@ -13097,7 +13345,7 @@
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Dirang+Market+Arunachal+Pradesh+India"
           }
         ],
-        "originCity": "Gangtok"
+        "originCity": "Tawang"
       },
       {
         "name": "Tawang Sea Buckthorn Berries",
@@ -13130,7 +13378,7 @@
       {
         "name": "Singpho Phalap Smoked Bamboo Tea",
         "category": "Tea",
-        "giTagged": false,
+        "giTagged": true,
         "popularOnline": true,
         "onlineQuery": "Singpho phalap smoked bamboo tea Arunachal",
         "exportHighlight": "",
@@ -13152,7 +13400,7 @@
         ],
         "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Lapsang_Souchong.jpg/960px-Lapsang_Souchong.jpg",
         "imageAlt": "Singpho Phalap Smoked Bamboo Tea — Arunachal Pradesh",
-        "originCity": "Margherita"
+        "originCity": "Namsai"
       },
       {
         "name": "Idu Mishmi Handwoven Textiles",
@@ -13178,6 +13426,294 @@
         "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/This_is_a_traditional_handwoven_Naga_shawl.jpg/960px-This_is_a_traditional_handwoven_Naga_shawl.jpg",
         "imageAlt": "Idu Mishmi Handwoven Textiles — Arunachal Pradesh",
         "originCity": "Roing"
+      },
+      {
+        "name": "Arunachal Wakro Mandarin Orange",
+        "category": "Food",
+        "giTagged": true,
+        "exportHighlight": "GI Himalayan Citrus Export",
+        "priceRange": "₹120 – ₹280 / kg",
+        "trails": [
+          "spice-tea",
+          "global-exports",
+          "small-town-gems"
+        ],
+        "description": "Registered as GI Arunachal Orange, thin-skinned sweet mandarins from chemical-free hill orchards around Wakro and Lohit burst with bright honeyed juice and floral citrus oils.",
+        "buyingTip": "Buy firm, glossy bright-orange fruit straight from Wakro roadside stalls or winter farmers markets between November and January.",
+        "places": [
+          {
+            "name": "Wakro Orange Orchard Market",
+            "type": "Orchard Hub",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Wakro+Lohit+Arunachal+Pradesh+India"
+          },
+          {
+            "name": "Tezu Main Market",
+            "type": "Town Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tezu+Market+Arunachal+Pradesh+India"
+          }
+        ],
+        "popularOnline": false,
+        "onlineQuery": "Arunachal Wakro orange GI",
+        "bestSeason": "Nov – Jan (Harvest)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Oranges_basket.jpg/960px-Oranges_basket.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAlt": "Arunachal Wakro Mandarin Orange — Arunachal Pradesh",
+        "originCity": "Wakro, Lohit"
+      },
+      {
+        "name": "Khaw Tai Khamti Sticky Rice",
+        "category": "Food",
+        "giTagged": true,
+        "exportHighlight": "GI Heirloom Glutinous Rice",
+        "priceRange": "₹240 – ₹520 / 500g",
+        "trails": [
+          "spice-tea",
+          "amazon-bestsellers",
+          "small-town-gems"
+        ],
+        "description": "Awarded GI status in 2023, Khaw Tai is a fragrant heirloom glutinous rice cultivated by the Tai Khamti community of Namsai. Steamed in bamboo tubes or woven leaf baskets, it stays pleasantly chewy and sweet.",
+        "buyingTip": "Look for plump, opaque ivory grains packed by Namsai agricultural cooperatives labeled Khaw Tai or Khamti sticky rice.",
+        "places": [
+          {
+            "name": "Namsai Daily Market",
+            "type": "Produce Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Namsai+Market+Arunachal+Pradesh+India"
+          },
+          {
+            "name": "Golden Pagoda Road Craft Stalls (Namsai)",
+            "type": "Local Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kongmu+Kham+Golden+Pagoda+Namsai+Arunachal+Pradesh+India"
+          }
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Khaw Tai Khamti sticky rice GI",
+        "bestSeason": "Nov – Jan (Harvest)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Chapssal_%28glutinous_rice%29.jpg/960px-Chapssal_%28glutinous_rice%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAlt": "Khaw Tai Khamti Sticky Rice — Arunachal Pradesh",
+        "originCity": "Namsai"
+      },
+      {
+        "name": "Wancho Wooden Craft",
+        "category": "Handicrafts",
+        "giTagged": true,
+        "exportHighlight": "GI Tribal Woodcarving Heritage",
+        "priceRange": "₹850 – ₹8,500",
+        "trails": [
+          "metal-stone",
+          "small-town-gems",
+          "travel-gifts"
+        ],
+        "description": "Granted a GI tag in 2024, Wancho woodcarvers of Longding and Tirap chisel expressive figurines, tobacco pipes, ceremonial cups, and stylized warrior motifs from local hardwoods using simple hand knives.",
+        "buyingTip": "Seek crisp knife-facet tool marks and naturally oiled woodgrain rather than shiny synthetic polyurethane coatings.",
+        "places": [
+          {
+            "name": "Longding Craft Emporium",
+            "type": "Craft Centre",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Longding+Arunachal+Pradesh+India"
+          },
+          {
+            "name": "State Emporium (Itanagar)",
+            "type": "State Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Arunachal+Pradesh+Emporium+Itanagar+India"
+          }
+        ],
+        "popularOnline": false,
+        "onlineQuery": "Wancho wooden craft Arunachal GI",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Standing_man_figurine-MAHG_23458-P8050322-gradient.jpg/960px-Standing_man_figurine-MAHG_23458-P8050322-gradient.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAlt": "Wancho Wooden Craft — Arunachal Pradesh",
+        "originCity": "Longding"
+      },
+      {
+        "name": "Tangsa Handwoven Textile",
+        "category": "Textiles",
+        "giTagged": true,
+        "exportHighlight": "GI Loin-Loom Heritage",
+        "priceRange": "₹1,100 – ₹5,800",
+        "trails": [
+          "block-dye",
+          "travel-gifts",
+          "small-town-gems"
+        ],
+        "description": "Awarded a GI tag in 2023, Tangsa weavers from eastern Changlang craft structured shoulder bags, lungis, shawls, and waistcoats distinguished by crisp diamond bands in crimson, emerald, gold, and charcoal.",
+        "buyingTip": "Inspect tight warp tension and symmetrical geometric diamond repeats woven on traditional backstrap looms.",
+        "places": [
+          {
+            "name": "Changlang Town Market",
+            "type": "Local Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Changlang+Market+Arunachal+Pradesh+India"
+          },
+          {
+            "name": "Miao Craft Emporium",
+            "type": "Craft Centre",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Miao+Changlang+Arunachal+Pradesh+India"
+          }
+        ],
+        "popularOnline": false,
+        "onlineQuery": "Tangsa textile Arunachal Pradesh GI",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Tutsa_Dancers_from_Changlang_District.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "imageAlt": "Tangsa Handwoven Textile — Arunachal Pradesh",
+        "originCity": "Changlang"
+      },
+      {
+        "name": "Monpa Handwoven Textile",
+        "category": "Textiles",
+        "giTagged": true,
+        "exportHighlight": "GI High-Altitude Wool Craft",
+        "priceRange": "₹1,800 – ₹9,200",
+        "trails": [
+          "silk-route",
+          "small-town-gems",
+          "travel-gifts"
+        ],
+        "description": "Woven across Tawang and West Kameng using hand-spun sheep wool and yak hair dyed with alpine madder, walnut bark, and indigo, GI-tagged Monpa textiles include warm striped coats, shingka dresses, and belts.",
+        "buyingTip": "Genuine Monpa wool feels slightly lofty and lanolin-rich with subtle plant-dyed tonal variations rather than flat acrylic sheen.",
+        "places": [
+          {
+            "name": "Tawang Old Market",
+            "type": "Hill Bazaar",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tawang+Old+Market+Arunachal+Pradesh+India"
+          },
+          {
+            "name": "Dirang Craft Centre",
+            "type": "Craft Centre",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Dirang+West+Kameng+Arunachal+Pradesh+India"
+          }
+        ],
+        "popularOnline": false,
+        "onlineQuery": "Monpa handwoven textile Tawang GI",
+        "bestSeason": "Oct – Mar (Winter)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Little_Monpa_Girl.jpg/960px-Little_Monpa_Girl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAlt": "Monpa Handwoven Textile — Arunachal Pradesh",
+        "originCity": "Tawang"
+      },
+      {
+        "name": "Nyishi Handwoven Textile",
+        "category": "Textiles",
+        "giTagged": true,
+        "exportHighlight": "GI Tribal Handloom Craft",
+        "priceRange": "₹1,400 – ₹6,800",
+        "trails": [
+          "block-dye",
+          "travel-gifts"
+        ],
+        "description": "Recognized with GI protection, Nyishi loin-loom shawls, parin coats, and wrap garments combine bold black, crimson, saffron, and ivory stripes reflecting eastern Himalayan clan identity.",
+        "buyingTip": "Buy directly from women weaver cooperatives in Ganga Market or Naharlagun where you can verify traditional hand-knotted warp fringes.",
+        "places": [
+          {
+            "name": "Ganga Market (Itanagar)",
+            "type": "Main Bazaar",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ganga+Market+Itanagar+Arunachal+Pradesh+India"
+          },
+          {
+            "name": "State Handloom Emporium (Naharlagun)",
+            "type": "State Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Naharlagun+Market+Arunachal+Pradesh+India"
+          }
+        ],
+        "popularOnline": false,
+        "onlineQuery": "Nyishi handwoven textile Arunachal GI",
+        "bestSeason": "Year-round (Peak: Feb Nyokum)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Nishi_tribal_lightened.jpg/960px-Nishi_tribal_lightened.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAlt": "Nyishi Handwoven Textile — Arunachal Pradesh",
+        "originCity": "Itanagar"
+      },
+      {
+        "name": "Adi Kiker Heirloom Ginger",
+        "category": "Spices",
+        "giTagged": true,
+        "exportHighlight": "GI High-Oil Organic Spice",
+        "priceRange": "₹140 – ₹380 / 500g",
+        "trails": [
+          "spice-tea",
+          "global-exports",
+          "amazon-bestsellers",
+          "small-town-gems"
+        ],
+        "description": "Cultivated organically along misty Siang valley hillsides, GI-tagged Adi Kiker ginger is prized for fiery aroma, concentrated essential oils, low fiber, and clean bright-yellow flesh ideal for drying and spice blends.",
+        "buyingTip": "Choose plump, thin-skinned fresh rhizomes or sun-dried sliced flakes from Pasighat and East Siang grower cooperatives.",
+        "places": [
+          {
+            "name": "Pasighat Main Market",
+            "type": "Produce Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pasighat+Main+Market+Arunachal+Pradesh+India"
+          },
+          {
+            "name": "East Siang Organic Outlet",
+            "type": "Farmers Co-op",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pasighat+East+Siang+Arunachal+Pradesh+India"
+          }
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Adi Kiker ginger Arunachal GI",
+        "bestSeason": "Dec – Mar (Harvest)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Fresh_Ginger.JPG/960px-Fresh_Ginger.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAlt": "Adi Kiker Heirloom Ginger — Arunachal Pradesh",
+        "originCity": "Pasighat"
+      },
+      {
+        "name": "Arunachal Handmade Wool Carpet",
+        "category": "Textiles",
+        "giTagged": true,
+        "exportHighlight": "GI Hand-Knotted Himalayan Rugs",
+        "priceRange": "₹4,500 – ₹38,000",
+        "trails": [
+          "silk-route",
+          "global-exports",
+          "small-town-gems"
+        ],
+        "description": "Crafted by Monpa and Tibetan-origin weavers in Bomdila, Dirang, and Tawang, GI-tagged Arunachal carpets combine dense Himalayan wool knotting with cloud, lotus, dragon, and geometric border motifs.",
+        "buyingTip": "Turn the rug over to inspect even, dense hand-tied knots across the backing; natural vegetable-dyed wool softens gracefully with age.",
+        "places": [
+          {
+            "name": "Bomdila Craft Centre Carpet Wing",
+            "type": "Weaving Centre",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bomdila+Craft+Centre+Arunachal+Pradesh+India"
+          },
+          {
+            "name": "Tawang Craft Centre",
+            "type": "Craft Centre",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tawang+Arunachal+Pradesh+India"
+          }
+        ],
+        "popularOnline": false,
+        "onlineQuery": "Arunachal Pradesh handmade wool carpet GI",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Tibetan_Carpet_Factory_of_Ravangla%2C_Sikkim.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "imageAlt": "Arunachal Handmade Wool Carpet — Arunachal Pradesh",
+        "originCity": "Bomdila"
+      },
+      {
+        "name": "Arunachal Angnyat Foxtail Millet",
+        "category": "Food",
+        "giTagged": true,
+        "exportHighlight": "GI Ancient Himalayan Grain",
+        "priceRange": "₹180 – ₹420 / 500g",
+        "trails": [
+          "spice-tea",
+          "amazon-bestsellers",
+          "small-town-gems"
+        ],
+        "description": "A rainfed heirloom foxtail millet cultivated for centuries on sloping hill farms across West Siang and East Siang. Naturally gluten-free and protein-rich, Angnyat cooks into nutty porridge, flatbreads, and festive brews.",
+        "buyingTip": "Purchase whole unpolished golden kernels in airtight packs to preserve their sweet toasted flavor and nutrient profile.",
+        "places": [
+          {
+            "name": "Aalo Central Market",
+            "type": "Produce Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Aalo+West+Siang+Arunachal+Pradesh+India"
+          },
+          {
+            "name": "Ganga Market (Itanagar)",
+            "type": "Main Bazaar",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ganga+Market+Itanagar+Arunachal+Pradesh+India"
+          }
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Angnyat millet Arunachal Pradesh GI",
+        "bestSeason": "Oct – Jan (Harvest)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Foxtailmillet.jpg/960px-Foxtailmillet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAlt": "Arunachal Angnyat Foxtail Millet — Arunachal Pradesh",
+        "originCity": "Aalo"
       }
     ]
   },
@@ -13194,11 +13730,11 @@
       "col": 7
     },
     "produces": [
-      "Assam Orthodox & CTC black teas",
-      "Muga golden silk & cruelty-free Eri peace silk",
-      "Sarthebari bell metal (xorai & bati)",
-      "Assamese gamosa, jaapi bamboo hats & terracotta",
-      "Assam lemon (Kaji Nemu), ginger & Joha rice"
+      "GI Assam Orthodox tea, Muga golden silk & Eri peace silk",
+      "GI Sarthebari bell metal, Asharikandi terracotta & Bihu dhol",
+      "GI Pani Meteka water-hyacinth craft, Jaapi & Majuli masks",
+      "GI Bodo Dokhona, Mising Mirijim weaves & Sualkuchi silk",
+      "GI Boka Saul, Chokuwa rice, Joha rice & Kaji Nemu lemon"
     ],
     "exports": [
       {
@@ -13327,7 +13863,7 @@
       {
         "name": "Sarthebari Bell Metal Xorai",
         "category": "Handicrafts",
-        "giTagged": false,
+        "giTagged": true,
         "exportHighlight": "",
         "priceRange": "₹850 – ₹12,000",
         "trails": [
@@ -13404,7 +13940,7 @@
         ],
         "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Gamosa.jpg/960px-Gamosa.jpg",
         "imageAlt": "Assamese Gamosa (Handloom) — Assam",
-        "originCity": "Nainital"
+        "originCity": "Sualkuchi"
       },
       {
         "name": "Assam Joha Aromatic Rice",
@@ -13551,7 +14087,7 @@
         ],
         "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Majuli_mask_making_culture.jpg/960px-Majuli_mask_making_culture.jpg",
         "imageAlt": "Majuli Traditional Masks — Assam",
-        "originCity": "Itanagar"
+        "originCity": "Majuli"
       },
       {
         "name": "Axomiya Gohona (Traditional Jewelry)",
@@ -13576,7 +14112,7 @@
         ],
         "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Chandbali_Earrings.jpg/960px-Chandbali_Earrings.jpg",
         "imageAlt": "Axomiya Gohona (Traditional Jewelry) — Assam",
-        "originCity": "Itanagar"
+        "originCity": "Jorhat"
       },
       {
         "name": "Dimasa Judima Rice Wine",
@@ -13607,6 +14143,263 @@
         ],
         "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Judima_Rice_Wine.jpg/960px-Judima_Rice_Wine.jpg",
         "imageAlt": "Dimasa Judima Rice Wine — Assam"
+      },
+      {
+        "name": "Asharikandi Terracotta Craft",
+        "category": "Handicrafts",
+        "giTagged": true,
+        "exportHighlight": "GI Terracotta Heritage — USA, Europe & Craft Galleries",
+        "priceRange": "₹280 – ₹3,500",
+        "trails": [
+          "metal-stone",
+          "travel-gifts",
+          "small-town-gems",
+          "global-exports"
+        ],
+        "description": "Sculpted by hereditary Kumar artisans in Dhubri’s Asharikandi village, these distinctive unglazed clay figures include the iconic Hatima elephant-mother dolls, folk deities, and ornate planters fired in earthen kilns.",
+        "buyingTip": "Genuine Asharikandi pieces show subtle hand-pinched terracotta ridges and a soft brick-red finish rather than glossy factory paint.",
+        "places": [
+          {
+            "name": "Asharikandi Craft Village (Dhubri)",
+            "type": "Craft Cluster",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Asharikandi+Terracotta+Village+Dhubri+Assam+India"
+          },
+          {
+            "name": "Pragjyotika Assam Emporium (Guwahati)",
+            "type": "State Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pragjyotika+Assam+Emporium+Ambari+Guwahati+India"
+          }
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Asharikandi terracotta doll Assam GI",
+        "bestSeason": "Oct – Mar (Dry Firing Season)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Teracotta_dolls_portraying_boats_with_the_boatman.jpg/960px-Teracotta_dolls_portraying_boats_with_the_boatman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAlt": "Asharikandi Terracotta Craft — Assam",
+        "originCity": "Asharikandi, Dhubri"
+      },
+      {
+        "name": "Assam Pani Meteka Water Hyacinth Craft",
+        "category": "Handicrafts",
+        "giTagged": true,
+        "exportHighlight": "GI Eco-Craft Export — EU, UK & Japan",
+        "priceRange": "₹350 – ₹2,400",
+        "trails": [
+          "global-exports",
+          "travel-gifts",
+          "amazon-bestsellers"
+        ],
+        "description": "Awarded GI status in 2024, dried water-hyacinth stems harvested from Assam’s wetlands are braided into sturdy, earth-toned tote bags, laundry baskets, table mats, and laptop sleeves by women self-help groups.",
+        "buyingTip": "Choose tightly plaited pieces with cotton or cane binding and keep them in airy dry spaces away from prolonged dampness.",
+        "places": [
+          {
+            "name": "NEDFi Haat (Guwahati)",
+            "type": "Craft Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=NEDFi+Haat+Ambari+Guwahati+Assam+India"
+          },
+          {
+            "name": "Pani Meteka Craft Cluster (Kamrup)",
+            "type": "Artisan Cluster",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kamrup+Assam+India+craft+market"
+          }
+        ],
+        "popularOnline": true,
+        "onlineQuery": "water hyacinth basket bag Assam Pani Meteka",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Water_Hyacinth_products.jpg/960px-Water_Hyacinth_products.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAlt": "Assam Pani Meteka Water Hyacinth Craft — Assam",
+        "originCity": "Guwahati"
+      },
+      {
+        "name": "Assam Bihu Dhol Drum",
+        "category": "Handicrafts",
+        "giTagged": true,
+        "exportHighlight": "GI Musical Instrument Heritage",
+        "priceRange": "₹2,800 – ₹9,500",
+        "trails": [
+          "small-town-gems",
+          "metal-stone"
+        ],
+        "description": "Hollowed from a single seasoned jackfruit or mango log and laced with leather straps over twin drumheads, the Assamese Bihu Dhol drives the exuberant spring rhythms of Bohag Bihu across the Brahmaputra valley.",
+        "buyingTip": "Check that the shell is carved from one continuous log with taut rawhide lacing and listen for a sharp treble side balanced by a deep bass.",
+        "places": [
+          {
+            "name": "Nagaon Town Musical Instrument Workshops",
+            "type": "Craft Cluster",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nagaon+Assam+India+market"
+          },
+          {
+            "name": "Fancy Bazaar (Guwahati)",
+            "type": "Historic Bazaar",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Fancy+Bazaar+Guwahati+Assam+India"
+          }
+        ],
+        "popularOnline": false,
+        "onlineQuery": "Assam Bihu dhol drum",
+        "bestSeason": "Feb – Apr (Pre-Bihu)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Dhol%2C_Pepa_and_Taal.jpg/960px-Dhol%2C_Pepa_and_Taal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAlt": "Assam Bihu Dhol Drum — Assam",
+        "originCity": "Nagaon"
+      },
+      {
+        "name": "Bodo Dokhona Handloom",
+        "category": "Textiles",
+        "giTagged": true,
+        "exportHighlight": "GI Tribal Handloom Heritage",
+        "priceRange": "₹1,200 – ₹6,500",
+        "trails": [
+          "block-dye",
+          "travel-gifts",
+          "small-town-gems"
+        ],
+        "description": "Recognized with a GI tag in March 2024, the traditional wrap-around attire of Bodo women is woven on handlooms with vibrant agor diamond motifs depicting hills, rivers, flowers, and birds in cotton or eri silk.",
+        "buyingTip": "Authentic Dokhonas carry raised extra-weft agor borders woven directly into the fabric—not printed or glued trims.",
+        "places": [
+          {
+            "name": "Kokrajhar Handloom Market",
+            "type": "Weaver Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kokrajhar+Market+Assam+India"
+          },
+          {
+            "name": "Pragjyotika Assam Emporium (Guwahati)",
+            "type": "State Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pragjyotika+Assam+Emporium+Ambari+Guwahati+India"
+          }
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Bodo Dokhona handloom Assam GI",
+        "bestSeason": "Year-round (Peak: Apr Bwisagu)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Agurguwai_%28dokhona%29%2C_traditional_Bodo_dress.jpg/960px-Agurguwai_%28dokhona%29%2C_traditional_Bodo_dress.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAlt": "Bodo Dokhona Handloom — Assam",
+        "originCity": "Kokrajhar"
+      },
+      {
+        "name": "Mising Mirijim Handloom Rugs",
+        "category": "Textiles",
+        "giTagged": true,
+        "exportHighlight": "GI Mising Handloom Craft",
+        "priceRange": "₹1,800 – ₹7,500",
+        "trails": [
+          "block-dye",
+          "small-town-gems",
+          "travel-gifts"
+        ],
+        "description": "Part of Assam’s GI-tagged Mising handloom tradition, Mirijim is a plush, reversible hand-knotted cotton-pile rug or blanket woven on loin looms by river-island Mising women in bold stripes and geometric bands.",
+        "buyingTip": "Feel the thick tufted cotton pile and inspect the woven warp edges—true Mirijim pieces are hefty, breathable, and double-sided.",
+        "places": [
+          {
+            "name": "Dhemaji Handloom Cooperatives",
+            "type": "Weaver Cluster",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Dhemaji+Assam+India"
+          },
+          {
+            "name": "Majuli River Island Weaving Villages",
+            "type": "Craft Village",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Majuli+Assam+India"
+          }
+        ],
+        "popularOnline": false,
+        "onlineQuery": "Mising Mirijim blanket Assam GI",
+        "bestSeason": "Nov – Feb (Winter)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/These_Mising_tribe_women_are_involved_in_the_traditional_craft_of_handloom_weaving.jpg/960px-These_Mising_tribe_women_are_involved_in_the_traditional_craft_of_handloom_weaving.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAlt": "Mising Mirijim Handloom Rugs — Assam",
+        "originCity": "Dhemaji"
+      },
+      {
+        "name": "Assam Boka Saul Mud Rice",
+        "category": "Food",
+        "giTagged": true,
+        "exportHighlight": "GI Zero-Cook Heirloom Rice",
+        "priceRange": "₹220 – ₹480 / 500g",
+        "trails": [
+          "spice-tea",
+          "amazon-bestsellers",
+          "travel-gifts",
+          "small-town-gems"
+        ],
+        "description": "A GI-tagged heirloom rice from Lower Assam that remarkably softens in just room-temperature water without boiling. Traditionally eaten as jolpan breakfast with curd, jaggery, and cream during Magh Bihu.",
+        "buyingTip": "Choose freshly harvested Nalbari or Barpeta lots with a clean earthy aroma; soak in cold water 45–60 minutes to verify true soft-grain Boka Saul.",
+        "places": [
+          {
+            "name": "Nalbari Local Grain Market",
+            "type": "Grain Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nalbari+Market+Assam+India"
+          },
+          {
+            "name": "Beltola Bazaar (Guwahati)",
+            "type": "Farmers Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Beltola+Bazaar+Guwahati+Assam+India"
+          }
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Assam Boka Saul soft rice GI",
+        "bestSeason": "Dec – Mar (Post-Harvest)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Boka_saul_an_Assamese_jolpan_%28breakfast%29.jpg/960px-Boka_saul_an_Assamese_jolpan_%28breakfast%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAlt": "Assam Boka Saul Mud Rice — Assam",
+        "originCity": "Nalbari"
+      },
+      {
+        "name": "Assam Chokuwa Sticky Rice",
+        "category": "Food",
+        "giTagged": true,
+        "exportHighlight": "GI Heritage Rice Export",
+        "priceRange": "₹190 – ₹440 / 500g",
+        "trails": [
+          "spice-tea",
+          "amazon-bestsellers",
+          "small-town-gems"
+        ],
+        "description": "Cultivated along the alluvial plains of Upper Assam around Sivasagar and Dibrugarh, GI-tagged semi-glutinous Chokuwa rice yields fragrant, tender grains beloved for festive pitha cakes, kheer, and komal saul snacks.",
+        "buyingTip": "Look for unpolished pale-cream grains packed in sealed moisture-proof pouches showing Upper Assam harvest origin.",
+        "places": [
+          {
+            "name": "Sivasagar Central Market",
+            "type": "Produce Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sivasagar+Central+Market+Assam+India"
+          },
+          {
+            "name": "Jorhat Chowk Bazaar",
+            "type": "Historic Bazaar",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Chowk+Bazaar+Jorhat+Assam+India"
+          }
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Assam Chokuwa rice GI",
+        "bestSeason": "Nov – Feb (Harvest)",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Oryza_sativa_glutinosa_var.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "imageAlt": "Assam Chokuwa Sticky Rice — Assam",
+        "originCity": "Sivasagar"
+      },
+      {
+        "name": "Assam Mekhela Sador Silk Ensemble",
+        "category": "Textiles",
+        "giTagged": false,
+        "exportHighlight": "Signature Handloom Drape — Global Diaspora",
+        "priceRange": "₹3,200 – ₹32,000",
+        "trails": [
+          "silk-route",
+          "global-exports",
+          "small-town-gems"
+        ],
+        "description": "The graceful two-piece traditional dress of Assam—a cylindrical pleated mekhela paired with a draped sador—handwoven in Sualkuchi with classic kaziranga, kingkhap, or floral buta motifs in Mulberry, Pat, Eri, or Muga silk.",
+        "buyingTip": "Verify the Silk Mark tag for pure Mulberry or Muga blends and ask weavers to show the clean extra-weft float pattern on the reverse side.",
+        "places": [
+          {
+            "name": "Sualkuchi Silk Village Looms",
+            "type": "Weaver Town",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sualkuchi+Silk+Village+Kamrup+Assam+India"
+          },
+          {
+            "name": "Pan Bazaar Silk Showrooms (Guwahati)",
+            "type": "Textile Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pan+Bazaar+Guwahati+Assam+India"
+          }
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Sualkuchi Assam Mekhela Sador silk",
+        "bestSeason": "Year-round (Peak: Apr Bihu)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Manchester_of_Assam-_Sualkuchi.jpg/960px-Manchester_of_Assam-_Sualkuchi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAlt": "Assam Mekhela Sador Silk Ensemble — Assam",
+        "originCity": "Sualkuchi"
       }
     ]
   },
@@ -13623,11 +14416,11 @@
       "col": 8
     },
     "produces": [
-      "Chakhesang, Ao & Angami loin-loom shawls",
-      "Naga Mircha (Bhut Jolokia) chilies",
-      "Organic coffee, kiwi & wild tree tomatoes",
-      "Carnelian, bone & brass tribal necklaces",
-      "Carved woodware & bamboo kitchenware"
+      "GI Chakhesang shawls, Ao shawls & Angami Lohe weaves",
+      "GI Naga Mircha, Tree Tomato & Naga sweet cucumber",
+      "Konyak wood carving, Diezephe bamboo & brass pendants",
+      "Highland Arabica coffee, wild honey & sticky red rice",
+      "Naga perilla seeds (hanshi), axone & smoked bamboo shoot"
     ],
     "exports": [
       {
@@ -13905,6 +14698,257 @@
         ],
         "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Naga_shawl_6.jpg/960px-Naga_shawl_6.jpg",
         "imageAlt": "Naga Tribal Woven Sling Bags — Nagaland"
+      },
+      {
+        "name": "Naga Sweet Cucumber",
+        "category": "Food",
+        "giTagged": true,
+        "exportHighlight": "GI Heirloom Jhum Produce",
+        "priceRange": "₹60 – ₹140 / kg",
+        "trails": [
+          "spice-tea",
+          "small-town-gems"
+        ],
+        "description": "Awarded a GI tag in 2021, this indigenous organic cucumber grown alongside paddy in sloping jhum fields is celebrated for crisp green flesh, minuscule seeds, high juice content, and refreshing honeyed sweetness.",
+        "buyingTip": "Pick medium-sized dark-green fruits with tiny pale bumps from women farmers along Kohima’s Mao Market or Kisama stalls.",
+        "places": [
+          {
+            "name": "Mao Market (Kohima)",
+            "type": "Farmers Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mao+Market+Kohima+Nagaland+India"
+          },
+          {
+            "name": "Kisama Heritage Village Stalls",
+            "type": "Festival Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kisama+Heritage+Village+Kohima+Nagaland+India"
+          }
+        ],
+        "popularOnline": false,
+        "onlineQuery": "Naga sweet cucumber GI Nagaland",
+        "bestSeason": "Aug – Oct (Peak Harvest)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Cucumis_sativus_0001.JPG/960px-Cucumis_sativus_0001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAlt": "Naga Sweet Cucumber — Nagaland",
+        "originCity": "Kohima"
+      },
+      {
+        "name": "Konyak Wood Carving",
+        "category": "Handicrafts",
+        "giTagged": false,
+        "exportHighlight": "Heritage Tribal Timber Sculpture",
+        "priceRange": "₹1,200 – ₹12,000",
+        "trails": [
+          "metal-stone",
+          "small-town-gems"
+        ],
+        "description": "Master Konyak artisans of Mon district carve dramatic hornbills, mithun buffalo heads, ceremonial log-drum replicas, and stylized ancestral plaques from seasoned mountain timber.",
+        "buyingTip": "Buy directly from registered woodcarvers in Mon or Diezephe Craft Village and ask whether the timber is kiln- or air-dried to avoid cracking.",
+        "places": [
+          {
+            "name": "Mon Town Artisan Market",
+            "type": "Hill Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mon+Town+Market+Nagaland+India"
+          },
+          {
+            "name": "Diezephe Craft Village (Dimapur)",
+            "type": "Craft Village",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Diezephe+Craft+Village+Dimapur+Nagaland+India"
+          }
+        ],
+        "popularOnline": false,
+        "onlineQuery": "Konyak Naga wood carving craft",
+        "bestSeason": "Year-round (Peak: Dec Hornbill)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Naga_Morung_entrance_Nagaland%E2%80%99s_Hornbill_Festival_2019.jpg/960px-Naga_Morung_entrance_Nagaland%E2%80%99s_Hornbill_Festival_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAlt": "Konyak Wood Carving — Nagaland",
+        "originCity": "Mon"
+      },
+      {
+        "name": "Angami Lohe Tribal Shawl",
+        "category": "Textiles",
+        "giTagged": false,
+        "exportHighlight": "Iconic Backstrap-Loom Shawl",
+        "priceRange": "₹1,800 – ₹7,500",
+        "trails": [
+          "block-dye",
+          "travel-gifts"
+        ],
+        "description": "Woven by Angami women on traditional loin looms, the striking Lohe shawl contrasts dense jet-black cotton panels against crisp red and emerald-green stripes worn proudly at Sekrenyi and Hornbill festivals.",
+        "buyingTip": "True loin-loom shawls are stitched cleanly along the middle join of two narrow woven strips—a reliable sign of authentic handweaving.",
+        "places": [
+          {
+            "name": "Khonoma Village Weaver Co-op",
+            "type": "Heritage Village",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Khonoma+Village+Kohima+Nagaland+India"
+          },
+          {
+            "name": "Naga Shopping Arcade (Dimapur)",
+            "type": "Main Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Super+Market+Naga+Shopping+Arcade+Dimapur+Nagaland+India"
+          }
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Angami Lohe Naga shawl handwoven",
+        "bestSeason": "Year-round (Peak: Dec Hornbill)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Angami_1723b.jpg/960px-Angami_1723b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAlt": "Angami Lohe Tribal Shawl — Nagaland",
+        "originCity": "Kohima"
+      },
+      {
+        "name": "Naga Bamboo Cane Basketry",
+        "category": "Handicrafts",
+        "giTagged": false,
+        "exportHighlight": "Diezephe Craft Village Signature",
+        "priceRange": "₹350 – ₹2,600",
+        "trails": [
+          "travel-gifts",
+          "small-town-gems",
+          "amazon-bestsellers"
+        ],
+        "description": "Recognized nationwide as Nagaland’s premier craft cluster, Diezephe village weaves geometric khophi conical carrying baskets, bamboo beer mugs, woven lampshades, and sturdy storage hampers.",
+        "buyingTip": "Look for finely split smoked bamboo strips with double-plaited bases and smooth bevelled rims.",
+        "places": [
+          {
+            "name": "Diezephe Craft Village",
+            "type": "Craft Village",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Diezephe+Craft+Village+Dimapur+Nagaland+India"
+          },
+          {
+            "name": "Urban Haat (Dimapur)",
+            "type": "Craft Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Urban+Haat+Dimapur+Nagaland+India"
+          }
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Naga bamboo basketry Diezephe mug",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Ceremonial_basket_Konyak_Naga.jpg/960px-Ceremonial_basket_Konyak_Naga.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAlt": "Naga Bamboo Cane Basketry — Nagaland",
+        "originCity": "Diezephe, Dimapur"
+      },
+      {
+        "name": "Naga Perilla Seeds Hanshi",
+        "category": "Spices",
+        "giTagged": false,
+        "exportHighlight": "Omega-Rich Mountain Seed Spice",
+        "priceRange": "₹190 – ₹450 / 250g",
+        "trails": [
+          "spice-tea",
+          "amazon-bestsellers",
+          "small-town-gems"
+        ],
+        "description": "Nutty, mildly minty toasted perilla seeds (locally called hanshi or keni) are a staple Naga kitchen treasure—ground fresh into silky thickener pastes for yam stews and fiery king-chili chutneys.",
+        "buyingTip": "Choose plump, clean speckled brown-beige seeds and lightly dry-roast before grinding to unleash their toasted sesame-like aroma.",
+        "places": [
+          {
+            "name": "Kohima Kezekie Market",
+            "type": "Local Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kohima+Local+Market+Nagaland+India"
+          },
+          {
+            "name": "Mao Market (Kohima)",
+            "type": "Farmers Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mao+Market+Kohima+Nagaland+India"
+          }
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Naga perilla seeds hanshi keni",
+        "bestSeason": "Nov – Jan (Harvest)",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Perilla_frutescens%27_inflorescence_details.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "imageAlt": "Naga Perilla Seeds Hanshi — Nagaland",
+        "originCity": "Kohima"
+      },
+      {
+        "name": "Naga Sticky Red Rice",
+        "category": "Food",
+        "giTagged": false,
+        "exportHighlight": "Terrace-Grown Heirloom Grain",
+        "priceRange": "₹220 – ₹480 / 500g",
+        "trails": [
+          "spice-tea",
+          "amazon-bestsellers"
+        ],
+        "description": "Harvested from ancient stone-walled mountain terraces across Zunheboto and Phek, unpolished Naga sticky red rice brings nutty earthiness, rosy hue, and high antioxidant fiber to everyday bowls.",
+        "buyingTip": "Look for intact brick-red bran layers with no artificial coloring—soaking for 2 hours ensures a tender glossy finish.",
+        "places": [
+          {
+            "name": "Zunheboto Daily Market",
+            "type": "Produce Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Zunheboto+Market+Nagaland+India"
+          },
+          {
+            "name": "Kisama Heritage Organic Stalls",
+            "type": "Festival Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kisama+Heritage+Village+Kohima+Nagaland+India"
+          }
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Naga sticky red rice organic",
+        "bestSeason": "Oct – Jan (Harvest)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Red_glutinous_rice_%282%29.jpg/960px-Red_glutinous_rice_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAlt": "Naga Sticky Red Rice — Nagaland",
+        "originCity": "Zunheboto"
+      },
+      {
+        "name": "Naga Wild Forest Honey",
+        "category": "Food",
+        "giTagged": false,
+        "exportHighlight": "Raw Multifloral Apiary Honey",
+        "priceRange": "₹420 – ₹980 / 500g",
+        "trails": [
+          "spice-tea",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Sustainably harvested from pristine eastern Himalayan flora by village beekeeping collectives championed by the Nagaland Honey Mission, raw Naga honey varies from pale golden spring blossom to dark amber forest nectar.",
+        "buyingTip": "Select unheated glass jars carrying Nagaland Bee & Honey Mission or village cooperative labels—natural crystallization indicates pure raw honey.",
+        "places": [
+          {
+            "name": "Nagaland Honey Mission Outlet (Dimapur)",
+            "type": "State Co-op",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nagaland+Bee+and+Honey+Mission+Dimapur+India"
+          },
+          {
+            "name": "Tuensang Town Market",
+            "type": "Local Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tuensang+Market+Nagaland+India"
+          }
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Nagaland raw wild forest honey",
+        "bestSeason": "Oct – Apr (Harvest)",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/50/ST-Raw-Honey-Second-Harvest_-_Flickr_-_USDAgov.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "imageAlt": "Naga Wild Forest Honey — Nagaland",
+        "originCity": "Tuensang"
+      },
+      {
+        "name": "Naga Brass Headhunter Pendant",
+        "category": "Jewelry",
+        "giTagged": false,
+        "exportHighlight": "Iconic Konyak Ceremonial Jewelry",
+        "priceRange": "₹650 – ₹3,200",
+        "trails": [
+          "travel-gifts",
+          "small-town-gems"
+        ],
+        "description": "Cast in solid brass using lost-wax moulds by Konyak silversmiths in Mon, these bold miniature ceremonial mask pendants are strung alongside earthy glass, terracotta, and bone-style beads as wearable heritage art.",
+        "buyingTip": "Genuine lost-wax castings feel substantial in hand with matte antique patina and crisp brow/jaw sculpting rather than lightweight stamped sheet metal.",
+        "places": [
+          {
+            "name": "Mon Town Craft Shops",
+            "type": "Artisan Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mon+Town+Nagaland+India"
+          },
+          {
+            "name": "Hornbill Craft Stalls (Kisama)",
+            "type": "Festival Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kisama+Heritage+Village+Kohima+Nagaland+India"
+          }
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Naga Konyak brass head pendant necklace",
+        "bestSeason": "Year-round (Peak: Dec Hornbill)",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/Ancestral_Naga_Tribal_Beads.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "imageAlt": "Naga Brass Headhunter Pendant — Nagaland",
+        "originCity": "Mon"
       }
     ]
   },
@@ -13921,11 +14965,11 @@
       "col": 7
     },
     "produces": [
-      "GI Lakadong high-curcumin turmeric",
-      "Khasi Ryndia natural-dye Eri peace silk",
-      "Wild rock-bee forest honey & bay leaves",
-      "Khasi mandarin oranges & black pepper",
-      "Cane & bamboo rain shields (knup) & baskets"
+      "GI Lakadong high-curcumin turmeric & Khasi mandarin",
+      "GI Lyrnai black pottery, Memong Narang & Garo Chubitchi",
+      "GI Khasi Ryndia peace silk & Garo Dakmanda handloom",
+      "Sohra wild cinnamon, tejpatta & Jaintia black pepper",
+      "Wild forest honey, Khasi cane baskets & coral jewelry"
     ],
     "exports": [
       {
@@ -13983,7 +15027,7 @@
         "bestSeason": "Feb – Apr (Harvest)",
         "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Organic_Turmeric_Rhizome_%28Root%29.jpg/960px-Organic_Turmeric_Rhizome_%28Root%29.jpg",
         "imageAlt": "Lakadong Heirloom Turmeric — Meghalaya",
-        "originCity": "Guwahati"
+        "originCity": "Lakadong, West Jaintia Hills"
       },
       {
         "name": "Khasi Ryndia Peace Silk",
@@ -14151,6 +15195,290 @@
           }
         ],
         "originCity": "Shillong"
+      },
+      {
+        "name": "Meghalaya Lyrnai Black Pottery",
+        "category": "Handicrafts",
+        "giTagged": true,
+        "exportHighlight": "GI Wheel-Free Black Stoneware",
+        "priceRange": "₹450 – ₹2,800",
+        "trails": [
+          "metal-stone",
+          "small-town-gems",
+          "travel-gifts"
+        ],
+        "description": "Awarded a GI tag in March 2024, Lyrnai village women craft wheel-free matte-black cooking pots, bowls, and tea kettles by blending dark river clay with crushed serpentinite stone and firing them in open pits.",
+        "buyingTip": "Season new pots gently by boiling rice water before cooking; genuine Lyrnai ware feels slightly heavy with a fine satin-charcoal sheen.",
+        "places": [
+          {
+            "name": "Lyrnai Pottery Village (Jowai)",
+            "type": "Craft Village",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lyrnai+Pottery+Village+West+Jaintia+Hills+Meghalaya+India"
+          },
+          {
+            "name": "Iawmusiang Market (Jowai)",
+            "type": "Local Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Iawmusiang+Market+Jowai+Meghalaya+India"
+          }
+        ],
+        "popularOnline": false,
+        "onlineQuery": "Lyrnai black pottery Meghalaya GI",
+        "bestSeason": "Nov – Apr (Dry Firing Season)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Clay_Pots-BW-IMG_7302.jpg/960px-Clay_Pots-BW-IMG_7302.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAlt": "Meghalaya Lyrnai Black Pottery — Meghalaya",
+        "originCity": "Lyrnai, West Jaintia Hills"
+      },
+      {
+        "name": "Memong Narang Wild Citrus",
+        "category": "Food",
+        "giTagged": true,
+        "exportHighlight": "GI Endangered Wild Citrus",
+        "priceRange": "₹150 – ₹400 / pack",
+        "trails": [
+          "spice-tea",
+          "small-town-gems"
+        ],
+        "description": "Native solely to the Nokrek Biosphere Reserve in Meghalaya’s Garo Hills, GI-tagged Memong Narang (Citrus indica) is an ancient wild citrus ancestor prized for its intense perfume, medicinal rind, and tart zest.",
+        "buyingTip": "Since fresh fruit is rare and strictly seasonal, look for sustainably sourced dried peel or preserves labeled Nokrek Biosphere origin.",
+        "places": [
+          {
+            "name": "Tura Super Market",
+            "type": "Local Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tura+Market+West+Garo+Hills+Meghalaya+India"
+          },
+          {
+            "name": "Nokrek Eco-Market (Sasatgre)",
+            "type": "Village Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sasatgre+Nokrek+Meghalaya+India"
+          }
+        ],
+        "popularOnline": false,
+        "onlineQuery": "Memong Narang Citrus indica Meghalaya GI",
+        "bestSeason": "Oct – Dec (Harvest)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Wild_oranges_Tamilword3.JPG/960px-Wild_oranges_Tamilword3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAlt": "Memong Narang Wild Citrus — Meghalaya",
+        "originCity": "Tura"
+      },
+      {
+        "name": "Garo Chubitchi Rice Brew",
+        "category": "Food",
+        "giTagged": true,
+        "exportHighlight": "GI Ceremonial Harvest Brew",
+        "priceRange": "₹350 – ₹950 / bottle",
+        "trails": [
+          "small-town-gems",
+          "spice-tea"
+        ],
+        "description": "Granted GI status in March 2024, Chubitchi is the sacred Garo rice beverage traditionally brewed in earthen pots with wild forest herbs and shared warmly during the drum-filled Wangala post-harvest festival.",
+        "buyingTip": "Experience it fresh during Wangala in November in Garo Hills; check local state-excise rules before carrying bottles across state lines.",
+        "places": [
+          {
+            "name": "Tura Bazar (West Garo Hills)",
+            "type": "Local Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tura+Bazaar+Meghalaya+India"
+          },
+          {
+            "name": "Wangala Festival Ground (Asanang)",
+            "type": "Festival Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Asanang+Wangala+Ground+West+Garo+Hills+Meghalaya+India"
+          }
+        ],
+        "popularOnline": false,
+        "onlineQuery": "Garo Chubitchi rice beverage Meghalaya GI",
+        "bestSeason": "Nov (Wangala Festival)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Brao_woman_making_rice_wine_in_a_jar.JPG/960px-Brao_woman_making_rice_wine_in_a_jar.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAlt": "Garo Chubitchi Rice Brew — Meghalaya",
+        "originCity": "Tura"
+      },
+      {
+        "name": "Sohra Wild Cinnamon Bark",
+        "category": "Spices",
+        "giTagged": false,
+        "exportHighlight": "High-Oil Cloud Forest Spice",
+        "priceRange": "₹220 – ₹580 / 250g",
+        "trails": [
+          "spice-tea",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Harvested from mist-soaked forests around Sohra (Cherrapunji) and Pynursla, wild Khasi cinnamon bark delivers a bold, warm, slightly sweet woodsy perfume far stronger than mass-market cassia.",
+        "buyingTip": "Snap a dry curl to test freshness—fragrant volatile oil should burst out immediately with sweet citrusy warmth.",
+        "places": [
+          {
+            "name": "Iewduh Bara Bazaar (Shillong)",
+            "type": "Historic Bazaar",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Iewduh+Bara+Bazaar+Shillong+Meghalaya+India"
+          },
+          {
+            "name": "Sohra Local Market (Cherrapunji)",
+            "type": "Hill Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sohra+Market+Cherrapunji+Meghalaya+India"
+          }
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Meghalaya Sohra wild cinnamon bark",
+        "bestSeason": "Oct – Mar (Dry Harvest)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Canelle_Cinnamomum_burmanni_Luc_Viatour.jpg/960px-Canelle_Cinnamomum_burmanni_Luc_Viatour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAlt": "Sohra Wild Cinnamon Bark — Meghalaya",
+        "originCity": "Cherrapunji"
+      },
+      {
+        "name": "Khasi Bay Leaf Tejpatta",
+        "category": "Spices",
+        "giTagged": false,
+        "exportHighlight": "Aromatic Spice Export — Middle East & EU",
+        "priceRange": "₹120 – ₹320 / 200g",
+        "trails": [
+          "spice-tea",
+          "global-exports",
+          "amazon-bestsellers"
+        ],
+        "description": "Meghalaya is India’s top producer of aromatic Cinnamomum tamala bay leaves. Sun-dried whole leaves from Khasi slope plantations infuse biryanis, pulao, and stews with unmistakable clove-cinnamon perfume.",
+        "buyingTip": "Pick unbroken olive-green leaves showing three clear longitudinal veins—avoid dusty grey-brown crumbled lots.",
+        "places": [
+          {
+            "name": "Iewduh Spice Stalls (Shillong)",
+            "type": "Spice Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Iewduh+Bara+Bazaar+Shillong+Meghalaya+India"
+          },
+          {
+            "name": "Pynursla Local Market",
+            "type": "Village Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pynursla+Market+Meghalaya+India"
+          }
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Meghalaya Khasi tejpatta bay leaf",
+        "bestSeason": "Nov – Mar (Harvest)",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Cinnamomum_tamala_W_IMG_2433.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "imageAlt": "Khasi Bay Leaf Tejpatta — Meghalaya",
+        "originCity": "Cherrapunji"
+      },
+      {
+        "name": "Jaintia Hills Black Pepper",
+        "category": "Spices",
+        "giTagged": false,
+        "exportHighlight": "Organic Highland Peppercorn",
+        "priceRange": "₹260 – ₹680 / 250g",
+        "trails": [
+          "spice-tea",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Grown without synthetic pesticides up betel-nut vines in the moist valleys of West Jaintia Hills, these sun-dried peppercorns pack punchy piperine heat and bright resinous aroma.",
+        "buyingTip": "Buy heavy, tightly wrinkled dark peppercorns from grower co-ops in Jowai or Dawki; whole berries stay potent for two years.",
+        "places": [
+          {
+            "name": "Iawmusiang Market (Jowai)",
+            "type": "Produce Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Iawmusiang+Market+Jowai+Meghalaya+India"
+          },
+          {
+            "name": "Dawki Border Bazaar",
+            "type": "Town Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Dawki+Market+Meghalaya+India"
+          }
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Meghalaya Jaintia organic black pepper",
+        "bestSeason": "Jan – Mar (Harvest)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Piper_nigrum_dsc00198.jpg/960px-Piper_nigrum_dsc00198.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAlt": "Jaintia Hills Black Pepper — Meghalaya",
+        "originCity": "Jowai"
+      },
+      {
+        "name": "Khasi Cane Winnowing Baskets",
+        "category": "Handicrafts",
+        "giTagged": false,
+        "exportHighlight": "Hand-Plaited Eco-Homeware",
+        "priceRange": "₹300 – ₹1,850",
+        "trails": [
+          "travel-gifts",
+          "small-town-gems"
+        ],
+        "description": "Master cane weavers across Khasi and Jaintia villages plait split bamboo and rattan into flat prah winnowing trays, conical khoh carrying baskets, and decorative wall plates known for remarkable tensile strength.",
+        "buyingTip": "Inspect rim bindings for tight double-wrapped cane lashing and smooth, splinter-free edges.",
+        "places": [
+          {
+            "name": "Police Bazaar Handicraft Stalls (Shillong)",
+            "type": "Town Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Police+Bazaar+Shillong+Meghalaya+India"
+          },
+          {
+            "name": "Purbashree Emporium (Shillong)",
+            "type": "State Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Purbashree+Emporium+Police+Bazaar+Shillong+Meghalaya+India"
+          }
+        ],
+        "popularOnline": false,
+        "onlineQuery": "Khasi cane bamboo basket Meghalaya",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/A_bamboo_basket_stall.JPG/960px-A_bamboo_basket_stall.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAlt": "Khasi Cane Winnowing Baskets — Meghalaya",
+        "originCity": "Shillong"
+      },
+      {
+        "name": "Meghalaya Organic Black Tea",
+        "category": "Tea",
+        "giTagged": false,
+        "exportHighlight": "Small-Batch Highland Estate Tea",
+        "priceRange": "₹380 – ₹1,400 / tin",
+        "trails": [
+          "spice-tea",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Cultivated on mist-draped rolling estates around Nongpoh and Mawphlang in Ri-Bhoi and East Khasi Hills, Meghalaya orthodox black tea brews brisk amber liquor with sweet wildflower and toasted malt notes.",
+        "buyingTip": "Ask for whole-leaf orthodox batches labeled Ri-Bhoi or Mawphlang organic estates and steep gently at 90°C for 3 minutes.",
+        "places": [
+          {
+            "name": "Nongpoh Tea Estate Outlets",
+            "type": "Estate Shop",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nongpoh+Ri+Bhoi+Meghalaya+India"
+          },
+          {
+            "name": "Police Bazaar Tea Boutiques (Shillong)",
+            "type": "Specialty Shop",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Police+Bazaar+Shillong+Meghalaya+India"
+          }
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Meghalaya organic orthodox black tea",
+        "bestSeason": "Apr – Nov (Flushes)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Assam_Tea.jpg/960px-Assam_Tea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAlt": "Meghalaya Organic Black Tea — Meghalaya",
+        "originCity": "Nongpoh"
+      },
+      {
+        "name": "Khasi Coral Gold Bead Jewelry",
+        "category": "Jewelry",
+        "giTagged": false,
+        "exportHighlight": "Heritage Tribal Ornament",
+        "priceRange": "₹1,200 – ₹14,500",
+        "trails": [
+          "travel-gifts",
+          "small-town-gems"
+        ],
+        "description": "Inspired by the iconic Khasi Kpieng worn during Shad Suk Mynsiem and Nongkrem dances, these luminous multi-strand necklaces pair deep red coral beads with hollow ribbed 22k-gold or gold-plated beads.",
+        "buyingTip": "For everyday travel gifts, ask Shillong jewelers for gold-plated silver-core Kpieng strands rather than heavy heirloom 22k bullion sets.",
+        "places": [
+          {
+            "name": "Police Bazaar Jewellers (Shillong)",
+            "type": "Jewelry Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Police+Bazaar+Shillong+Meghalaya+India"
+          },
+          {
+            "name": "Iewduh Traditional Ornament Stalls",
+            "type": "Historic Bazaar",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Iewduh+Bara+Bazaar+Shillong+Meghalaya+India"
+          }
+        ],
+        "popularOnline": false,
+        "onlineQuery": "Khasi Kpieng red coral bead necklace Meghalaya",
+        "bestSeason": "Year-round (Peak: Apr Shad Suk Mynsiem)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/020240707_123410_Coral_necklaces_in_Wilamowice.jpg/960px-020240707_123410_Coral_necklaces_in_Wilamowice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAlt": "Khasi Coral Gold Bead Jewelry — Meghalaya",
+        "originCity": "Shillong"
       }
     ]
   },
@@ -14167,11 +15495,11 @@
       "col": 8
     },
     "produces": [
-      "GI Chak-Hao aromatic black rice",
-      "Longpi Hamlei black serpentinite pottery",
-      "Wangkhei Phee, Moirang Phee & Shaphee Lanphee",
-      "Kouna water-reed mats & eco-baskets",
-      "Sirarakhong Hathei chili & Tamenglong orange"
+      "GI Chak-Hao aromatic black rice & Sirarakhong Hathei chili",
+      "GI Moirang Phee, Wangkhei Phee & Shaphee Lanphee weaves",
+      "Longpi black serpentinite & Andro earthen clay pottery",
+      "Kouna water-reed baskets & Loktak lotus silk stoles",
+      "GI Kachai lemon, Tamenglong orange, U-Morok & soibum"
     ],
     "exports": [
       {
@@ -14429,6 +15757,258 @@
           }
         ],
         "originCity": "Tamenglong"
+      },
+      {
+        "name": "Moirang Phee Handloom",
+        "category": "Textiles",
+        "giTagged": true,
+        "exportHighlight": "GI Temple-Border Handloom Heritage",
+        "priceRange": "₹1,800 – ₹12,500",
+        "trails": [
+          "silk-route",
+          "block-dye",
+          "small-town-gems"
+        ],
+        "description": "Awarded a GI tag in 2013, Moirang Phee is celebrated across India for its sharp, serrated triangular Moirangpheejin border motif woven along crisp cotton or silk drapes around historic Loktak Lake.",
+        "buyingTip": "Authentic Moirang Phee features sharp stepped temple teeth woven directly by hand on fly-shuttle or throw-shuttle looms—reversible and unprinted.",
+        "places": [
+          {
+            "name": "Moirang Handloom Market",
+            "type": "Weaver Town",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Moirang+Market+Bishnupur+Manipur+India"
+          },
+          {
+            "name": "Ima Keithel Women Market (Imphal)",
+            "type": "Historic Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ima+Keithel+Imphal+Manipur+India"
+          }
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Moirang Phee handloom saree Manipur GI",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/India_-_Faces_-_silk_weaver_%285208914424%29.jpg/960px-India_-_Faces_-_silk_weaver_%285208914424%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAlt": "Moirang Phee Handloom — Manipur",
+        "originCity": "Moirang"
+      },
+      {
+        "name": "Meitei Phanek Handwoven Wrap",
+        "category": "Textiles",
+        "giTagged": false,
+        "exportHighlight": "Iconic Imphal Valley Weave",
+        "priceRange": "₹950 – ₹5,200",
+        "trails": [
+          "block-dye",
+          "travel-gifts"
+        ],
+        "description": "The graceful striped lower wrap worn daily and ceremonially by Meitei women, with classic Mayek Naibi horizontal bands and delicate hand-embroidered lotus or geometrical borders sold in dazzling stacks at Ima Keithel.",
+        "buyingTip": "Ask for handwoven cotton-silk blends with neatly stitched decorative borders for comfortable drape and lasting colorfastness.",
+        "places": [
+          {
+            "name": "Ima Keithel (Imphal)",
+            "type": "All-Women Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ima+Keithel+Imphal+Manipur+India"
+          },
+          {
+            "name": "Kongba Weaving Cluster (Imphal East)",
+            "type": "Craft Cluster",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kongba+Imphal+East+Manipur+India"
+          }
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Manipuri Phanek Mayek Naibi handwoven",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/46/Image_of_phanek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "imageAlt": "Meitei Phanek Handwoven Wrap — Manipur",
+        "originCity": "Imphal"
+      },
+      {
+        "name": "Andro Earthen Clay Pottery",
+        "category": "Handicrafts",
+        "giTagged": false,
+        "exportHighlight": "Ancient Coil-Built Terracotta",
+        "priceRange": "₹350 – ₹2,200",
+        "trails": [
+          "metal-stone",
+          "small-town-gems"
+        ],
+        "description": "Shaped strictly by women potters in historic Andro village without a potter’s wheel, these textured coil-built water pitchers and storage vessels are beaten smooth with wooden paddles and open-fired over straw.",
+        "buyingTip": "Buy directly at the Andro cultural craft cooperative; genuine unglazed pots carry faint dark fire-kissed clouds and keep drinking water cool.",
+        "places": [
+          {
+            "name": "Andro Cultural Complex Pottery Village",
+            "type": "Craft Village",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Andro+Village+Imphal+East+Manipur+India"
+          },
+          {
+            "name": "Mutua Museum Craft Shop (Andro)",
+            "type": "Heritage Centre",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mutua+Museum+Cultural+Complex+Andro+Manipur+India"
+          }
+        ],
+        "popularOnline": false,
+        "onlineQuery": "Andro pottery Manipur handmade clay",
+        "bestSeason": "Nov – Apr (Dry Firing Season)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Clay_pots_and_vessels.jpg/960px-Clay_pots_and_vessels.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAlt": "Andro Earthen Clay Pottery — Manipur",
+        "originCity": "Andro, Imphal East"
+      },
+      {
+        "name": "Loktak Lotus Silk Stole",
+        "category": "Textiles",
+        "giTagged": false,
+        "exportHighlight": "Rare Eco-Luxury Lotus Fiber",
+        "priceRange": "₹3,800 – ₹18,000",
+        "trails": [
+          "silk-route",
+          "global-exports",
+          "small-town-gems"
+        ],
+        "description": "An ultra-rare sustainable luxury textile spun by hand from delicate micro-fibers drawn out of freshly snapped lotus stems harvested across the floating phumdis of Manipur’s Loktak Lake.",
+        "buyingTip": "True lotus silk carries a whisper-light matte linen-silk luster and soft organic slubs—always request artisan cooperative provenance.",
+        "places": [
+          {
+            "name": "Thanga & Moirang Lotus Fiber Cluster",
+            "type": "Artisan Cluster",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Loktak+Lake+Moirang+Manipur+India"
+          },
+          {
+            "name": "Paona Bazaar Boutiques (Imphal)",
+            "type": "Main Bazaar",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Paona+Bazaar+Imphal+Manipur+India"
+          }
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Loktak Lake lotus silk stole Manipur",
+        "bestSeason": "Oct – Mar (Post-Monsoon Harvest)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Nelumbo_nucifera1romainguy.jpg/960px-Nelumbo_nucifera1romainguy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAlt": "Loktak Lotus Silk Stole — Manipur",
+        "originCity": "Moirang"
+      },
+      {
+        "name": "Manipuri U-Morok Ghost Chili",
+        "category": "Spices",
+        "giTagged": false,
+        "exportHighlight": "Smoked Culinary Fire — Gourmet Exports",
+        "priceRange": "₹240 – ₹620 / 100g",
+        "trails": [
+          "spice-tea",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Manipur’s prized fiery heirloom chili, sold fresh, sun-dried, or wood-smoked in woven stalls across Ima Keithel. Fruity and aromatic before its blazing heat lands, U-Morok defines authentic eromba and kangsoi.",
+        "buyingTip": "Double-seal smoked dried pods in airtight glass jars when packing; even half a pod flavors an entire family curry.",
+        "places": [
+          {
+            "name": "Ima Keithel Spice Section (Imphal)",
+            "type": "Historic Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ima+Keithel+Imphal+Manipur+India"
+          },
+          {
+            "name": "Khwairamband Bazaar (Imphal)",
+            "type": "Town Bazaar",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Khwairamband+Bazaar+Imphal+Manipur+India"
+          }
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Manipur U-Morok ghost chili dried",
+        "bestSeason": "Aug – Dec (Harvest)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Naga_Jolokia_Peppers.jpg/960px-Naga_Jolokia_Peppers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAlt": "Manipuri U-Morok Ghost Chili — Manipur",
+        "originCity": "Imphal"
+      },
+      {
+        "name": "Manipuri Soibum Fermented Bamboo Shoot",
+        "category": "Food",
+        "giTagged": false,
+        "exportHighlight": "Signature Fermented Umami Pantry",
+        "priceRange": "₹180 – ₹450 / jar",
+        "trails": [
+          "spice-tea",
+          "amazon-bestsellers"
+        ],
+        "description": "Tender young bamboo shoots naturally lacto-fermented in earthen pits until delightfully tangy and floral. Sold moist or sun-dried (soidon) across Imphal markets to build iconic Manipuri stews and pickles.",
+        "buyingTip": "For flight travel, pick vacuum-sealed dry soidon or jarred bamboo shoot pickle rather than loose wet pouches.",
+        "places": [
+          {
+            "name": "Ima Keithel (Imphal)",
+            "type": "All-Women Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ima+Keithel+Imphal+Manipur+India"
+          },
+          {
+            "name": "Thangal Bazaar Grocery Lanes",
+            "type": "Local Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Thangal+Bazaar+Imphal+Manipur+India"
+          }
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Manipuri Soibum fermented bamboo shoot",
+        "bestSeason": "Jul – Nov (Fresh Shoot Season)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Dalle_Khursani_And_Fermented_Bamboo_Shoot_Pickle.jpg/960px-Dalle_Khursani_And_Fermented_Bamboo_Shoot_Pickle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAlt": "Manipuri Soibum Fermented Bamboo Shoot — Manipur",
+        "originCity": "Imphal"
+      },
+      {
+        "name": "Manipuri Likli Traditional Jewelry",
+        "category": "Jewelry",
+        "giTagged": false,
+        "exportHighlight": "Heritage Meitei Filigree Ornament",
+        "priceRange": "₹850 – ₹6,800",
+        "trails": [
+          "travel-gifts",
+          "small-town-gems"
+        ],
+        "description": "Iconic Meitei ceremonial ornaments including layered Kiyeng Likphang necklaces, slender gold-plated Likli pendants, and radiant Kajenglei headpieces traditionally worn by Manipuri bridal and Ras Leela dancers.",
+        "buyingTip": "Look for crisp hand-pierced filigree backs and balanced brass-gold plating that travels safely for festive wear.",
+        "places": [
+          {
+            "name": "Paona Bazaar Jewellers (Imphal)",
+            "type": "Jewelry Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Paona+Bazaar+Imphal+Manipur+India"
+          },
+          {
+            "name": "Ima Keithel Ornament Wing",
+            "type": "Historic Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ima+Keithel+Imphal+Manipur+India"
+          }
+        ],
+        "popularOnline": false,
+        "onlineQuery": "Manipuri traditional jewelry Likphang Kajenglei",
+        "bestSeason": "Year-round (Peak: Nov Ningol Chakouba)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Traditsiooniline_India_pruudi_kaelaehe.jpg/960px-Traditsiooniline_India_pruudi_kaelaehe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAlt": "Manipuri Likli Traditional Jewelry — Manipur",
+        "originCity": "Imphal"
+      },
+      {
+        "name": "Manipur Wild Thingria Ginger",
+        "category": "Spices",
+        "giTagged": false,
+        "exportHighlight": "Organic Hill Spice Crop",
+        "priceRange": "₹150 – ₹390 / 500g",
+        "trails": [
+          "spice-tea",
+          "small-town-gems",
+          "amazon-bestsellers"
+        ],
+        "description": "Grown on unfertilized forested hills in Churachandpur and Tamenglong, wild Thingria ginger is slender, deeply spicy, and intensely resinous—ideal for herbal decoctions, dry powders, and fiery hill chutneys.",
+        "buyingTip": "Choose firm golden-skinned rhizomes or stone-ground dehydrated ginger powder from organic Manipur producer stalls.",
+        "places": [
+          {
+            "name": "Churachandpur Town Market",
+            "type": "Hill Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Churachandpur+Market+Manipur+India"
+          },
+          {
+            "name": "Ima Keithel Produce Wing (Imphal)",
+            "type": "Historic Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ima+Keithel+Imphal+Manipur+India"
+          }
+        ],
+        "popularOnline": false,
+        "onlineQuery": "Manipur organic wild ginger powder",
+        "bestSeason": "Nov – Feb (Harvest)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Ginger_dry.JPG/960px-Ginger_dry.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAlt": "Manipur Wild Thingria Ginger — Manipur",
+        "originCity": "Churachandpur"
       }
     ]
   },
@@ -14445,11 +16025,11 @@
       "col": 7
     },
     "produces": [
-      "Split-bamboo lamps, furniture & woven mats",
-      "GI Risa & Pachra Tripuri handlooms",
-      "GI Queen pineapple & natural rubber",
-      "Black tea & aromatic agarwood oils",
-      "Handloom bamboo-fiber homeware"
+      "GI Rignai, Pachra & Risa Tripuri handloom textiles",
+      "GI Tripura Sarinda folk lute & split-bamboo lamps",
+      "GI Queen pineapple, Matabari Pera & organic black tea",
+      "Shital Pati cool mats, cane furniture & jackfruit chips",
+      "Guria sticky rice, agarwood oud oil & forest honey"
     ],
     "exports": [
       {
@@ -14539,7 +16119,7 @@
       {
         "name": "Tripura Pachra Wrap",
         "category": "Textiles",
-        "giTagged": false,
+        "giTagged": true,
         "popularOnline": false,
         "priceRange": "₹950 – ₹4,200",
         "bestSeason": "Year-round",
@@ -14710,6 +16290,259 @@
           }
         ],
         "originCity": "Agartala"
+      },
+      {
+        "name": "Tripura Rignai Handloom Skirt",
+        "category": "Textiles",
+        "giTagged": true,
+        "exportHighlight": "GI Indigenous Tripuri Attire",
+        "priceRange": "₹1,100 – ₹5,800",
+        "trails": [
+          "block-dye",
+          "travel-gifts",
+          "small-town-gems"
+        ],
+        "description": "Protected under March 2024’s GI registration for Rignai Pachra textile, the graceful wrap-around lower garment of Tripuri women displays bold geometric chamak stripes in jewel hues woven on traditional looms.",
+        "buyingTip": "Look for authentic woven reverse-side motif floats and buy from Purbasha emporium outlets or women-led Tripura weaver societies.",
+        "places": [
+          {
+            "name": "Purbasha Tripura Emporium (Agartala)",
+            "type": "State Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Purbasha+Emporium+Agartala+Tripura+India"
+          },
+          {
+            "name": "Battala Handloom Market (Agartala)",
+            "type": "Local Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Battala+Market+Agartala+Tripura+India"
+          }
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Tripura Rignai handloom wrap GI",
+        "bestSeason": "Year-round (Peak: Apr Garia)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Tripura_Handloom%2C_Srimangal%2C_2010_by_Biplob_Rahman.jpg/960px-Tripura_Handloom%2C_Srimangal%2C_2010_by_Biplob_Rahman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAlt": "Tripura Rignai Handloom Skirt — Tripura",
+        "originCity": "Agartala"
+      },
+      {
+        "name": "Tripura Shital Pati Cool Mat",
+        "category": "Handicrafts",
+        "giTagged": false,
+        "exportHighlight": "Cooling Murta-Cane Floor Mat",
+        "priceRange": "₹480 – ₹2,800",
+        "trails": [
+          "travel-gifts",
+          "small-town-gems",
+          "amazon-bestsellers"
+        ],
+        "description": "Silky, naturally heat-dissipating sleeping and floor mats finely woven from split glossy green murta (maranta) cane reeds grown in Tripura’s damp riverbanks—an indispensable tropical comfort craft.",
+        "buyingTip": "Run your palm across the surface: finer heirloom mats feel cool and glass-smooth with razor-even diagonal herringbone weaving.",
+        "places": [
+          {
+            "name": "Gol Bazaar (Agartala)",
+            "type": "Historic Bazaar",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gol+Bazaar+Agartala+Tripura+India"
+          },
+          {
+            "name": "Purbasha Craft Emporium (Agartala)",
+            "type": "State Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Purbasha+Emporium+Agartala+Tripura+India"
+          }
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Tripura Shital Pati cooling cane mat",
+        "bestSeason": "Mar – Aug (Summer Peak)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Sheetal_Pati_Sunamganj.jpg/960px-Sheetal_Pati_Sunamganj.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAlt": "Tripura Shital Pati Cool Mat — Tripura",
+        "originCity": "Agartala"
+      },
+      {
+        "name": "Tripura Cane Furniture Basketry",
+        "category": "Handicrafts",
+        "giTagged": false,
+        "exportHighlight": "Hand-Bent Rattan Home Decor",
+        "priceRange": "₹650 – ₹6,500",
+        "trails": [
+          "global-exports",
+          "travel-gifts"
+        ],
+        "description": "Generations of Tripura craftspeople bend slender wild cane into airy stools, laundry hampers, bread trays, and patio chairs finished with natural shellac for warm golden luster and lifelong durability.",
+        "buyingTip": "Smaller woven bread baskets and nesting trays pack easily in luggage; inspect steam-bent joints for tight wrapped rattan lashing.",
+        "places": [
+          {
+            "name": "Tripura Bamboo & Cane Craft Centre (Agartala)",
+            "type": "Craft Centre",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Purbasha+Agartala+Tripura+India"
+          },
+          {
+            "name": "Lake Chowmuhani Craft Market",
+            "type": "Town Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lake+Chowmuhani+Market+Agartala+Tripura+India"
+          }
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Tripura handmade cane basket tray",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Rattan_chair.jpg/960px-Rattan_chair.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAlt": "Tripura Cane Furniture Basketry — Tripura",
+        "originCity": "Agartala"
+      },
+      {
+        "name": "Tripura Organic Black Tea",
+        "category": "Tea",
+        "giTagged": false,
+        "exportHighlight": "Tripureswari Regional Tea Brand",
+        "priceRange": "₹260 – ₹980 / tin",
+        "trails": [
+          "spice-tea",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Grown across Tripura’s rolling northern estates around Dharmanagar and Kailashahar, brisk malty CTC and whole-leaf orthodox teas are marketed proudly under the state’s signature Tripureswari heritage label.",
+        "buyingTip": "Look for genuine silver-pouch Tripureswari tins issued by the Tripura Tea Development Corporation for peak fresh-harvest malty brightness.",
+        "places": [
+          {
+            "name": "Dharmanagar Tea Market",
+            "type": "Town Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Dharmanagar+Market+North+Tripura+India"
+          },
+          {
+            "name": "Tripureswari Tea Counter (Agartala)",
+            "type": "State Outlet",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Agartala+Tripura+India+tea+shop"
+          }
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Tripureswari Tripura organic black tea",
+        "bestSeason": "Apr – Nov (Flushes)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Black_Tea_1.jpg/960px-Black_Tea_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAlt": "Tripura Organic Black Tea — Tripura",
+        "originCity": "Dharmanagar"
+      },
+      {
+        "name": "Tripura Guria Sticky Rice",
+        "category": "Food",
+        "giTagged": false,
+        "exportHighlight": "Aromatic Heirloom Glutinous Grain",
+        "priceRange": "₹190 – ₹420 / 500g",
+        "trails": [
+          "spice-tea",
+          "small-town-gems"
+        ],
+        "description": "Prized across Tripuri households for sweet bangui parcels steamed inside fragrant banana leaves, short-grain Guria sticky rice boasts delicate floral perfume and a plump, pillowy chew.",
+        "buyingTip": "Buy freshly harvested grain sealed dry from Udaipur or Agartala rural markets; soak 30 minutes before steaming with shredded coconut and peanuts.",
+        "places": [
+          {
+            "name": "Udaipur Matabari Bazaar",
+            "type": "Town Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Matabari+Udaipur+Tripura+India"
+          },
+          {
+            "name": "Maharajganj Bazaar (Agartala)",
+            "type": "Main Bazaar",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Maharajganj+Bazaar+Agartala+Tripura+India"
+          }
+        ],
+        "popularOnline": false,
+        "onlineQuery": "Tripura Guria sticky rice bangui",
+        "bestSeason": "Nov – Feb (Harvest)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Steamed_rice_in_banana_leaf.jpg/960px-Steamed_rice_in_banana_leaf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAlt": "Tripura Guria Sticky Rice — Tripura",
+        "originCity": "Udaipur, Tripura"
+      },
+      {
+        "name": "Tripura Roasted Jackfruit Chips",
+        "category": "Food",
+        "giTagged": false,
+        "exportHighlight": "Crispy Tropical Orchard Snack",
+        "priceRange": "₹160 – ₹390 / 250g",
+        "trails": [
+          "spice-tea",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Crafted from Tripura’s bountiful sweet golden hill jackfruit harvests, thinly sliced ripe and semi-ripe bulbs are vacuum-roasted or kettle-crisped into naturally sweet, crunchy golden snacks.",
+        "buyingTip": "Pick nitrogen-flushed foil pouches with minimal oil and no added sugar—Tripura’s ripe jackfruit carries honeyed sweetness naturally.",
+        "places": [
+          {
+            "name": "Gol Bazaar Snack Stalls (Agartala)",
+            "type": "Historic Bazaar",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gol+Bazaar+Agartala+Tripura+India"
+          },
+          {
+            "name": "Battala Market (Agartala)",
+            "type": "Local Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Battala+Market+Agartala+Tripura+India"
+          }
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Tripura jackfruit chips crispy snack",
+        "bestSeason": "May – Aug (Peak Jackfruit)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Jackfruit_chips.JPG/960px-Jackfruit_chips.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAlt": "Tripura Roasted Jackfruit Chips — Tripura",
+        "originCity": "Agartala"
+      },
+      {
+        "name": "Tripura Sarinda Bowed Lute",
+        "category": "Handicrafts",
+        "giTagged": true,
+        "exportHighlight": "GI Folk Musical Instrument",
+        "priceRange": "₹3,200 – ₹11,500",
+        "trails": [
+          "metal-stone",
+          "small-town-gems"
+        ],
+        "description": "Hand-carved from seasoned jackfruit or gamhar wood into a sculpted hourglass soundbox topped with stretched parchment, the GI-registered Sarinda bowed lute carries the soulful melodies of Kokborok and Bengali minstrels.",
+        "buyingTip": "Inspect hand-carved floral pegboxes and smooth acoustic balance; smaller display models make memorable heritage keepsakes for musicians.",
+        "places": [
+          {
+            "name": "Agartala Musical Craft Artisans",
+            "type": "Craft Cluster",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Agartala+Tripura+India+musical+instruments"
+          },
+          {
+            "name": "Purbasha Emporium (Agartala)",
+            "type": "State Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Purbasha+Emporium+Agartala+Tripura+India"
+          }
+        ],
+        "popularOnline": false,
+        "onlineQuery": "Tripura Sarinda folk instrument GI",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Sarangi_close-up.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "imageAlt": "Tripura Sarinda Bowed Lute — Tripura",
+        "originCity": "Agartala"
+      },
+      {
+        "name": "Tripura Bamboo Table Lamps",
+        "category": "Handicrafts",
+        "giTagged": false,
+        "exportHighlight": "Designer Export Lighting Craft",
+        "priceRange": "₹550 – ₹3,400",
+        "trails": [
+          "global-exports",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Engineered by artisans trained through the Tripura Bamboo Mission, gossamer-thin bent bamboo ribbons are interwoven into sculptural pendant shades, desk lanterns, and warm ambient wall sconces exported globally.",
+        "buyingTip": "Choose foldable flat-pack shades for stress-free flights and pair strictly with cool-running warm LED bulbs inside bamboo weaves.",
+        "places": [
+          {
+            "name": "Tripura Bamboo Mission Outlet (Agartala)",
+            "type": "Craft Centre",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tripura+Bamboo+Mission+Agartala+India"
+          },
+          {
+            "name": "Purbasha Emporium (Agartala)",
+            "type": "State Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Purbasha+Emporium+Agartala+Tripura+India"
+          }
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Tripura handmade bamboo table lamp shade",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/This_is_a_handmade_cylindrical_bamboo_or_cane_lamp_shade.jpg/960px-This_is_a_handmade_cylindrical_bamboo_or_cane_lamp_shade.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAlt": "Tripura Bamboo Table Lamps — Tripura",
+        "originCity": "Agartala"
       }
     ]
   },
@@ -14726,11 +16559,11 @@
       "col": 8
     },
     "produces": [
-      "GI Puanchei, Pawndum & Ngotekherh weaves",
-      "Mizo Bird's Eye Chili & organic ginger",
-      "Khumbeu ceremonial leaf-lined bamboo hats",
-      "Anthurium flowers & passion fruit preserves",
-      "Hand-carved bamboo kitchenware & baskets"
+      "GI Puanchei, Tawlhlohpuan, Hmaram, Pawndum & Ngotekherh",
+      "GI Mizo Bird Eye Chili & organic Mizo ginger",
+      "Khumbeu ceremonial hats & Em bamboo carrying baskets",
+      "Mizo highland coffee, wild turmeric & Hatkora citrus",
+      "Bekang fermented soybean & passion fruit concentrates"
     ],
     "exports": [
       {
@@ -15014,6 +16847,226 @@
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ed/A_Jungle_Kitchen._Cooking_in_Bamboo_Utensils.jpg",
         "imageAlt": "Mizo Smoked Bamboo Kitchenware — Mizoram",
         "originCity": "Aizawl"
+      },
+      {
+        "name": "Mizo Tawlhlohpuan Warrior Shawl",
+        "category": "Textiles",
+        "giTagged": true,
+        "exportHighlight": "GI Ceremonial Heritage Weave",
+        "priceRange": "₹2,400 – ₹8,500",
+        "trails": [
+          "block-dye",
+          "travel-gifts",
+          "small-town-gems"
+        ],
+        "description": "Awarded GI protection in 2019, Tawlhlohpuan (“cloth that cannot move back”) was historically bestowed upon Mizo warriors of extraordinary courage. Today it is handwoven in dense indigo-black with crisp red, yellow, and white bands.",
+        "buyingTip": "Check the heft of the tightly beaten cotton weave—true Tawlhlohpuan feels substantially thicker and firmer than printed souvenir scarves.",
+        "places": [
+          {
+            "name": "Bara Bazaar (Aizawl)",
+            "type": "Main Bazaar",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bara+Bazaar+Dawrpui+Aizawl+Mizoram+India"
+          },
+          {
+            "name": "Thenzawl Handloom Town",
+            "type": "Weaver Town",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Thenzawl+Handloom+Mizoram+India"
+          }
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Tawlhlohpuan Mizo shawl GI",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Description-_Textile_artists_demonstrate_double_ikat_weaving_at_the_2002_Smithsonian_Folklife_Festival_featuring_The_Silk_Road._%282548928970%29.jpg/960px-Description-_Textile_artists_demonstrate_double_ikat_weaving_at_the_2002_Smithsonian_Folklife_Festival_featuring_The_Silk_Road._%282548928970%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAlt": "Mizo Tawlhlohpuan Warrior Shawl — Mizoram",
+        "originCity": "Aizawl"
+      },
+      {
+        "name": "Mizo Hmaram Handloom Cloth",
+        "category": "Textiles",
+        "giTagged": true,
+        "exportHighlight": "GI Heritage Textile Craft",
+        "priceRange": "₹1,800 – ₹7,200",
+        "trails": [
+          "block-dye",
+          "small-town-gems"
+        ],
+        "description": "One of Mizoram’s five GI-tagged puans, Hmaram is a richly textured dark-indigo handloom skirt cloth embroidered along its hems with luminous geometric diamond motifs rooted in Hmar cultural tradition.",
+        "buyingTip": "Source directly from Thenzawl handloom weavers or Mizoram Craft Emporium to ensure genuine backstrap-loom cotton and colorfast borders.",
+        "places": [
+          {
+            "name": "Mizoram Handloom Emporium (Aizawl)",
+            "type": "State Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mizoram+Handloom+Zarkawt+Aizawl+India"
+          },
+          {
+            "name": "Thenzawl Weaving Co-op",
+            "type": "Weaver Town",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Thenzawl+Mizoram+India"
+          }
+        ],
+        "popularOnline": false,
+        "onlineQuery": "Mizo Hmaram GI handloom cloth",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Handloom_in_an_exhibition_002.jpg/960px-Handloom_in_an_exhibition_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAlt": "Mizo Hmaram Handloom Cloth — Mizoram",
+        "originCity": "Aizawl"
+      },
+      {
+        "name": "Mizo Em Bamboo Carrying Basket",
+        "category": "Handicrafts",
+        "giTagged": false,
+        "exportHighlight": "Iconic Lushai Bamboo Craft",
+        "priceRange": "₹450 – ₹2,400",
+        "trails": [
+          "travel-gifts",
+          "small-town-gems"
+        ],
+        "description": "The iconic flared hexagonal-weave bamboo basket seen throughout Mizoram’s steep hillsides, paired with a soft woven cane forehead strap (hnam) for carrying harvests, firewood, or as striking minimalist interior decor.",
+        "buyingTip": "Smaller tabletop replicas travel easily in carry-on bags; confirm tightly fitted bamboo base legs and smooth outer rind finish.",
+        "places": [
+          {
+            "name": "Bara Bazaar Craft Wing (Aizawl)",
+            "type": "Main Bazaar",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bara+Bazaar+Dawrpui+Aizawl+Mizoram+India"
+          },
+          {
+            "name": "Millennium Centre Artisans (Aizawl)",
+            "type": "Craft Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Millennium+Centre+Aizawl+Mizoram+India"
+          }
+        ],
+        "popularOnline": false,
+        "onlineQuery": "Mizo bamboo basket Em handcrafted",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Bamboo_Basket.jpg/960px-Bamboo_Basket.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAlt": "Mizo Em Bamboo Carrying Basket — Mizoram",
+        "originCity": "Aizawl"
+      },
+      {
+        "name": "Mizo Hatkora Wild Citrus",
+        "category": "Food",
+        "giTagged": false,
+        "exportHighlight": "Aromatic Wild Citrus Peel",
+        "priceRange": "₹180 – ₹460 / pack",
+        "trails": [
+          "spice-tea",
+          "small-town-gems"
+        ],
+        "description": "Locally called hatkora or satkora (Citrus macroptera), this bumpy thick-rinded wild hill citrus releases intoxicating kaffir-lime and grapefruit aromatics used sun-dried or pickled across Mizoram and Sylheti kitchens.",
+        "buyingTip": "Choose neatly dehydrated golden-green rind rings sealed airtight for effortless packing and months of fragrant stews and curries.",
+        "places": [
+          {
+            "name": "Serchhip Town Market",
+            "type": "Produce Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Serchhip+Market+Mizoram+India"
+          },
+          {
+            "name": "Bara Bazaar Produce Stalls (Aizawl)",
+            "type": "Main Bazaar",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bara+Bazaar+Dawrpui+Aizawl+Mizoram+India"
+          }
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Hatkora dried wild citrus Mizoram",
+        "bestSeason": "Oct – Feb (Harvest)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Shatkoraseller.jpg/960px-Shatkoraseller.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAlt": "Mizo Hatkora Wild Citrus — Mizoram",
+        "originCity": "Serchhip"
+      },
+      {
+        "name": "Mizo Highland Arabica Coffee",
+        "category": "Coffee",
+        "giTagged": false,
+        "exportHighlight": "Single-Origin Shade-Grown Coffee",
+        "priceRange": "₹390 – ₹920 / 250g",
+        "trails": [
+          "spice-tea",
+          "amazon-bestsellers",
+          "travel-gifts"
+        ],
+        "description": "Shade-grown on steep mist-swept slopes around Aizawl, Champhai, and Kolasib, small-batch Mizo highland Arabica beans yield clean sweet cups marked by dark-cocoa, orange-zest, and gentle caramel finishes.",
+        "buyingTip": "Select whole medium-roast beans or fresh pour-over grind packed with a roast date from Mizoram Coffee Board-backed cooperatives.",
+        "places": [
+          {
+            "name": "Zarkawt Coffee Roasters (Aizawl)",
+            "type": "Specialty Roastery",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Zarkawt+Aizawl+Mizoram+India"
+          },
+          {
+            "name": "Champhai Hill Market",
+            "type": "Town Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Champhai+Market+Mizoram+India"
+          }
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Mizoram single origin Arabica coffee",
+        "bestSeason": "Dec – Mar (Fresh Crop)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Peaberry_coffee_beans%2C_close_up.jpg/960px-Peaberry_coffee_beans%2C_close_up.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAlt": "Mizo Highland Arabica Coffee — Mizoram",
+        "originCity": "Aizawl"
+      },
+      {
+        "name": "Mizo Bekang Fermented Soybean",
+        "category": "Food",
+        "giTagged": false,
+        "exportHighlight": "Traditional Leaf-Wrapped Umami",
+        "priceRange": "₹160 – ₹390 / jar",
+        "trails": [
+          "spice-tea",
+          "amazon-bestsellers"
+        ],
+        "description": "Slow-fermented whole soybeans wrapped inside aromatic banana or teak leaves until rich and savory. Bekang delivers unmistakable umami depth to Mizo stir-fries, smoky bai stews, and fiery green-chili chutneys.",
+        "buyingTip": "For flights or gifting, buy vacuum-sealed dried bekang cakes or oil-packed jars rather than fresh leaf parcels.",
+        "places": [
+          {
+            "name": "Bara Bazaar (Aizawl)",
+            "type": "Main Bazaar",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bara+Bazaar+Dawrpui+Aizawl+Mizoram+India"
+          },
+          {
+            "name": "Vaivakawn Morning Market (Aizawl)",
+            "type": "Local Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Vaivakawn+Market+Aizawl+Mizoram+India"
+          }
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Mizo Bekang fermented soybean",
+        "bestSeason": "Year-round",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Soybeanvarieties.jpg/960px-Soybeanvarieties.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAlt": "Mizo Bekang Fermented Soybean — Mizoram",
+        "originCity": "Aizawl"
+      },
+      {
+        "name": "Mizo Wild Turmeric Powder",
+        "category": "Spices",
+        "giTagged": false,
+        "exportHighlight": "High-Curcumin Organic Hill Spice",
+        "priceRange": "₹180 – ₹480 / 250g",
+        "trails": [
+          "spice-tea",
+          "amazon-bestsellers",
+          "small-town-gems"
+        ],
+        "description": "Cultivated organically across chemical-free hill slopes near Lunglei and Serchhip, Mizo wild turmeric produces intensely deep amber-gold powder rich in aromatic oils for curries, golden milk, and herbal remedies.",
+        "buyingTip": "Look for stone-milled single-origin jars showing rich saffron-orange pigment with zero starch fillers.",
+        "places": [
+          {
+            "name": "Lunglei Main Market",
+            "type": "Produce Market",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lunglei+Market+Mizoram+India"
+          },
+          {
+            "name": "Mizoram Organic Outlet (Aizawl)",
+            "type": "Farmers Co-op",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Aizawl+Market+Mizoram+India"
+          }
+        ],
+        "popularOnline": true,
+        "onlineQuery": "Mizo organic wild turmeric powder",
+        "bestSeason": "Jan – Apr (Harvest)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Turmeric-powder.jpg/960px-Turmeric-powder.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAlt": "Mizo Wild Turmeric Powder — Mizoram",
+        "originCity": "Lunglei"
       }
     ]
   }
