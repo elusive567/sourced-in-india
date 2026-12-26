@@ -6742,11 +6742,11 @@
       "col": 3
     },
     "produces": [
-      "Bastar Dhokra bronze & wrought iron craft",
-      "Champa kosa wild tussar silk",
-      "Heirloom Jeeraphool & Nagri Dubraj rice",
-      "Tendu leaves, lac & forest honey",
-      "Steel, aluminum & mineral commodities"
+      "Bastar Dhokra, wrought iron & GI wooden crafts",
+      "GI Champa kosa wild tussar silk & Bastar pata handloom",
+      "Heirloom Jeeraphool & Nagri Dubraj GI rice",
+      "Kondagaon terracotta, tumba gourds & Rajwar/Godna art",
+      "Tendu leaves, mahua, tamarind, forest honey & steel"
     ],
     "exports": [
       {
@@ -6768,6 +6768,8 @@
     "craftHubs": [
       "Kondagaon",
       "Jagdalpur",
+      "Narayanpur",
+      "Ambikapur",
       "Champa",
       "Raipur",
       "Raigarh",
@@ -6809,14 +6811,14 @@
       {
         "name": "Champa Kosa Silk",
         "category": "Textiles",
-        "giTagged": false,
+        "giTagged": true,
         "exportHighlight": "Wild Silk Export — EU & Japan",
         "priceRange": "₹2,800 – ₹22,000",
         "trails": [
           "silk-route",
           "global-exports"
         ],
-        "description": "A resilient golden wild silk spun from Antheraea mylitta cocoons in Champa and Raigarh, prized for its subtle copper-champagne gleam, natural breathability, and hand-painted tribal border designs.",
+        "description": "A resilient golden wild silk spun from Antheraea mylitta cocoons in Champa and Raigarh, prized for its subtle copper-champagne gleam, natural breathability, and hand-painted tribal border designs. Registered as a Geographical Indication (GI) under Champa Silk Saree and Fabrics.",
         "buyingTip": "Genuine kosa silk drapes crisp yet softens gently with wear; ask for the Silk Mark tag and compare handloom selvedge width against powerloom blends.",
         "places": [
           {
@@ -7010,6 +7012,231 @@
           }
         ],
         "originCity": "Jagdalpur, Bastar"
+      },
+      {
+        "name": "Bastar Wooden Craft",
+        "category": "Handicrafts",
+        "giTagged": true,
+        "exportHighlight": true,
+        "priceRange": "₹900 – ₹12,000",
+        "trails": [
+          "travel-gifts",
+          "small-town-gems",
+          "global-exports"
+        ],
+        "description": "Officially GI-registered woodcarving heritage of Bastar practiced by Muria and Bhatra artisans in Kondagaon, Narayanpur, and Jagdalpur. Artisans carve teak, shisham, and gambhar wood into stylized tribal masks, ceremonial memorial panels, birds, and relief wall plaques.",
+        "buyingTip": "Verify the smooth chisel marks, dense single-block teak or gambhar grain, and subtle natural beeswax polish rather than glued particle-board replicas.",
+        "places": [
+          {
+            "name": "Shilpgram (Kondagaon)",
+            "type": "Craft Village",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Shilpgram%20Kondagaon%20Bastar%20Chhattisgarh"
+          },
+          {
+            "name": "Shabari Emporium (Raipur)",
+            "type": "Government Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Shabari%20Emporium%20Pandri%20Raipur%20Chhattisgarh"
+          },
+          {
+            "name": "Tribes India (Jagdalpur)",
+            "type": "Tribal Cooperative",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tribes%20India%20Jagdalpur%20Bastar%20Chhattisgarh"
+          }
+        ],
+        "popularOnline": true,
+        "onlineQuery": "bastar wooden craft gi",
+        "bestSeason": "Year-round",
+        "originCity": "Kondagaon",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Wooden_Face_mask_Bastar%2C_India_%283%29.jpg/960px-Wooden_Face_mask_Bastar%2C_India_%283%29.jpg",
+        "imageAlt": "GI-tagged hand-carved wooden tribal face mask from Bastar, Chhattisgarh"
+      },
+      {
+        "name": "Bastar Terracotta Clay Craft",
+        "category": "Handicrafts",
+        "giTagged": false,
+        "exportHighlight": false,
+        "priceRange": "₹280 – ₹3,500",
+        "trails": [
+          "metal-stone",
+          "travel-gifts",
+          "small-town-gems"
+        ],
+        "description": "Hand-thrown and coil-built terracotta horses, elephants, mother-goddess figurines, and hollow-body ceremonial lamps fired in open kilns by Kumharpara potters of Kondagaon and Jagdalpur.",
+        "buyingTip": "Tap lightly with a knuckle — well-fired Bastar clay rings clearly and shows natural smoky terracotta-ochre shading from wood-ash reduction firing.",
+        "places": [
+          {
+            "name": "Kumharpara Terracotta Cluster (Kondagaon)",
+            "type": "Craft Village",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kumharpara%20Kondagaon%20Chhattisgarh"
+          },
+          {
+            "name": "Shabari Emporium (Jagdalpur)",
+            "type": "Government Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Shabari%20Emporium%20Jagdalpur%20Chhattisgarh"
+          }
+        ],
+        "popularOnline": true,
+        "onlineQuery": "bastar terracotta horse elephant craft",
+        "bestSeason": "Oct – Mar",
+        "originCity": "Kondagaon",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Terracotta_horses%2C_Sanskriti_Museum.JPG/960px-Terracotta_horses%2C_Sanskriti_Museum.JPG",
+        "imageAlt": "Traditional Indian hand-formed terracotta votive horses displayed at Sanskriti Museum"
+      },
+      {
+        "name": "Bastar Bamboo Basketry",
+        "category": "Handicrafts",
+        "giTagged": false,
+        "exportHighlight": false,
+        "priceRange": "₹200 – ₹2,800",
+        "trails": [
+          "travel-gifts",
+          "small-town-gems"
+        ],
+        "description": "Intricately woven everyday bamboo platters, conical fish traps (chharra), grain-storage bins, lampshades, and decorative trays crafted by Bastar forest artisans from locally cured wild bamboo splits.",
+        "buyingTip": "Look for tight herringbone or diamond twill weaving with double-bound rims and zero splinters along the outer handle loops.",
+        "places": [
+          {
+            "name": "Jagdalpur Haat Bazaar",
+            "type": "Local Bazaar",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Jagdalpur%20Haat%20Bazaar%20Bastar%20Chhattisgarh"
+          },
+          {
+            "name": "Narayanpur Bamboo Craft Center",
+            "type": "Craft Hub",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Narayanpur%20craft%20center%20Chhattisgarh"
+          }
+        ],
+        "popularOnline": true,
+        "onlineQuery": "handwoven bamboo platter basket india",
+        "bestSeason": "Year-round",
+        "originCity": "Jagdalpur, Bastar",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Platter_made_of_bamboo.jpg/960px-Platter_made_of_bamboo.jpg",
+        "imageAlt": "Handwoven natural split-bamboo round platter craft"
+      },
+      {
+        "name": "Bastar Tumba Hollow Gourd Craft",
+        "category": "Handicrafts",
+        "giTagged": false,
+        "exportHighlight": false,
+        "priceRange": "₹350 – ₹2,400",
+        "trails": [
+          "travel-gifts",
+          "small-town-gems"
+        ],
+        "description": "Traditional dried bottle-gourd (tumba) vessels etched, pyrography-scorched, and pierced by Muria and Gond artisans in Narayanpur and Bastar into hanging lanterns, water flasks, musical resonators, and folk-motif wall art.",
+        "buyingTip": "Authentic tumba pieces feel feather-light yet hard-shelled when tapped, with dark burnt-line geometric carving sealed gently in natural oil.",
+        "places": [
+          {
+            "name": "Narayanpur Craft Cluster",
+            "type": "Craft Village",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Narayanpur%20Chhattisgarh%20craft"
+          },
+          {
+            "name": "Shabari Emporium (Raipur)",
+            "type": "Government Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Shabari%20Emporium%20Raipur%20Chhattisgarh"
+          }
+        ],
+        "popularOnline": false,
+        "onlineQuery": "bastar tumba gourd craft",
+        "bestSeason": "Year-round",
+        "originCity": "Narayanpur",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Lagenaria_siceraria_-_gourd-lamps-calabarte-10c_1.jpg",
+        "imageAlt": "Hand-carved dried bottle gourd lamps glowing with pierced geometric patterns"
+      },
+      {
+        "name": "Surguja Rajwar Clay Relief Art",
+        "category": "Handicrafts",
+        "giTagged": false,
+        "exportHighlight": false,
+        "priceRange": "₹750 – ₹6,000",
+        "trails": [
+          "small-town-gems",
+          "travel-gifts"
+        ],
+        "description": "Low-relief sculpted mud art created traditionally by Rajwar women of Surguja district around Ambikapur. Mixtures of local clay, rice husk, and natural gum are shaped into peacocks, deer, lattices, and floral borders, then coated in crisp white lime wash.",
+        "buyingTip": "Framed relief panels built on seasoned plywood or canvas backing travel far safer than raw earthen slabs — confirm the surface is sealed against humidity.",
+        "places": [
+          {
+            "name": "Ambikapur Craft Hub (Surguja)",
+            "type": "Craft Hub",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ambikapur%20Surguja%20Chhattisgarh"
+          },
+          {
+            "name": "Shabari Emporium (Raipur)",
+            "type": "Government Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Shabari%20Emporium%20Raipur%20Chhattisgarh"
+          }
+        ],
+        "popularOnline": false,
+        "onlineQuery": "rajwar clay relief art chhattisgarh",
+        "bestSeason": "Year-round",
+        "originCity": "Ambikapur",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/2018-07-18_kutch_mud_work.jpg/960px-2018-07-18_kutch_mud_work.jpg",
+        "imageAlt": "Sculpted traditional Indian white clay relief wall art with geometric motifs"
+      },
+      {
+        "name": "Bastar Pata Tribal Handloom",
+        "category": "Textiles",
+        "giTagged": false,
+        "exportHighlight": false,
+        "priceRange": "₹1,100 – ₹4,200",
+        "trails": [
+          "block-dye",
+          "travel-gifts",
+          "small-town-gems"
+        ],
+        "description": "Earthy, durable unbleached coarse cotton sarees and drapes (pata) woven on traditional pit looms in Jagdalpur and Nagarnar, accented with wide terracotta-red borders historically dyed using madder (aal) root.",
+        "buyingTip": "Natural madder-dyed borders display slightly warm brick tones rather than flat crimson, and the unbleached kora cotton softens dramatically after every wash.",
+        "places": [
+          {
+            "name": "Nagarnar Handloom Cluster (Bastar)",
+            "type": "Craft Village",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nagarnar%20Bastar%20Chhattisgarh%20handloom"
+          },
+          {
+            "name": "Tribes India (Jagdalpur)",
+            "type": "Tribal Cooperative",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tribes%20India%20Jagdalpur%20Chhattisgarh"
+          }
+        ],
+        "popularOnline": false,
+        "onlineQuery": "bastar pata tribal cotton saree",
+        "bestSeason": "Oct – Mar",
+        "originCity": "Jagdalpur, Bastar",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Handloom_weaver_in_Maheshwar_fort%2C_Khargone_district%2C_Madhya_Pradesh.jpg/960px-Handloom_weaver_in_Maheshwar_fort%2C_Khargone_district%2C_Madhya_Pradesh.jpg",
+        "imageAlt": "Indian artisan weaving bordered cotton cloth on a traditional wooden pit handloom"
+      },
+      {
+        "name": "Chhattisgarh Godna Folk Painting",
+        "category": "Handicrafts",
+        "giTagged": false,
+        "exportHighlight": false,
+        "priceRange": "₹900 – ₹7,500",
+        "trails": [
+          "travel-gifts",
+          "small-town-gems"
+        ],
+        "description": "Inspired by ancestral tribal body-tattoo (godna) geometry, Surguja and Bilaspur women painters translate rhythmic dots, combs, concentric trees, and sacred animals onto handwoven Kosa silk dupattas, stoles, and handmade paper using bamboo twigs.",
+        "buyingTip": "Original twig-drawn Godna shows delicate micro-dots and subtle organic spacing; on Kosa silk, check the reverse side for gentle natural dye penetration.",
+        "places": [
+          {
+            "name": "Ambikapur Women Art Collective (Surguja)",
+            "type": "Craft Hub",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ambikapur%20Surguja%20Godna%20art%20Chhattisgarh"
+          },
+          {
+            "name": "Shabari Emporium (Raipur)",
+            "type": "Government Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Shabari%20Emporium%20Raipur%20Chhattisgarh"
+          }
+        ],
+        "popularOnline": true,
+        "onlineQuery": "godna painting chhattisgarh kosa silk",
+        "bestSeason": "Year-round",
+        "originCity": "Ambikapur",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Gond_art_is_done_to_preserve_and_communicate_the_culture_of_the_Gond_community._IMG_8699.jpg/960px-Gond_art_is_done_to_preserve_and_communicate_the_culture_of_the_Gond_community._IMG_8699.jpg",
+        "imageAlt": "Intricate dotted tribal folk painting from Central India"
       }
     ]
   },
@@ -7446,11 +7673,11 @@
       "col": 4
     },
     "produces": [
-      "Kuchai organic tussar silk",
-      "Sohrai & Khovar earth-pigment murals",
-      "Shellac, lac resins & bamboo crafts",
-      "Tribal Dokra bronzes & Paitkar scrolls",
-      "Steel, coal, mica & forest honey"
+      "Kuchai organic tussar silk & Santhali Panchi Parhan",
+      "Sohrai & Khovar GI murals and Jadopatia scrolls",
+      "Dhokra brass, bamboo cane, wood & soapstone crafts",
+      "Deoghar Baidyanath peda, mahua ladoo & forest honey",
+      "Steel, coal, lac resins & mica exports"
     ],
     "exports": [
       {
@@ -7472,9 +7699,12 @@
     "craftHubs": [
       "Hazaribagh",
       "Ranchi",
+      "Dumka",
+      "Deoghar",
       "Kuchai",
       "Amadubi",
-      "Dumka",
+      "Seraikela",
+      "Gumla",
       "Jamshedpur"
     ],
     "specialties": [
@@ -7653,6 +7883,296 @@
           }
         ],
         "originCity": "Ranchi"
+      },
+      {
+        "name": "Jharkhand Dhokra Brass Craft",
+        "category": "Handicrafts",
+        "giTagged": false,
+        "exportHighlight": true,
+        "priceRange": "₹600 – ₹6,500",
+        "trails": [
+          "metal-stone",
+          "travel-gifts",
+          "small-town-gems",
+          "global-exports"
+        ],
+        "description": "Ancient lost-wax non-ferrous metal casting practiced by Malhar and Vishwakarma artisans in Khunti, Dumka, and Ranchi. Each beeswax-and-clay mold is broken after pouring molten brass, making every tribal figurine, oil lamp, and owl bell one of a kind.",
+        "buyingTip": "Genuine lost-wax Dhokra shows subtle organic texture, irregular coil wires, and a slightly matte antique patina rather than mirror-polished factory brass.",
+        "places": [
+          {
+            "name": "Jharcraft Emporium (Ranchi)",
+            "type": "Government Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Jharcraft%20Emporium%20Main%20Road%20Ranchi%20Jharkhand"
+          },
+          {
+            "name": "Malhar Dhokra Cluster (Khunti)",
+            "type": "Craft Village",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Khunti%20Dhokra%20craft%20village%20Jharkhand"
+          },
+          {
+            "name": "Tribes India Showroom (Ranchi)",
+            "type": "Tribal Cooperative",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tribes%20India%20Ranchi%20Jharkhand"
+          }
+        ],
+        "popularOnline": true,
+        "onlineQuery": "jharkhand dhokra brass craft",
+        "bestSeason": "Year-round",
+        "originCity": "Dumka",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Final_Dhokra_Product_after_3_-_5_week_journey.jpg/960px-Final_Dhokra_Product_after_3_-_5_week_journey.jpg",
+        "imageAlt": "Finished hand-cast lost-wax Dhokra brass tribal craft pieces"
+      },
+      {
+        "name": "Jadopatia Narrative Scroll Paintings",
+        "category": "Handicrafts",
+        "giTagged": false,
+        "exportHighlight": false,
+        "priceRange": "₹800 – ₹8,000",
+        "trails": [
+          "small-town-gems",
+          "travel-gifts"
+        ],
+        "description": "Sacred vertical storytelling scrolls painted by Santhal Chitrakar bards across Dumka and Jamtara using lampblack, ochre, chalk, and plant pigments on joined sheets of paper and cotton backing. Scenes depict Santhal creation myths, festivals, and afterlife legends.",
+        "buyingTip": "Look for crisp sequential panel borders drawn in natural black ink with soft mineral greens, brick reds, and ochres instead of neon poster paint.",
+        "places": [
+          {
+            "name": "Dumka Artisan Cluster (Santhal Pargana)",
+            "type": "Craft Hub",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Dumka%20Jharkhand%20Jadopatia%20painting"
+          },
+          {
+            "name": "Jharcraft Gallery (Ranchi)",
+            "type": "Government Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Jharcraft%20Ranchi%20Jharkhand"
+          }
+        ],
+        "popularOnline": false,
+        "onlineQuery": "jadopatia scroll painting jharkhand",
+        "bestSeason": "Year-round",
+        "originCity": "Dumka",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Jadupatua_paintings_and_Madhubani_paintings.JPG/960px-Jadupatua_paintings_and_Madhubani_paintings.JPG",
+        "imageAlt": "Traditional Jadupatua vertical narrative folk scroll painting"
+      },
+      {
+        "name": "Jharkhand Bamboo Cane Craft",
+        "category": "Handicrafts",
+        "giTagged": false,
+        "exportHighlight": false,
+        "priceRange": "₹180 – ₹2,500",
+        "trails": [
+          "travel-gifts",
+          "amazon-bestsellers",
+          "small-town-gems"
+        ],
+        "description": "Fine hand-split bamboo baskets, grain winnowers, lampshades, table mats, and fishing traps crafted by Turi and Mahli communities around Ranchi, Gumla, and Chaibasa using sustainably harvested Chotanagpur bamboo.",
+        "buyingTip": "Check that the woven rim is tightly lashed with uniform thin strips and lightly smoked or cured to resist moisture and borers.",
+        "places": [
+          {
+            "name": "Jharcraft Bamboo Craft Center (Ranchi)",
+            "type": "Government Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Jharcraft%20Ranchi%20Jharkhand"
+          },
+          {
+            "name": "Chaibasa Tribal Haat (West Singhbhum)",
+            "type": "Local Bazaar",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Chaibasa%20market%20Jharkhand"
+          }
+        ],
+        "popularOnline": true,
+        "onlineQuery": "handwoven bamboo basket india",
+        "bestSeason": "Year-round",
+        "originCity": "Ranchi",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Bamboo_Craft_-_West_Bengal_State_Handicrafts_Expo_-_Milan_Mela_Complex_-_Kolkata_2014-12-06_1171.JPG/960px-Bamboo_Craft_-_West_Bengal_State_Handicrafts_Expo_-_Milan_Mela_Complex_-_Kolkata_2014-12-06_1171.JPG",
+        "imageAlt": "Handwoven tribal bamboo baskets and everyday craftwork from Eastern India"
+      },
+      {
+        "name": "Jharkhand Wood Carving Craft",
+        "category": "Handicrafts",
+        "giTagged": false,
+        "exportHighlight": false,
+        "priceRange": "₹450 – ₹5,500",
+        "trails": [
+          "travel-gifts",
+          "small-town-gems"
+        ],
+        "description": "Expressive hand-carved wooden wall masks, door lintels, ceremonial Chhau-inspired dance masks, combs, and kitchen ladles shaped from seasoned gamhar, jackfruit, and sal wood by rural craftspeople in Hazaribagh and Seraikela.",
+        "buyingTip": "Seasoned gamhar wood feels lightweight yet dense without hairline cracks; ask for natural beeswax or linseed-oil finishes over glossy synthetic lacquer.",
+        "places": [
+          {
+            "name": "Seraikela Chhau Mask Workshop",
+            "type": "Craft Hub",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Seraikela%20Chhau%20mask%20workshop%20Jharkhand"
+          },
+          {
+            "name": "Hazaribagh Craft Bazaar",
+            "type": "Local Bazaar",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hazaribagh%20market%20Jharkhand"
+          }
+        ],
+        "popularOnline": false,
+        "onlineQuery": "chhau wooden mask jharkhand",
+        "bestSeason": "Year-round",
+        "originCity": "Hazaribagh",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/A_shop_of_Chhau_Mask_in_Charida.jpg/960px-A_shop_of_Chhau_Mask_in_Charida.jpg",
+        "imageAlt": "Ornate hand-painted traditional Chhau dance mask from the Jharkhand-Bengal border"
+      },
+      {
+        "name": "Santhali Panchi Parhan Handloom",
+        "category": "Textiles",
+        "giTagged": false,
+        "exportHighlight": false,
+        "priceRange": "₹950 – ₹3,800",
+        "trails": [
+          "block-dye",
+          "travel-gifts",
+          "small-town-gems"
+        ],
+        "description": "Traditional two-piece Santhal handwoven cotton ensemble featuring a bold striped skirt cloth (parhan) and matching drape (panchi) in earthy maroon, black, indigo, and off-white with geometric temple borders woven for Sohrai and Baha festivals.",
+        "buyingTip": "Authentic handloom panchi-parhan sets have breathable coarse-count cotton slubs and woven reversible borders rather than screen-printed edge stripes.",
+        "places": [
+          {
+            "name": "Jharcraft Handloom Emporium (Ranchi)",
+            "type": "Government Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Jharcraft%20Emporium%20Ranchi%20Jharkhand"
+          },
+          {
+            "name": "Dumka Weekly Handloom Haat",
+            "type": "Local Bazaar",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Dumka%20bazaar%20Jharkhand"
+          }
+        ],
+        "popularOnline": true,
+        "onlineQuery": "santhali panchi parhan cotton saree",
+        "bestSeason": "Oct – Mar",
+        "originCity": "Dumka",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Silk_and_weaving_at_the_Odisha_Crafts_Museum_06.jpg/960px-Silk_and_weaving_at_the_Odisha_Crafts_Museum_06.jpg",
+        "imageAlt": "Traditional handwoven bordered cotton textile from Eastern India"
+      },
+      {
+        "name": "Jharkhand Tribal Silver Hansuli Jewelry",
+        "category": "Jewelry",
+        "giTagged": false,
+        "exportHighlight": false,
+        "priceRange": "₹1,800 – ₹12,000",
+        "trails": [
+          "metal-stone",
+          "small-town-gems"
+        ],
+        "description": "Sculptural Chotanagpur hand-forged solid torque necklaces (hansuli), twisted wire chokers, coin garlands, and open-cuff anklets worn by Santhal, Oraon, and Munda women. Modern versions also come in silver-washed white metal.",
+        "buyingTip": "Always verify sterling hallmark stamping (925) if buying fine silver; lightweight festival pieces are typically German silver or brass-alloy coated.",
+        "places": [
+          {
+            "name": "Upper Bazaar Jewelry Lane (Ranchi)",
+            "type": "Local Bazaar",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Upper%20Bazaar%20Ranchi%20Jharkhand"
+          },
+          {
+            "name": "Tribes India Showroom (Ranchi)",
+            "type": "Tribal Cooperative",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tribes%20India%20Ranchi%20Jharkhand"
+          }
+        ],
+        "popularOnline": true,
+        "onlineQuery": "tribal silver hansuli necklace india",
+        "bestSeason": "Year-round",
+        "originCity": "Ranchi",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Wire_necklace%2C_Rajasthan%2C_India%2C_mid_to_late_20th_century%2C_silver_-_Fernbank_Museum_of_Natural_History_-_DSC09951.JPG/960px-Wire_necklace%2C_Rajasthan%2C_India%2C_mid_to_late_20th_century%2C_silver_-_Fernbank_Museum_of_Natural_History_-_DSC09951.JPG",
+        "imageAlt": "Traditional Indian hand-forged twisted silver wire torque necklace"
+      },
+      {
+        "name": "Deoghar Baidyanath Peda",
+        "category": "Food",
+        "giTagged": false,
+        "exportHighlight": false,
+        "priceRange": "₹320 – ₹650",
+        "trails": [
+          "travel-gifts",
+          "amazon-bestsellers",
+          "small-town-gems"
+        ],
+        "description": "Beloved dense caramelized milk-fudge sweet offered as prasad at the historic Baba Baidyanath Jyotirlinga temple in Deoghar. Slow-reduced local buffalo-milk khoya and minimal sugar create its signature nutty aroma and slightly grainy chew.",
+        "buyingTip": "Pick freshly pressed warm batches from heritage shops around Tower Chowk and Babanagar; lightly browned cow/buffalo khoya peda keeps well for 5–7 days unrefrigerated.",
+        "places": [
+          {
+            "name": "Baidyanath Dham Temple Road Sweet Shops (Deoghar)",
+            "type": "Local Bazaar",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Baba%20Baidyanath%20Dham%20peda%20shop%20Deoghar%20Jharkhand"
+          },
+          {
+            "name": "Tower Chowk Deoghar",
+            "type": "Local Bazaar",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tower%20Chowk%20Deoghar%20Jharkhand"
+          }
+        ],
+        "popularOnline": true,
+        "onlineQuery": "deoghar peda sweet",
+        "bestSeason": "Year-round",
+        "originCity": "Deoghar",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Milk_Peda.JPG/960px-Milk_Peda.JPG",
+        "imageAlt": "Plate of caramelized slow-reduced Indian khoya peda sweets"
+      },
+      {
+        "name": "Jharkhand Stone Carving Craft",
+        "category": "Handicrafts",
+        "giTagged": false,
+        "exportHighlight": false,
+        "priceRange": "₹500 – ₹4,500",
+        "trails": [
+          "metal-stone",
+          "small-town-gems"
+        ],
+        "description": "Hand-chiseled soapstone and black granite spice mortars (sil-batta), incense holders, ritual bowls, and miniature tribal figures crafted in Seraikela, Chandil, and Latehar using dense Chotanagpur quarry stone.",
+        "buyingTip": "Season new stone mortars by grinding soaked raw rice and discarding the gray paste twice before crushing spices or chutneys.",
+        "places": [
+          {
+            "name": "Chandil Craft Market (Seraikela)",
+            "type": "Local Bazaar",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Chandil%20market%20Seraikela%20Jharkhand"
+          },
+          {
+            "name": "Jharcraft Emporium (Ranchi)",
+            "type": "Government Emporium",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Jharcraft%20Emporium%20Ranchi%20Jharkhand"
+          }
+        ],
+        "popularOnline": false,
+        "onlineQuery": "carved stone mortar pestle india",
+        "bestSeason": "Year-round",
+        "originCity": "Seraikela",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Mortar_made_with_stone_and_pestle_Made_with_wood_%28YS%29.JPG/960px-Mortar_made_with_stone_and_pestle_Made_with_wood_%28YS%29.JPG",
+        "imageAlt": "Traditional hand-carved Indian stone mortar with wooden pestle"
+      },
+      {
+        "name": "Chotanagpur Mahua Ladoo",
+        "category": "Food",
+        "giTagged": false,
+        "exportHighlight": false,
+        "priceRange": "₹220 – ₹480",
+        "trails": [
+          "travel-gifts",
+          "amazon-bestsellers",
+          "small-town-gems"
+        ],
+        "description": "Wholesome, naturally sweet forest energy balls made by women’s self-help groups in Gumla, Simdega, and Khunti from sun-dried mahua blossoms roasted with white sesame seeds, peanuts, jaggery, and pure ghee.",
+        "buyingTip": "Buy vacuum-sealed packets marketed under Palash (JSLPS) or Tribes India so the sun-dried mahua retains its delicate caramel-floral note without excess stickiness.",
+        "places": [
+          {
+            "name": "Palash Mart (Ranchi)",
+            "type": "Women SHG Cooperative",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Palash%20Mart%20Ranchi%20Jharkhand"
+          },
+          {
+            "name": "Tribes India Showroom (Ranchi)",
+            "type": "Tribal Cooperative",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tribes%20India%20Ranchi%20Jharkhand"
+          }
+        ],
+        "popularOnline": true,
+        "onlineQuery": "mahua ladoo jharkhand tribes india",
+        "bestSeason": "Mar – Jun",
+        "originCity": "Gumla",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Energy_Ladoo_made_of_til_and_other_grains.jpg/960px-Energy_Ladoo_made_of_til_and_other_grains.jpg",
+        "imageAlt": "Hand-rolled sesame and grain jaggery energy ladoos"
       }
     ]
   },

@@ -287,85 +287,117 @@
 
   const EMPORIUMS = [
     { name: 'Rajasthali', stateId: 'rajasthan', stateLabel: 'Rajasthan', storeUrl: 'https://rajasthalistore.com/' },
-    { name: 'Garvi Gurjari', stateId: 'gujarat', stateLabel: 'Gujarat', storeUrl: 'https://garvigurjari.gujarat.gov.in/' },
+    { name: 'Garvi Gurjari', stateId: 'gujarat', stateLabel: 'Gujarat (State Emporium)' },
     { name: 'Cauvery', stateId: 'karnataka', stateLabel: 'Karnataka', storeUrl: 'https://www.cauveryhandicrafts.com/' },
     { name: 'Poompuhar', stateId: 'tamil-nadu', stateLabel: 'Tamil Nadu', storeUrl: 'https://poompuhar.com/' },
     { name: 'Co-optex', stateId: 'tamil-nadu', stateLabel: 'Tamil Nadu Handloom', storeUrl: 'https://cooptex.com/' },
-    { name: 'Biswa Bangla', stateId: 'west-bengal', stateLabel: 'West Bengal', storeUrl: 'https://www.biswabangla.in/' },
+    { name: 'Biswa Bangla', stateId: 'west-bengal', stateLabel: 'West Bengal', storeUrl: 'https://artisans.org.in/' },
     { name: 'Boyanika', stateId: 'odisha', stateLabel: 'Odisha', storeUrl: 'https://boyanika.com/' },
     { name: 'Purbashree (NEHHDC)', stateId: 'assam', stateLabel: 'Northeast India', storeUrl: 'https://purbashree.com/' },
+    { name: 'GiTAGGED', stateId: 'karnataka', stateLabel: 'Pan-India GI Portal', storeUrl: 'https://www.gitagged.com/' },
     { name: 'Lepakshi', stateId: 'andhra-pradesh', stateLabel: 'Andhra Pradesh' },
     { name: 'Kairali', stateId: 'kerala', stateLabel: 'Kerala' },
     { name: 'Mrignayani', stateId: 'madhya-pradesh', stateLabel: 'Madhya Pradesh' },
     { name: 'Jharcraft', stateId: 'jharkhand', stateLabel: 'Jharkhand' },
     { name: 'Tribes India', stateId: 'chhattisgarh', stateLabel: 'Pan-India Tribal Co-op', storeUrl: 'https://tribesindia.com/' },
-    { name: 'IndiaHandmade', stateId: 'uttar-pradesh', stateLabel: 'Ministry of Textiles', storeUrl: 'https://www.indiahandmade.com/' },
     { name: 'Central Cottage Industries Emporium', stateId: 'delhi', stateLabel: 'Delhi' },
   ];
 
+  const STORE_GENERIC_WORDS = new Set([
+    'craft', 'crafts', 'art', 'heritage', 'traditional', 'handcrafted', 'handwoven',
+    'natural', 'organic', 'wild', 'dried', 'pure', 'forest', 'tribal', 'indian',
+    'india', 'authentic', 'handmade', 'artisan', 'classic', 'famous', 'original',
+    'rare', 'fine', 'regional', 'hill', 'mountain', 'valley', 'native', 'indigenous',
+  ]);
+
+  function buildStoreSearchKeyword(stateObj, specialty) {
+    let cleaned = String(specialty?.name || '')
+      .replace(/\([^)]*\)/g, ' ')
+      .replace(/['’]s\b/g, ' ')
+      .replace(/[^a-zA-Z0-9\s-]/g, ' ')
+      .replace(/\s+/g, ' ')
+      .trim();
+
+    const stripPrefixes = [
+      stateObj?.name || '',
+      'Arunachal', 'Assam', 'Bengal', 'Bastar', 'Bihar', 'Chotanagpur', 'Deoghar',
+      'Goan', 'Gujarati', 'Himachal', 'Himachali', 'Jharkhand', 'Kashmir', 'Kashmiri',
+      'Kerala', 'Karnataka', 'Kumaon', 'Ladakhi', 'Manipuri', 'Meghalaya', 'Mizo',
+      'Mizoram', 'Naga', 'Nagaland', 'Odia', 'Odisha', 'Punjabi', 'Rajasthani',
+      'Santhali', 'Sikkimese', 'Sikkim', 'Surguja', 'Tamil', 'Telugu', 'Tripura',
+      'Tripuri', 'Uttarakhand', 'Chhattisgarh', 'Maharashtra', 'Madhya', 'Uttar',
+      'Andaman', 'Nicobar', 'Lakshadweep', 'Puducherry', 'Daman', 'Diu', 'Dadra',
+      'Nagar', 'Haveli', 'Darjeeling',
+    ]
+      .filter(Boolean)
+      .sort((a, b) => b.length - a.length);
+
+    for (const prefix of stripPrefixes) {
+      const re = new RegExp(`^${prefix.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\s+`, 'i');
+      cleaned = cleaned.replace(re, '').trim();
+    }
+
+    const tokens = cleaned.split(/\s+/).filter(Boolean);
+    const meaningful = tokens.filter((t) => !STORE_GENERIC_WORDS.has(t.toLowerCase()));
+    const picked = (meaningful.length >= 1 ? meaningful : tokens).slice(0, 2);
+    if (picked.length > 0) return picked.join(' ');
+    return String(specialty?.name || '').split(/\s+/).slice(0, 2).join(' ');
+  }
+
+  const STORE_BUILDERS = {
+    gitagged: (q) => `https://www.gitagged.com/?s=${encodeURIComponent(q)}&post_type=product`,
+    tribesindia: (q) => `https://tribesindia.com/search?keyword=${encodeURIComponent(q)}`,
+    purbashree: (q) => `https://purbashree.com/index.php?route=product/search&search=${encodeURIComponent(q)}`,
+    boyanika: (q) => `https://boyanika.com/shop/?s=${encodeURIComponent(q)}`,
+    cooptex: (q) => `https://cooptex.com/catalogsearch/result/?q=${encodeURIComponent(q)}`,
+    poompuhar: (q) => `https://poompuhar.com/products?search=${encodeURIComponent(q)}`,
+    biswabangla: (q) => `https://artisans.org.in/?s=${encodeURIComponent(q)}`,
+  };
+
+  const NE_VETTED_STORES = [
+    { name: 'Purbashree', buildUrl: STORE_BUILDERS.purbashree, cats: ['Textiles', 'Handicrafts', 'Jewelry', 'Tea'] },
+    { name: 'Tribes India', buildUrl: STORE_BUILDERS.tribesindia, cats: ['Food', 'Spices', 'Coffee', 'Wellness'] },
+  ];
+
   const VETTED_STATE_STORES = {
-    'west-bengal': [{ name: 'Biswa Bangla', url: 'https://www.biswabangla.in/' }],
-    odisha: [{ name: 'Boyanika', url: 'https://boyanika.com/', cats: ['Textiles'] }],
+    'west-bengal': [{ name: 'Biswa Bangla', buildUrl: STORE_BUILDERS.biswabangla }],
+    odisha: [{ name: 'Boyanika', buildUrl: STORE_BUILDERS.boyanika, cats: ['Textiles'] }],
     'tamil-nadu': [
-      { name: 'Co-optex', url: 'https://cooptex.com/', cats: ['Textiles'] },
-      { name: 'Poompuhar', url: 'https://poompuhar.com/', cats: ['Handicrafts', 'Jewelry'] },
+      { name: 'Co-optex', buildUrl: STORE_BUILDERS.cooptex, cats: ['Textiles'] },
+      { name: 'Poompuhar', buildUrl: STORE_BUILDERS.poompuhar, cats: ['Handicrafts', 'Jewelry'] },
     ],
     karnataka: [{ name: 'Cauvery', url: 'https://www.cauveryhandicrafts.com/', cats: ['Handicrafts', 'Jewelry', 'Beauty'] }],
-    gujarat: [{ name: 'Garvi Gurjari', url: 'https://garvigurjari.gujarat.gov.in/', cats: ['Textiles', 'Handicrafts', 'Jewelry'] }],
     rajasthan: [{ name: 'Rajasthali', url: 'https://rajasthalistore.com/', cats: ['Textiles', 'Handicrafts', 'Jewelry'] }],
-    assam: [
-      { name: 'Purbashree', url: 'https://purbashree.com/', cats: ['Textiles', 'Handicrafts', 'Jewelry', 'Tea'] },
-      { name: 'Tribes India', url: 'https://tribesindia.com/', cats: ['Food', 'Spices', 'Coffee', 'Wellness'] },
-    ],
-    'arunachal-pradesh': [
-      { name: 'Purbashree', url: 'https://purbashree.com/', cats: ['Textiles', 'Handicrafts', 'Jewelry', 'Tea'] },
-      { name: 'Tribes India', url: 'https://tribesindia.com/', cats: ['Food', 'Spices', 'Coffee', 'Wellness'] },
-    ],
-    manipur: [
-      { name: 'Purbashree', url: 'https://purbashree.com/', cats: ['Textiles', 'Handicrafts', 'Jewelry', 'Tea'] },
-      { name: 'Tribes India', url: 'https://tribesindia.com/', cats: ['Food', 'Spices', 'Coffee', 'Wellness'] },
-    ],
-    meghalaya: [
-      { name: 'Purbashree', url: 'https://purbashree.com/', cats: ['Textiles', 'Handicrafts', 'Jewelry', 'Tea'] },
-      { name: 'Tribes India', url: 'https://tribesindia.com/', cats: ['Food', 'Spices', 'Coffee', 'Wellness'] },
-    ],
-    mizoram: [
-      { name: 'Purbashree', url: 'https://purbashree.com/', cats: ['Textiles', 'Handicrafts', 'Jewelry', 'Tea'] },
-      { name: 'Tribes India', url: 'https://tribesindia.com/', cats: ['Food', 'Spices', 'Coffee', 'Wellness'] },
-    ],
-    nagaland: [
-      { name: 'Purbashree', url: 'https://purbashree.com/', cats: ['Textiles', 'Handicrafts', 'Jewelry', 'Tea'] },
-      { name: 'Tribes India', url: 'https://tribesindia.com/', cats: ['Food', 'Spices', 'Coffee', 'Wellness'] },
-    ],
-    sikkim: [
-      { name: 'Purbashree', url: 'https://purbashree.com/', cats: ['Textiles', 'Handicrafts', 'Jewelry', 'Tea'] },
-      { name: 'Tribes India', url: 'https://tribesindia.com/', cats: ['Food', 'Spices', 'Coffee', 'Wellness'] },
-    ],
-    tripura: [
-      { name: 'Purbashree', url: 'https://purbashree.com/', cats: ['Textiles', 'Handicrafts', 'Jewelry', 'Tea'] },
-      { name: 'Tribes India', url: 'https://tribesindia.com/', cats: ['Food', 'Spices', 'Coffee', 'Wellness'] },
-    ],
-    jharkhand: [{ name: 'Tribes India', url: 'https://tribesindia.com/' }],
-    chhattisgarh: [{ name: 'Tribes India', url: 'https://tribesindia.com/' }],
-    'madhya-pradesh': [{ name: 'Tribes India', url: 'https://tribesindia.com/' }],
-    'andaman-nicobar': [{ name: 'Tribes India', url: 'https://tribesindia.com/' }],
-    'dadra-nagar-haveli-daman-diu': [{ name: 'Tribes India', url: 'https://tribesindia.com/' }],
+    assam: NE_VETTED_STORES,
+    'arunachal-pradesh': NE_VETTED_STORES,
+    manipur: NE_VETTED_STORES,
+    meghalaya: NE_VETTED_STORES,
+    mizoram: NE_VETTED_STORES,
+    nagaland: NE_VETTED_STORES,
+    sikkim: NE_VETTED_STORES,
+    tripura: NE_VETTED_STORES,
+    jharkhand: [{ name: 'Tribes India', buildUrl: STORE_BUILDERS.tribesindia }],
+    chhattisgarh: [{ name: 'Tribes India', buildUrl: STORE_BUILDERS.tribesindia }],
+    'madhya-pradesh': [{ name: 'Tribes India', buildUrl: STORE_BUILDERS.tribesindia }],
+    'andaman-nicobar': [{ name: 'Tribes India', buildUrl: STORE_BUILDERS.tribesindia }],
+    'dadra-nagar-haveli-daman-diu': [{ name: 'Tribes India', buildUrl: STORE_BUILDERS.tribesindia }],
   };
 
   function getVettedStore(stateObj, specialty) {
+    const keyword = buildStoreSearchKeyword(stateObj, specialty);
     const entries = VETTED_STATE_STORES[stateObj.id] || [];
     for (const entry of entries) {
       if (!entry.cats || entry.cats.includes(specialty.category)) {
-        return { name: entry.name, url: entry.url };
+        return {
+          name: entry.name,
+          url: entry.buildUrl ? entry.buildUrl(keyword) : entry.url,
+        };
       }
     }
     if (specialty.giTagged) {
-      return { name: 'GiTAGGED', url: 'https://www.gitagged.com/' };
+      return { name: 'GiTAGGED', url: STORE_BUILDERS.gitagged(keyword) };
     }
-    if (['Textiles', 'Handicrafts', 'Jewelry'].includes(specialty.category)) {
-      return { name: 'IndiaHandmade', url: 'https://www.indiahandmade.com/' };
-    }
-    return { name: 'Tribes India', url: 'https://tribesindia.com/' };
+    return { name: 'Tribes India', url: STORE_BUILDERS.tribesindia(keyword) };
   }
 
   const SEASONS_CALENDAR = [
@@ -486,6 +518,9 @@
     trailBannerDesc: document.getElementById('trailBannerDesc'),
     clearTrailBtn: document.getElementById('clearTrailBtn'),
     loadError: document.getElementById('loadError'),
+    mobileQuickBar: document.getElementById('mobileQuickBar'),
+    mobileStateSelect: document.getElementById('mobileStateSelect'),
+    mobileJumpBtn: document.getElementById('mobileJumpBtn'),
     workspace: document.getElementById('workspace'),
     explorerHint: document.getElementById('explorerHint'),
     surpriseBtn: document.getElementById('surpriseBtn'),
@@ -522,6 +557,7 @@
     drawerBudgetValue: document.getElementById('drawerBudgetValue'),
     copyChecklistBtn: document.getElementById('copyChecklistBtn'),
     copyChecklistLabel: document.getElementById('copyChecklistLabel'),
+    whatsappChecklistBtn: document.getElementById('whatsappChecklistBtn'),
     clearCheckedBtn: document.getElementById('clearCheckedBtn'),
     clearAllBtn: document.getElementById('clearAllBtn'),
     guideBackdrop: document.getElementById('guideBackdrop'),
@@ -2241,6 +2277,7 @@
       </div>`;
       if (el.drawerBudget) el.drawerBudget.hidden = true;
       el.copyChecklistBtn.disabled = true;
+      if (el.whatsappChecklistBtn) el.whatsappChecklistBtn.disabled = true;
       el.clearCheckedBtn.disabled = true;
       el.clearAllBtn.disabled = true;
       return;
@@ -2260,6 +2297,7 @@
       }
     }
     el.copyChecklistBtn.disabled = false;
+    if (el.whatsappChecklistBtn) el.whatsappChecklistBtn.disabled = false;
     el.clearCheckedBtn.disabled = checkedCount === 0;
     el.clearAllBtn.disabled = false;
 
@@ -2383,6 +2421,14 @@
     } else {
       showToast('Could not copy automatically.');
     }
+  }
+
+  function shareChecklistWhatsApp() {
+    if (state.shoppingList.length === 0) return;
+    const text = `${formatChecklistText()}\n\nExplore on Sourced in India: https://elusive567.github.io/sourced-in-india/`;
+    const waUrl = `https://wa.me/?text=${encodeURIComponent(text)}`;
+    window.open(waUrl, '_blank', 'noopener,noreferrer');
+    showToast('Opening WhatsApp share…');
   }
 
   function openDrawer() {
@@ -2592,6 +2638,26 @@
     }, 2400);
   }
 
+  function renderMobileQuickBar(results) {
+    if (!el.mobileStateSelect || !el.mobileJumpBtn || state.statesData.length === 0) return;
+    if (el.mobileStateSelect.options.length !== state.statesData.length) {
+      const sorted = [...state.statesData].sort((a, b) => a.name.localeCompare(b.name));
+      el.mobileStateSelect.innerHTML = sorted
+        .map((s) => `<option value="${escapeHtml(s.id)}">${escapeHtml(s.name)} (${s.specialties.length})</option>`)
+        .join('');
+    }
+    el.mobileStateSelect.value = state.selectedStateId;
+    const isCrossSearch = state.filters.query.trim() !== '' && !state.searchScopeStateId;
+    if (isCrossSearch) {
+      const totalHits = results ? results.totalItems : 0;
+      el.mobileJumpBtn.textContent = `Results (${totalHits}) ↓`;
+    } else {
+      const current = state.statesData.find((s) => s.id === state.selectedStateId);
+      const count = current ? current.specialties.length : 0;
+      el.mobileJumpBtn.textContent = current ? `View ${count} ${count === 1 ? 'item' : 'items'} ↓` : 'Jump ↓';
+    }
+  }
+
   function renderAll({ autoSelectMatch = false } = {}) {
     const results = computeFilteredResults();
 
@@ -2607,6 +2673,7 @@
 
     renderFilterControls();
     renderFilterSummary(results);
+    renderMobileQuickBar(results);
     renderGeoLegend();
     renderTileLegend();
     renderGeoMap(results);
@@ -2986,6 +3053,20 @@
     });
 
     el.copyChecklistBtn.addEventListener('click', copyChecklist);
+    if (el.whatsappChecklistBtn) {
+      el.whatsappChecklistBtn.addEventListener('click', shareChecklistWhatsApp);
+    }
+    if (el.mobileStateSelect) {
+      el.mobileStateSelect.addEventListener('change', () => {
+        const val = el.mobileStateSelect.value;
+        if (val) selectState(val, { scrollToDetail: true });
+      });
+    }
+    if (el.mobileJumpBtn) {
+      el.mobileJumpBtn.addEventListener('click', () => {
+        el.detailPanel.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    }
     el.clearCheckedBtn.addEventListener('click', clearCheckedItems);
     el.clearAllBtn.addEventListener('click', clearAllItems);
   }

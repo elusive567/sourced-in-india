@@ -18,67 +18,99 @@ const REGION_CLASS = {
   Northeast: 'region-northeast',
 };
 
+const STORE_GENERIC_WORDS = new Set([
+  'craft', 'crafts', 'art', 'heritage', 'traditional', 'handcrafted', 'handwoven',
+  'natural', 'organic', 'wild', 'dried', 'pure', 'forest', 'tribal', 'indian',
+  'india', 'authentic', 'handmade', 'artisan', 'classic', 'famous', 'original',
+  'rare', 'fine', 'regional', 'hill', 'mountain', 'valley', 'native', 'indigenous',
+]);
+
+function buildStoreSearchKeyword(stateObj, specialty) {
+  let cleaned = String(specialty?.name || '')
+    .replace(/\([^)]*\)/g, ' ')
+    .replace(/['’]s\b/g, ' ')
+    .replace(/[^a-zA-Z0-9\s-]/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+
+  const stripPrefixes = [
+    stateObj?.name || '',
+    'Arunachal', 'Assam', 'Bengal', 'Bastar', 'Bihar', 'Chotanagpur', 'Deoghar',
+    'Goan', 'Gujarati', 'Himachal', 'Himachali', 'Jharkhand', 'Kashmir', 'Kashmiri',
+    'Kerala', 'Karnataka', 'Kumaon', 'Ladakhi', 'Manipuri', 'Meghalaya', 'Mizo',
+    'Mizoram', 'Naga', 'Nagaland', 'Odia', 'Odisha', 'Punjabi', 'Rajasthani',
+    'Santhali', 'Sikkimese', 'Sikkim', 'Surguja', 'Tamil', 'Telugu', 'Tripura',
+    'Tripuri', 'Uttarakhand', 'Chhattisgarh', 'Maharashtra', 'Madhya', 'Uttar',
+    'Andaman', 'Nicobar', 'Lakshadweep', 'Puducherry', 'Daman', 'Diu', 'Dadra',
+    'Nagar', 'Haveli', 'Darjeeling',
+  ]
+    .filter(Boolean)
+    .sort((a, b) => b.length - a.length);
+
+  for (const prefix of stripPrefixes) {
+    const re = new RegExp(`^${prefix.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\s+`, 'i');
+    cleaned = cleaned.replace(re, '').trim();
+  }
+
+  const tokens = cleaned.split(/\s+/).filter(Boolean);
+  const meaningful = tokens.filter((t) => !STORE_GENERIC_WORDS.has(t.toLowerCase()));
+  const picked = (meaningful.length >= 1 ? meaningful : tokens).slice(0, 2);
+  if (picked.length > 0) return picked.join(' ');
+  return String(specialty?.name || '').split(/\s+/).slice(0, 2).join(' ');
+}
+
+const STORE_BUILDERS = {
+  gitagged: (q) => `https://www.gitagged.com/?s=${encodeURIComponent(q)}&post_type=product`,
+  tribesindia: (q) => `https://tribesindia.com/search?keyword=${encodeURIComponent(q)}`,
+  purbashree: (q) => `https://purbashree.com/index.php?route=product/search&search=${encodeURIComponent(q)}`,
+  boyanika: (q) => `https://boyanika.com/shop/?s=${encodeURIComponent(q)}`,
+  cooptex: (q) => `https://cooptex.com/catalogsearch/result/?q=${encodeURIComponent(q)}`,
+  poompuhar: (q) => `https://poompuhar.com/products?search=${encodeURIComponent(q)}`,
+  biswabangla: (q) => `https://artisans.org.in/?s=${encodeURIComponent(q)}`,
+};
+
+const NE_VETTED_STORES = [
+  { name: 'Purbashree', buildUrl: STORE_BUILDERS.purbashree, cats: ['Textiles', 'Handicrafts', 'Jewelry', 'Tea'] },
+  { name: 'Tribes India', buildUrl: STORE_BUILDERS.tribesindia, cats: ['Food', 'Spices', 'Coffee', 'Wellness'] },
+];
+
 const VETTED_STATE_STORES = {
-  'west-bengal': [{ name: 'Biswa Bangla', url: 'https://www.biswabangla.in/' }],
-  odisha: [{ name: 'Boyanika', url: 'https://boyanika.com/', cats: ['Textiles'] }],
+  'west-bengal': [{ name: 'Biswa Bangla', buildUrl: STORE_BUILDERS.biswabangla }],
+  odisha: [{ name: 'Boyanika', buildUrl: STORE_BUILDERS.boyanika, cats: ['Textiles'] }],
   'tamil-nadu': [
-    { name: 'Co-optex', url: 'https://cooptex.com/', cats: ['Textiles'] },
-    { name: 'Poompuhar', url: 'https://poompuhar.com/', cats: ['Handicrafts', 'Jewelry'] },
+    { name: 'Co-optex', buildUrl: STORE_BUILDERS.cooptex, cats: ['Textiles'] },
+    { name: 'Poompuhar', buildUrl: STORE_BUILDERS.poompuhar, cats: ['Handicrafts', 'Jewelry'] },
   ],
   karnataka: [{ name: 'Cauvery', url: 'https://www.cauveryhandicrafts.com/', cats: ['Handicrafts', 'Jewelry', 'Beauty'] }],
-  gujarat: [{ name: 'Garvi Gurjari', url: 'https://garvigurjari.gujarat.gov.in/', cats: ['Textiles', 'Handicrafts', 'Jewelry'] }],
   rajasthan: [{ name: 'Rajasthali', url: 'https://rajasthalistore.com/', cats: ['Textiles', 'Handicrafts', 'Jewelry'] }],
-  assam: [
-    { name: 'Purbashree', url: 'https://purbashree.com/', cats: ['Textiles', 'Handicrafts', 'Jewelry', 'Tea'] },
-    { name: 'Tribes India', url: 'https://tribesindia.com/', cats: ['Food', 'Spices', 'Coffee', 'Wellness'] },
-  ],
-  'arunachal-pradesh': [
-    { name: 'Purbashree', url: 'https://purbashree.com/', cats: ['Textiles', 'Handicrafts', 'Jewelry', 'Tea'] },
-    { name: 'Tribes India', url: 'https://tribesindia.com/', cats: ['Food', 'Spices', 'Coffee', 'Wellness'] },
-  ],
-  manipur: [
-    { name: 'Purbashree', url: 'https://purbashree.com/', cats: ['Textiles', 'Handicrafts', 'Jewelry', 'Tea'] },
-    { name: 'Tribes India', url: 'https://tribesindia.com/', cats: ['Food', 'Spices', 'Coffee', 'Wellness'] },
-  ],
-  meghalaya: [
-    { name: 'Purbashree', url: 'https://purbashree.com/', cats: ['Textiles', 'Handicrafts', 'Jewelry', 'Tea'] },
-    { name: 'Tribes India', url: 'https://tribesindia.com/', cats: ['Food', 'Spices', 'Coffee', 'Wellness'] },
-  ],
-  mizoram: [
-    { name: 'Purbashree', url: 'https://purbashree.com/', cats: ['Textiles', 'Handicrafts', 'Jewelry', 'Tea'] },
-    { name: 'Tribes India', url: 'https://tribesindia.com/', cats: ['Food', 'Spices', 'Coffee', 'Wellness'] },
-  ],
-  nagaland: [
-    { name: 'Purbashree', url: 'https://purbashree.com/', cats: ['Textiles', 'Handicrafts', 'Jewelry', 'Tea'] },
-    { name: 'Tribes India', url: 'https://tribesindia.com/', cats: ['Food', 'Spices', 'Coffee', 'Wellness'] },
-  ],
-  sikkim: [
-    { name: 'Purbashree', url: 'https://purbashree.com/', cats: ['Textiles', 'Handicrafts', 'Jewelry', 'Tea'] },
-    { name: 'Tribes India', url: 'https://tribesindia.com/', cats: ['Food', 'Spices', 'Coffee', 'Wellness'] },
-  ],
-  tripura: [
-    { name: 'Purbashree', url: 'https://purbashree.com/', cats: ['Textiles', 'Handicrafts', 'Jewelry', 'Tea'] },
-    { name: 'Tribes India', url: 'https://tribesindia.com/', cats: ['Food', 'Spices', 'Coffee', 'Wellness'] },
-  ],
-  jharkhand: [{ name: 'Tribes India', url: 'https://tribesindia.com/' }],
-  chhattisgarh: [{ name: 'Tribes India', url: 'https://tribesindia.com/' }],
-  'madhya-pradesh': [{ name: 'Tribes India', url: 'https://tribesindia.com/' }],
-  'andaman-nicobar': [{ name: 'Tribes India', url: 'https://tribesindia.com/' }],
-  'dadra-nagar-haveli-daman-diu': [{ name: 'Tribes India', url: 'https://tribesindia.com/' }],
+  assam: NE_VETTED_STORES,
+  'arunachal-pradesh': NE_VETTED_STORES,
+  manipur: NE_VETTED_STORES,
+  meghalaya: NE_VETTED_STORES,
+  mizoram: NE_VETTED_STORES,
+  nagaland: NE_VETTED_STORES,
+  sikkim: NE_VETTED_STORES,
+  tripura: NE_VETTED_STORES,
+  jharkhand: [{ name: 'Tribes India', buildUrl: STORE_BUILDERS.tribesindia }],
+  chhattisgarh: [{ name: 'Tribes India', buildUrl: STORE_BUILDERS.tribesindia }],
+  'madhya-pradesh': [{ name: 'Tribes India', buildUrl: STORE_BUILDERS.tribesindia }],
+  'andaman-nicobar': [{ name: 'Tribes India', buildUrl: STORE_BUILDERS.tribesindia }],
+  'dadra-nagar-haveli-daman-diu': [{ name: 'Tribes India', buildUrl: STORE_BUILDERS.tribesindia }],
 };
 
 function getVettedStore(stateObj, specialty) {
+  const keyword = buildStoreSearchKeyword(stateObj, specialty);
   const entries = VETTED_STATE_STORES[stateObj.id] || [];
   for (const entry of entries) {
     if (!entry.cats || entry.cats.includes(specialty.category)) {
-      return { name: entry.name, url: entry.url };
+      return {
+        name: entry.name,
+        url: entry.buildUrl ? entry.buildUrl(keyword) : entry.url,
+      };
     }
   }
-  if (specialty.giTagged) return { name: 'GiTAGGED', url: 'https://www.gitagged.com/' };
-  if (['Textiles', 'Handicrafts', 'Jewelry'].includes(specialty.category)) {
-    return { name: 'IndiaHandmade', url: 'https://www.indiahandmade.com/' };
-  }
-  return { name: 'Tribes India', url: 'https://tribesindia.com/' };
+  if (specialty.giTagged) return { name: 'GiTAGGED', url: STORE_BUILDERS.gitagged(keyword) };
+  return { name: 'Tribes India', url: STORE_BUILDERS.tribesindia(keyword) };
 }
 
 function esc(value) {
@@ -198,6 +230,7 @@ function buildStateHtml(stateObj, prevState, nextState, allStatesSorted) {
     .map((s) => `<a href="../${esc(s.id)}/"${s.id === stateObj.id ? ' aria-current="page"' : ''}>${esc(s.name)}</a>`)
     .join('\n          ');
 
+  const ogImage = heroImage || `${SITE_ORIGIN}/assets/og-card.png`;
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -206,11 +239,16 @@ function buildStateHtml(stateObj, prevState, nextState, allStatesSorted) {
   <title>${esc(stateObj.name)} GI Crafts, Regional Specialties &amp; Shopping Guide | Sourced in India</title>
   <meta name="description" content="${esc(description)}">
   <link rel="canonical" href="${esc(canonicalUrl)}">
+  <meta property="og:site_name" content="Sourced in India">
   <meta property="og:title" content="${esc(stateObj.name)} — Sourced in India">
   <meta property="og:description" content="${esc(description)}">
   <meta property="og:type" content="article">
   <meta property="og:url" content="${esc(canonicalUrl)}">
-  ${heroImage ? `<meta property="og:image" content="${esc(heroImage)}">` : ''}
+  <meta property="og:image" content="${esc(ogImage)}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="${esc(stateObj.name)} — Sourced in India">
+  <meta name="twitter:description" content="${esc(description)}">
+  <meta name="twitter:image" content="${esc(ogImage)}">
   <meta name="theme-color" content="#18305E">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2318305E' stroke='%23EA7548' stroke-width='2'/%3E%3Cpath d='M16 6L26 16L16 26L6 16Z' fill='%23EA7548'/%3E%3Ccircle cx='16' cy='16' r='3.5' fill='%23F7F4EC'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">

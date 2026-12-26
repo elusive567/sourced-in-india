@@ -2195,6 +2195,12 @@ a { color: var(--accent); }
   gap: 0.62rem;
 }
 
+.drawer-primary-actions {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.5rem;
+}
+
 .btn-primary-copy {
   width: 100%;
   display: inline-flex;
@@ -2217,6 +2223,30 @@ a { color: var(--accent); }
 
 .btn-primary-copy:disabled { opacity: 0.4; cursor: not-allowed; }
 .btn-primary-copy.is-copied { background-color: #10B981; border-color: #10B981; color: #0B1410; }
+
+.btn-whatsapp-share {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 0.72rem 0.95rem;
+  border-radius: var(--radius-md);
+  border: 1px solid #16A34A;
+  background-color: #15803D;
+  color: #FFFFFF;
+  font-size: 0.86rem;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 150ms ease, border-color 150ms ease;
+}
+
+.btn-whatsapp-share:hover:not(:disabled) {
+  background-color: #16A34A;
+  border-color: #22C55E;
+}
+
+.btn-whatsapp-share:disabled { opacity: 0.4; cursor: not-allowed; }
 
 .drawer-secondary-actions {
   display: flex;
@@ -2248,6 +2278,37 @@ a { color: var(--accent); }
 
 .btn-secondary-subtle:disabled { opacity: 0.36; cursor: not-allowed; }
 
+/* ==================== Mobile Quick-Jump Bar ==================== */
+.mobile-quick-bar {
+  display: none;
+}
+
+.mobile-state-select {
+  flex: 1;
+  min-width: 0;
+}
+
+.mobile-jump-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.56rem 0.85rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--accent);
+  background-color: var(--accent);
+  color: #FFFFFF;
+  font-size: 0.82rem;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background-color 150ms ease;
+}
+
+.mobile-jump-btn:hover {
+  background-color: var(--accent-hover);
+}
+
 /* ==================== Toast ==================== */
 .toast {
   position: fixed;
@@ -2276,6 +2337,18 @@ a { color: var(--accent); }
 
 /* ==================== Responsive ==================== */
 @media (max-width: 1024px) {
+  .mobile-quick-bar {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    margin-bottom: 0.85rem;
+    padding: 0.55rem 0.65rem;
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-card);
+  }
+
   .workspace {
     grid-template-columns: 1fr;
     gap: 1.5rem;
