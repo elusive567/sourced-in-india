@@ -3367,3 +3367,244 @@ a { color: var(--accent); }
   color: #FFFFFF;
 }
 
+/* ==================== Streamlined Controls & Map Switcher ==================== */
+.trail-select {
+  min-width: 195px;
+  max-width: 235px;
+  flex-shrink: 0;
+  background-color: var(--bg-well);
+}
+
+.view-switcher-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.42rem;
+}
+
+.icon-grid-btn {
+  width: 34px;
+  height: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  background-color: var(--bg-parchment);
+  color: var(--ink-subtle);
+  cursor: pointer;
+  transition: background-color 140ms ease, color 140ms ease, border-color 140ms ease;
+}
+
+.icon-grid-btn:hover {
+  color: var(--ink);
+  border-color: var(--border-strong);
+}
+
+.icon-grid-btn.is-active {
+  background-color: var(--bg-well-deep);
+  border-color: var(--accent);
+  color: var(--ink);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+}
+
+/* ==================== Verified Artisan / Emporium Pills ==================== */
+.shop-pill--vetted {
+  border-color: rgba(52, 211, 153, 0.42);
+  background-color: rgba(52, 211, 153, 0.12);
+  color: #86EFAC;
+}
+
+.shop-pill--vetted:hover {
+  border-color: #34D399;
+  background-color: rgba(52, 211, 153, 0.24);
+  color: #DCFCE7;
+}
+
+.emporium-card-wrap {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.emporium-card-wrap .emporium-btn {
+  width: 100%;
+  height: 100%;
+  padding-right: 4.5rem;
+}
+
+.emporium-store-link {
+  position: absolute;
+  top: 50%;
+  right: 0.6rem;
+  transform: translateY(-50%);
+  padding: 0.18rem 0.48rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(52, 211, 153, 0.42);
+  background-color: rgba(52, 211, 153, 0.14);
+  color: #86EFAC;
+  font-size: 0.67rem;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 140ms ease, color 140ms ease, border-color 140ms ease;
+}
+
+.emporium-store-link:hover {
+  background-color: #10B981;
+  border-color: #10B981;
+  color: #062519;
+}
+
+/* ==================== Footer State Guides Directory ==================== */
+.footer-state-directory {
+  width: 100%;
+  margin-top: 0.75rem;
+  padding-top: 0.7rem;
+  border-top: 1px solid var(--border);
+}
+
+.footer-state-directory summary {
+  cursor: pointer;
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--ink-muted);
+  list-style: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.footer-state-directory summary:hover {
+  color: var(--ink);
+}
+
+.footer-state-links {
+  margin-top: 0.65rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(165px, 1fr));
+  gap: 0.35rem 0.75rem;
+}
+
+.footer-state-links a {
+  font-size: 0.74rem;
+  color: var(--ink-subtle);
+  text-decoration: none;
+  padding: 0.12rem 0;
+  transition: color 130ms ease;
+}
+
+.footer-state-links a:hover {
+  color: #F8A588;
+  text-decoration: underline;
+}
+
+/* ==================== Static SEO State Landing Pages ==================== */
+.seo-main {
+  padding-top: 1.5rem;
+  padding-bottom: 3rem;
+}
+
+.seo-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.9rem;
+  font-size: 0.78rem;
+  color: var(--ink-subtle);
+}
+
+.seo-breadcrumb a {
+  color: #F59B7B;
+  text-decoration: none;
+}
+
+.seo-breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+.seo-page-hero {
+  background-color: var(--bg-card);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid var(--border);
+  border-top: 2px solid var(--accent);
+  border-radius: var(--radius-lg);
+  padding: 1.35rem 1.5rem;
+  margin-bottom: 1.2rem;
+  box-shadow: var(--shadow-card);
+}
+
+.seo-hero-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.seo-cta-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.56rem 1.05rem;
+  border-radius: var(--radius-pill);
+  background-color: var(--accent);
+  color: #FFFFFF;
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 140ms ease, transform 140ms ease;
+}
+
+.seo-cta-btn:hover {
+  background-color: var(--accent-hover);
+  transform: translateY(-1px);
+}
+
+.seo-card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+  gap: 1.15rem;
+}
+
+.seo-state-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-top: 1.8rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+}
+
+.seo-nav-link {
+  padding: 0.45rem 0.9rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-strong);
+  background-color: var(--bg-card);
+  color: var(--ink);
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: border-color 140ms ease, background-color 140ms ease;
+}
+
+.seo-nav-link:hover {
+  border-color: var(--accent);
+  background-color: var(--accent-soft);
+}
+
+@media (max-width: 640px) {
+  .trail-select {
+    width: 100%;
+    max-width: none;
+  }
+  .seo-card-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+

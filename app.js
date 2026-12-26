@@ -277,22 +277,87 @@
   ];
 
   const EMPORIUMS = [
-    { name: 'Rajasthali', stateId: 'rajasthan', stateLabel: 'Rajasthan' },
-    { name: 'Gurjari', stateId: 'gujarat', stateLabel: 'Gujarat' },
-    { name: 'Cauvery', stateId: 'karnataka', stateLabel: 'Karnataka' },
-    { name: 'Poompuhar', stateId: 'tamil-nadu', stateLabel: 'Tamil Nadu' },
+    { name: 'Rajasthali', stateId: 'rajasthan', stateLabel: 'Rajasthan', storeUrl: 'https://rajasthalistore.com/' },
+    { name: 'Garvi Gurjari', stateId: 'gujarat', stateLabel: 'Gujarat', storeUrl: 'https://garvigurjari.gujarat.gov.in/' },
+    { name: 'Cauvery', stateId: 'karnataka', stateLabel: 'Karnataka', storeUrl: 'https://www.cauveryhandicrafts.com/' },
+    { name: 'Poompuhar', stateId: 'tamil-nadu', stateLabel: 'Tamil Nadu', storeUrl: 'https://poompuhar.com/' },
+    { name: 'Co-optex', stateId: 'tamil-nadu', stateLabel: 'Tamil Nadu Handloom', storeUrl: 'https://cooptex.com/' },
+    { name: 'Biswa Bangla', stateId: 'west-bengal', stateLabel: 'West Bengal', storeUrl: 'https://www.biswabangla.in/' },
+    { name: 'Boyanika', stateId: 'odisha', stateLabel: 'Odisha', storeUrl: 'https://boyanika.com/' },
+    { name: 'Purbashree (NEHHDC)', stateId: 'assam', stateLabel: 'Northeast India', storeUrl: 'https://purbashree.com/' },
     { name: 'Lepakshi', stateId: 'andhra-pradesh', stateLabel: 'Andhra Pradesh' },
-    { name: 'Biswa Bangla', stateId: 'west-bengal', stateLabel: 'West Bengal' },
     { name: 'Kairali', stateId: 'kerala', stateLabel: 'Kerala' },
-    { name: 'Boyanika', stateId: 'odisha', stateLabel: 'Odisha' },
     { name: 'Mrignayani', stateId: 'madhya-pradesh', stateLabel: 'Madhya Pradesh' },
-    { name: 'Pragjyotika', stateId: 'assam', stateLabel: 'Assam' },
     { name: 'Jharcraft', stateId: 'jharkhand', stateLabel: 'Jharkhand' },
-    { name: 'ZOHANCO', stateId: 'mizoram', stateLabel: 'Mizoram' },
-    { name: 'Panthoibi', stateId: 'manipur', stateLabel: 'Manipur' },
-    { name: 'Gangotri', stateId: 'uttar-pradesh', stateLabel: 'Uttar Pradesh' },
+    { name: 'Tribes India', stateId: 'chhattisgarh', stateLabel: 'Pan-India Tribal Co-op', storeUrl: 'https://tribesindia.com/' },
+    { name: 'IndiaHandmade', stateId: 'uttar-pradesh', stateLabel: 'Ministry of Textiles', storeUrl: 'https://www.indiahandmade.com/' },
     { name: 'Central Cottage Industries Emporium', stateId: 'delhi', stateLabel: 'Delhi' },
   ];
+
+  const VETTED_STATE_STORES = {
+    'west-bengal': [{ name: 'Biswa Bangla', url: 'https://www.biswabangla.in/' }],
+    odisha: [{ name: 'Boyanika', url: 'https://boyanika.com/', cats: ['Textiles'] }],
+    'tamil-nadu': [
+      { name: 'Co-optex', url: 'https://cooptex.com/', cats: ['Textiles'] },
+      { name: 'Poompuhar', url: 'https://poompuhar.com/', cats: ['Handicrafts', 'Jewelry'] },
+    ],
+    karnataka: [{ name: 'Cauvery', url: 'https://www.cauveryhandicrafts.com/', cats: ['Handicrafts', 'Jewelry', 'Beauty'] }],
+    gujarat: [{ name: 'Garvi Gurjari', url: 'https://garvigurjari.gujarat.gov.in/', cats: ['Textiles', 'Handicrafts', 'Jewelry'] }],
+    rajasthan: [{ name: 'Rajasthali', url: 'https://rajasthalistore.com/', cats: ['Textiles', 'Handicrafts', 'Jewelry'] }],
+    assam: [
+      { name: 'Purbashree', url: 'https://purbashree.com/', cats: ['Textiles', 'Handicrafts', 'Jewelry', 'Tea'] },
+      { name: 'Tribes India', url: 'https://tribesindia.com/', cats: ['Food', 'Spices', 'Coffee', 'Wellness'] },
+    ],
+    'arunachal-pradesh': [
+      { name: 'Purbashree', url: 'https://purbashree.com/', cats: ['Textiles', 'Handicrafts', 'Jewelry', 'Tea'] },
+      { name: 'Tribes India', url: 'https://tribesindia.com/', cats: ['Food', 'Spices', 'Coffee', 'Wellness'] },
+    ],
+    manipur: [
+      { name: 'Purbashree', url: 'https://purbashree.com/', cats: ['Textiles', 'Handicrafts', 'Jewelry', 'Tea'] },
+      { name: 'Tribes India', url: 'https://tribesindia.com/', cats: ['Food', 'Spices', 'Coffee', 'Wellness'] },
+    ],
+    meghalaya: [
+      { name: 'Purbashree', url: 'https://purbashree.com/', cats: ['Textiles', 'Handicrafts', 'Jewelry', 'Tea'] },
+      { name: 'Tribes India', url: 'https://tribesindia.com/', cats: ['Food', 'Spices', 'Coffee', 'Wellness'] },
+    ],
+    mizoram: [
+      { name: 'Purbashree', url: 'https://purbashree.com/', cats: ['Textiles', 'Handicrafts', 'Jewelry', 'Tea'] },
+      { name: 'Tribes India', url: 'https://tribesindia.com/', cats: ['Food', 'Spices', 'Coffee', 'Wellness'] },
+    ],
+    nagaland: [
+      { name: 'Purbashree', url: 'https://purbashree.com/', cats: ['Textiles', 'Handicrafts', 'Jewelry', 'Tea'] },
+      { name: 'Tribes India', url: 'https://tribesindia.com/', cats: ['Food', 'Spices', 'Coffee', 'Wellness'] },
+    ],
+    sikkim: [
+      { name: 'Purbashree', url: 'https://purbashree.com/', cats: ['Textiles', 'Handicrafts', 'Jewelry', 'Tea'] },
+      { name: 'Tribes India', url: 'https://tribesindia.com/', cats: ['Food', 'Spices', 'Coffee', 'Wellness'] },
+    ],
+    tripura: [
+      { name: 'Purbashree', url: 'https://purbashree.com/', cats: ['Textiles', 'Handicrafts', 'Jewelry', 'Tea'] },
+      { name: 'Tribes India', url: 'https://tribesindia.com/', cats: ['Food', 'Spices', 'Coffee', 'Wellness'] },
+    ],
+    jharkhand: [{ name: 'Tribes India', url: 'https://tribesindia.com/' }],
+    chhattisgarh: [{ name: 'Tribes India', url: 'https://tribesindia.com/' }],
+    'madhya-pradesh': [{ name: 'Tribes India', url: 'https://tribesindia.com/' }],
+    'andaman-nicobar': [{ name: 'Tribes India', url: 'https://tribesindia.com/' }],
+    'dadra-nagar-haveli-daman-diu': [{ name: 'Tribes India', url: 'https://tribesindia.com/' }],
+  };
+
+  function getVettedStore(stateObj, specialty) {
+    const entries = VETTED_STATE_STORES[stateObj.id] || [];
+    for (const entry of entries) {
+      if (!entry.cats || entry.cats.includes(specialty.category)) {
+        return { name: entry.name, url: entry.url };
+      }
+    }
+    if (specialty.giTagged) {
+      return { name: 'GiTAGGED', url: 'https://www.gitagged.com/' };
+    }
+    if (['Textiles', 'Handicrafts', 'Jewelry'].includes(specialty.category)) {
+      return { name: 'IndiaHandmade', url: 'https://www.indiahandmade.com/' };
+    }
+    return { name: 'Tribes India', url: 'https://tribesindia.com/' };
+  }
 
   const SEASONS_CALENDAR = [
     {
@@ -406,7 +471,7 @@
     regionFilters: document.getElementById('regionFilters'),
     categoryFilters: document.getElementById('categoryFilters'),
     giOnlyToggle: document.getElementById('giOnlyToggle'),
-    trailsBar: document.getElementById('trailsBar'),
+    trailSelect: document.getElementById('trailSelect'),
     trailBanner: document.getElementById('trailBanner'),
     trailBannerTitle: document.getElementById('trailBannerTitle'),
     trailBannerDesc: document.getElementById('trailBannerDesc'),
@@ -1074,10 +1139,15 @@
     el.giOnlyToggle.classList.toggle('is-active', state.filters.giOnly);
     el.giOnlyToggle.setAttribute('aria-pressed', String(state.filters.giOnly));
 
-    el.trailsBar.innerHTML = TRAILS.map((trail) => {
-      const active = state.filters.trail === trail.id;
-      return `<button type="button" class="chip chip--trail${active ? ' is-active' : ''}" data-trail="${escapeHtml(trail.id)}" aria-pressed="${active}">${escapeHtml(trail.label)}</button>`;
-    }).join('');
+    if (el.trailSelect) {
+      el.trailSelect.innerHTML =
+        '<option value="">All Craft Trails</option>' +
+        TRAILS.map(
+          (trail) =>
+            `<option value="${escapeHtml(trail.id)}"${state.filters.trail === trail.id ? ' selected' : ''}>Trail: ${escapeHtml(trail.label)}</option>`
+        ).join('');
+      el.trailSelect.value = state.filters.trail || '';
+    }
 
     const activeTrail = TRAILS.find((t) => t.id === state.filters.trail);
     if (activeTrail) {
@@ -1446,6 +1516,18 @@
       </a>`;
     });
 
+    const vettedStore = getVettedStore(stateObj, specialty);
+    if (vettedStore) {
+      shopPills.push(
+        `<a href="${escapeHtml(vettedStore.url)}" target="_blank" rel="noopener noreferrer" class="shop-pill shop-pill--vetted" title="Verified official emporium / co-op: ${escapeHtml(vettedStore.name)}">
+          <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/>
+          </svg>
+          <span>${escapeHtml(vettedStore.name)} ↗</span>
+        </a>`
+      );
+    }
+
     if (specialty.popularOnline && specialty.onlineQuery) {
       shopPills.push(
         `<a href="https://www.amazon.in/s?k=${encodeURIComponent(specialty.onlineQuery)}" target="_blank" rel="noopener noreferrer" class="shop-pill shop-pill--amazon" title="Search on Amazon.in">
@@ -1525,6 +1607,16 @@
       const nonGiTotal = allPairs.length - giTotal;
       const exportTotal = allPairs.filter((p) => p.spec.exportHighlight).length;
       const onlineTotal = allPairs.filter((p) => p.spec.popularOnline).length;
+      const searchTabDefs = [
+        { id: 'all', label: 'All', count: allPairs.length },
+        { id: 'gi', label: 'GI', count: giTotal },
+        { id: 'non-gi', label: 'Regional', count: nonGiTotal },
+        { id: 'export', label: 'Exports', count: exportTotal },
+        { id: 'online', label: 'Online', count: onlineTotal },
+      ].filter((t) => t.id === 'all' || t.count > 0);
+      if (!searchTabDefs.some((t) => t.id === state.stateTab)) {
+        state.stateTab = 'all';
+      }
 
       const filteredPairs = allPairs
         .filter(({ spec }) => {
@@ -1560,11 +1652,12 @@
       const queryLabel = state.filters.query.trim();
       const tabsHtml = `<div class="state-controls-row">
         <div class="state-tabs" role="tablist" aria-label="Filter search results">
-          <button type="button" class="state-tab-btn${state.stateTab === 'all' ? ' is-active' : ''}" data-state-tab="all" role="tab" aria-selected="${state.stateTab === 'all'}">All <span class="tab-count">(${allPairs.length})</span></button>
-          <button type="button" class="state-tab-btn${state.stateTab === 'gi' ? ' is-active' : ''}" data-state-tab="gi" role="tab" aria-selected="${state.stateTab === 'gi'}">GI <span class="tab-count">(${giTotal})</span></button>
-          <button type="button" class="state-tab-btn${state.stateTab === 'non-gi' ? ' is-active' : ''}" data-state-tab="non-gi" role="tab" aria-selected="${state.stateTab === 'non-gi'}">Regional <span class="tab-count">(${nonGiTotal})</span></button>
-          <button type="button" class="state-tab-btn${state.stateTab === 'export' ? ' is-active' : ''}" data-state-tab="export" role="tab" aria-selected="${state.stateTab === 'export'}">Exports <span class="tab-count">(${exportTotal})</span></button>
-          <button type="button" class="state-tab-btn${state.stateTab === 'online' ? ' is-active' : ''}" data-state-tab="online" role="tab" aria-selected="${state.stateTab === 'online'}">Online <span class="tab-count">(${onlineTotal})</span></button>
+          ${searchTabDefs
+            .map(
+              (t) =>
+                `<button type="button" class="state-tab-btn${state.stateTab === t.id ? ' is-active' : ''}" data-state-tab="${t.id}" role="tab" aria-selected="${state.stateTab === t.id}">${t.label} <span class="tab-count">(${t.count})</span></button>`
+            )
+            .join('')}
         </div>
         <div class="state-util-controls">
           <select class="state-select" id="budgetFilterSelect" data-control="budget" aria-label="Filter by budget">
@@ -1704,13 +1797,25 @@
           </div>`
         : '';
 
+    const stateTabDefs = [
+      { id: 'all', label: 'All', count: selectedObj.specialties.length },
+      { id: 'gi', label: 'GI', count: giTotal },
+      { id: 'non-gi', label: 'Regional', count: nonGiTotal },
+      { id: 'export', label: 'Exports', count: exportTotal },
+      { id: 'online', label: 'Online', count: onlineTotal },
+    ].filter((t) => t.id === 'all' || t.count > 0);
+    if (!stateTabDefs.some((t) => t.id === state.stateTab)) {
+      state.stateTab = 'all';
+    }
+
     const tabsHtml = `<div class="state-controls-row">
       <div class="state-tabs" role="tablist" aria-label="Filter specialties in ${escapeHtml(selectedObj.name)}">
-        <button type="button" class="state-tab-btn${state.stateTab === 'all' ? ' is-active' : ''}" data-state-tab="all" role="tab" aria-selected="${state.stateTab === 'all'}">All <span class="tab-count">(${selectedObj.specialties.length})</span></button>
-        <button type="button" class="state-tab-btn${state.stateTab === 'gi' ? ' is-active' : ''}" data-state-tab="gi" role="tab" aria-selected="${state.stateTab === 'gi'}">GI <span class="tab-count">(${giTotal})</span></button>
-        <button type="button" class="state-tab-btn${state.stateTab === 'non-gi' ? ' is-active' : ''}" data-state-tab="non-gi" role="tab" aria-selected="${state.stateTab === 'non-gi'}">Regional <span class="tab-count">(${nonGiTotal})</span></button>
-        <button type="button" class="state-tab-btn${state.stateTab === 'export' ? ' is-active' : ''}" data-state-tab="export" role="tab" aria-selected="${state.stateTab === 'export'}">Exports <span class="tab-count">(${exportTotal})</span></button>
-        <button type="button" class="state-tab-btn${state.stateTab === 'online' ? ' is-active' : ''}" data-state-tab="online" role="tab" aria-selected="${state.stateTab === 'online'}">Online <span class="tab-count">(${onlineTotal})</span></button>
+        ${stateTabDefs
+          .map(
+            (t) =>
+              `<button type="button" class="state-tab-btn${state.stateTab === t.id ? ' is-active' : ''}" data-state-tab="${t.id}" role="tab" aria-selected="${state.stateTab === t.id}">${t.label} <span class="tab-count">(${t.count})</span></button>`
+          )
+          .join('')}
       </div>
       <div class="state-util-controls">
         <select class="state-select" id="budgetFilterSelect" data-control="budget" aria-label="Filter by budget">
@@ -1755,6 +1860,9 @@
           <h2 class="state-name">${escapeHtml(selectedObj.name)}</h2>
           <div class="state-title-right">
             <span class="state-stats-badge">${giTotal} GI-tagged · ${nonGiTotal} non-GI regional</span>
+            <a href="./states/${escapeHtml(selectedObj.id)}/" class="btn-share-state" title="Open static full-page SEO guide for ${escapeHtml(selectedObj.name)}">
+              <span>Full Guide ↗</span>
+            </a>
             <button type="button" class="btn-share-state" data-action="share-view" title="Copy shareable link to this state and filter view">
               <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
@@ -2275,10 +2383,13 @@
       <p class="guide-section-title">Official State &amp; Government Emporiums (Click to jump)</p>
       <div class="emporium-grid">
         ${EMPORIUMS.map(
-          (emp) => `<button type="button" class="emporium-btn" data-guide-state="${escapeHtml(emp.stateId)}">
-            <span class="emporium-name">${escapeHtml(emp.name)}</span>
-            <span class="emporium-state">Explore ${escapeHtml(emp.stateLabel)} &rarr;</span>
-          </button>`
+          (emp) => `<div class="emporium-card-wrap">
+            <button type="button" class="emporium-btn" data-guide-state="${escapeHtml(emp.stateId)}">
+              <span class="emporium-name">${escapeHtml(emp.name)}</span>
+              <span class="emporium-state">Explore ${escapeHtml(emp.stateLabel)} &rarr;</span>
+            </button>
+            ${emp.storeUrl ? `<a href="${escapeHtml(emp.storeUrl)}" target="_blank" rel="noopener noreferrer" class="emporium-store-link" title="Open ${escapeHtml(emp.name)} official online store">Store ↗</a>` : ''}
+          </div>`
         ).join('')}
       </div>`;
       return;
@@ -2538,15 +2649,14 @@
       renderAll({ autoSelectMatch: true });
     });
 
-    el.trailsBar.addEventListener('click', (event) => {
-      const btn = event.target.closest('button[data-trail]');
-      if (!btn) return;
-      const id = btn.dataset.trail;
-      state.filters.trail = state.filters.trail === id ? null : id;
-      state.showAllInSelectedState = false;
-      state.stateTab = 'all';
-      renderAll({ autoSelectMatch: true });
-    });
+    if (el.trailSelect) {
+      el.trailSelect.addEventListener('change', () => {
+        state.filters.trail = el.trailSelect.value || null;
+        state.showAllInSelectedState = false;
+        state.stateTab = 'all';
+        renderAll({ autoSelectMatch: true });
+      });
+    }
 
     // Surprise Me + 3-way view toggle + lens toggle
     el.surpriseBtn.addEventListener('click', surpriseMe);

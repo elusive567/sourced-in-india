@@ -89,6 +89,10 @@
           <div class="search-suggestions" id="searchSuggestions" role="listbox" aria-label="Search suggestions" hidden></div>
         </div>
 
+        <select id="trailSelect" class="state-select trail-select" aria-label="Filter by curated craft trail">
+          <option value="">All Craft Trails</option>
+        </select>
+
         <div class="filter-status-group">
           <span class="filter-summary" id="filterSummary" aria-live="polite"></span>
           <button type="button" class="btn-link-reset" id="resetFiltersBtn" hidden>Reset all</button>
@@ -98,11 +102,6 @@
       <div class="filter-row">
         <span class="filter-label">Region</span>
         <div class="pill-group" id="regionFilters" role="group" aria-label="Filter by region"></div>
-      </div>
-
-      <div class="filter-row filter-row--categories">
-        <span class="filter-label">Category</span>
-        <div class="chip-group" id="categoryFilters" role="group" aria-label="Filter by category"></div>
         <button type="button" class="chip chip--gi" id="giOnlyToggle" aria-pressed="false">
           <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="12" cy="8" r="6"/>
@@ -112,9 +111,9 @@
         </button>
       </div>
 
-      <div class="filter-row filter-row--trails">
-        <span class="filter-label">Craft Trails</span>
-        <div class="chip-group" id="trailsBar" role="group" aria-label="Curated craft and export trails"></div>
+      <div class="filter-row filter-row--categories">
+        <span class="filter-label">Category</span>
+        <div class="chip-group" id="categoryFilters" role="group" aria-label="Filter by category"></div>
       </div>
     </section>
 
@@ -150,10 +149,24 @@
         </div>
 
         <div class="explorer-toolbar">
-          <div class="view-toggle" role="group" aria-label="Switch map view">
-            <button type="button" class="toggle-btn is-active" id="viewGeoBtn" aria-pressed="true">India Map</button>
-            <button type="button" class="toggle-btn" id="viewTileBtn" aria-pressed="false">Tile Map</button>
-            <button type="button" class="toggle-btn" id="viewListBtn" aria-pressed="false">State List</button>
+          <div class="view-switcher-wrap">
+            <div class="view-toggle" role="group" aria-label="Switch map view">
+              <button type="button" class="toggle-btn is-active" id="viewGeoBtn" aria-pressed="true">India Map</button>
+              <button type="button" class="toggle-btn" id="viewListBtn" aria-pressed="false">State List</button>
+            </div>
+            <button type="button" class="icon-grid-btn" id="viewTileBtn" aria-pressed="false" title="9×9 Tile Grid View" aria-label="9×9 Tile Grid View">
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                <rect x="1" y="1" width="3.8" height="3.8" rx="0.8"/>
+                <rect x="6.1" y="1" width="3.8" height="3.8" rx="0.8"/>
+                <rect x="11.2" y="1" width="3.8" height="3.8" rx="0.8"/>
+                <rect x="1" y="6.1" width="3.8" height="3.8" rx="0.8"/>
+                <rect x="6.1" y="6.1" width="3.8" height="3.8" rx="0.8"/>
+                <rect x="11.2" y="6.1" width="3.8" height="3.8" rx="0.8"/>
+                <rect x="1" y="11.2" width="3.8" height="3.8" rx="0.8"/>
+                <rect x="6.1" y="11.2" width="3.8" height="3.8" rx="0.8"/>
+                <rect x="11.2" y="11.2" width="3.8" height="3.8" rx="0.8"/>
+              </svg>
+            </button>
           </div>
 
           <div class="lens-toggle" id="lensToggle" role="group" aria-label="Map color lens">
@@ -215,6 +228,49 @@
       <p class="footer-meta">
         Zero-framework static web app &middot; Data in <code>data/specialties.json</code> &amp; <code>data/india-map.json</code>
       </p>
+      <details class="footer-state-directory">
+        <summary>Browse Static State Guides (All 36 States &amp; UTs)</summary>
+        <nav class="footer-state-links" id="footerStateLinks" aria-label="All 36 state and union territory guides">
+          <!-- SEO_STATE_LINKS_START -->
+          <a href="./states/andaman-nicobar/">Andaman &amp; Nicobar</a>
+          <a href="./states/andhra-pradesh/">Andhra Pradesh</a>
+          <a href="./states/arunachal-pradesh/">Arunachal Pradesh</a>
+          <a href="./states/assam/">Assam</a>
+          <a href="./states/bihar/">Bihar</a>
+          <a href="./states/chandigarh/">Chandigarh</a>
+          <a href="./states/chhattisgarh/">Chhattisgarh</a>
+          <a href="./states/dadra-nagar-haveli-daman-diu/">Dadra &amp; Nagar Haveli and Daman &amp; Diu</a>
+          <a href="./states/delhi/">Delhi</a>
+          <a href="./states/goa/">Goa</a>
+          <a href="./states/gujarat/">Gujarat</a>
+          <a href="./states/haryana/">Haryana</a>
+          <a href="./states/himachal-pradesh/">Himachal Pradesh</a>
+          <a href="./states/jammu-kashmir/">Jammu &amp; Kashmir</a>
+          <a href="./states/jharkhand/">Jharkhand</a>
+          <a href="./states/karnataka/">Karnataka</a>
+          <a href="./states/kerala/">Kerala</a>
+          <a href="./states/ladakh/">Ladakh</a>
+          <a href="./states/lakshadweep/">Lakshadweep</a>
+          <a href="./states/madhya-pradesh/">Madhya Pradesh</a>
+          <a href="./states/maharashtra/">Maharashtra</a>
+          <a href="./states/manipur/">Manipur</a>
+          <a href="./states/meghalaya/">Meghalaya</a>
+          <a href="./states/mizoram/">Mizoram</a>
+          <a href="./states/nagaland/">Nagaland</a>
+          <a href="./states/odisha/">Odisha</a>
+          <a href="./states/puducherry/">Puducherry</a>
+          <a href="./states/punjab/">Punjab</a>
+          <a href="./states/rajasthan/">Rajasthan</a>
+          <a href="./states/sikkim/">Sikkim</a>
+          <a href="./states/tamil-nadu/">Tamil Nadu</a>
+          <a href="./states/telangana/">Telangana</a>
+          <a href="./states/tripura/">Tripura</a>
+          <a href="./states/uttar-pradesh/">Uttar Pradesh</a>
+          <a href="./states/uttarakhand/">Uttarakhand</a>
+          <a href="./states/west-bengal/">West Bengal</a>
+          <!-- SEO_STATE_LINKS_END -->
+        </nav>
+      </details>
     </div>
   </footer>
 

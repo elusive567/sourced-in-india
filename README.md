@@ -30,6 +30,11 @@ sourced-in-india/
 ├── data/
 │   ├── specialties.json  # All 36 states & UTs, produces, exports & 514 specialties w/ originCity
 │   └── india-map.json    # Compact SVG boundary paths & UT callout anchors (36 territories)
+├── scripts/
+│   └── generate-seo-pages.mjs # Generates 36 static SEO state pages, sitemap.xml & robots.txt
+├── states/               # Pre-rendered static SEO landing pages for all 36 states & UTs
+├── sitemap.xml           # XML sitemap covering homepage + all 36 state guides
+├── robots.txt            # Crawler directives referencing sitemap.xml
 ├── .gitlab-ci.yml        # GitLab Pages static deployment pipeline
 └── README.md             # Setup & data contribution guide
 ```
