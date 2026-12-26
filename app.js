@@ -111,7 +111,7 @@
     ['saree', 'sarees', 'sari', 'saris'],
     ['turmeric', 'haldi', 'haladi'],
     ['cardamom', 'elaichi', 'elachi'],
-    ['saffron', 'kesar', 'zafran'],
+    ['saffron', 'zafran'],
     ['tea', 'chai'],
     ['coffee', 'kaapi', 'kapi'],
     ['peda', 'pera', 'pedha'],
@@ -139,6 +139,11 @@
     ['bamboo', 'cane', 'rattan'],
     ['pepper', 'peppercorn', 'peppercorns'],
   ];
+
+  // One-way aliases avoid false positives from homonyms (e.g. "saffron" != "Gir Kesar Mango")
+  const ONE_WAY_SYNONYMS = {
+    kesar: ['saffron', 'zafran'],
+  };
 
   function normalizeSearchText(str) {
     return String(str ?? '')
@@ -179,6 +184,10 @@
     if (groupA) for (const m of groupA) variants.add(m);
     const groupB = SYNONYM_LOOKUP.get(sing);
     if (groupB) for (const m of groupB) variants.add(m);
+    const oneWayA = ONE_WAY_SYNONYMS[token];
+    if (oneWayA) for (const m of oneWayA) variants.add(m);
+    const oneWayB = ONE_WAY_SYNONYMS[sing];
+    if (oneWayB) for (const m of oneWayB) variants.add(m);
     return variants;
   }
 
@@ -783,6 +792,34 @@
     return true;
   }
 
+  function specialtyMatchesPrimary(specialty, parsedTokens, stateObj) {
+    if (!specialtyPassesFacets(specialty)) {
+      return false;
+    }
+    if (!parsedTokens.length) {
+      return true;
+    }
+    const specOwn = normalizeSearchText([
+      specialty.name,
+      specialty.originCity || '',
+      specialty.category,
+    ].join(' '));
+    if (textMatchesTokens(specOwn, parsedTokens)) {
+      return true;
+    }
+    const stateOwn = normalizeSearchText([
+      stateObj ? stateObj.name : '',
+      stateObj ? stateObj.code : '',
+      stateObj ? stateObj.region : '',
+      stateObj ? stateObj.capital : '',
+    ].join(' '));
+    const combined = `${specOwn} ${stateOwn}`.trim();
+    return (
+      textMatchesTokens(combined, parsedTokens) &&
+      parsedTokens.some((tok) => textMatchesTokens(specOwn, [tok]))
+    );
+  }
+
   function specialtyMatchesFilters(specialty, parsedTokens, stateObj, skipQuery = false) {
     if (!specialtyPassesFacets(specialty)) {
       return false;
@@ -799,15 +836,14 @@
     const matchingStates = [];
     let totalMatchingSpecialties = 0;
 
-    for (const stateObj of state.statesData) {
-      const regionOk =
-        state.filters.region === 'All' || stateObj.region === state.filters.region;
-      if (!regionOk) {
-        matchMap.set(stateObj.id, { matched: false, specialties: [] });
-        continue;
-      }
-
-      if (!parsedTokens.length) {
+    if (!parsedTokens.length) {
+      for (const stateObj of state.statesData) {
+        const regionOk =
+          state.filters.region === 'All' || stateObj.region === state.filters.region;
+        if (!regionOk) {
+          matchMap.set(stateObj.id, { matched: false, specialties: [] });
+          continue;
+        }
         const matchedSpecs = stateObj.specialties.filter((spec) => specialtyPassesFacets(spec));
         if (matchedSpecs.length > 0) {
           matchMap.set(stateObj.id, { matched: true, specialties: matchedSpecs });
@@ -816,43 +852,66 @@
         } else {
           matchMap.set(stateObj.id, { matched: false, specialties: [] });
         }
-        continue;
       }
+      return {
+        matchMap,
+        matchingStates,
+        totalMatchingSpecialties,
+        parsedTokens,
+        isCrossStateSearch: false,
+      };
+    }
 
-      const directSpecs = stateObj.specialties.filter((spec) =>
-        specialtyMatchesFilters(spec, parsedTokens, stateObj, false)
+    const regionStates = state.statesData.filter(
+      (s) => state.filters.region === 'All' || s.region === state.filters.region
+    );
+    for (const s of state.statesData) {
+      matchMap.set(s.id, { matched: false, specialties: [] });
+    }
+
+    // Tier 0 (State Identity) + Tier 1 (Primary: specialty name, originCity, category + state location qualifiers)
+    for (const stateObj of regionStates) {
+      const primarySpecs = stateObj.specialties.filter((spec) =>
+        specialtyMatchesPrimary(spec, parsedTokens, stateObj)
       );
-
-      let matchedSpecs = directSpecs;
-      let isExportFallback = false;
-      if (directSpecs.length === 0 && stateIdentityMatches(stateObj, parsedTokens)) {
-        matchedSpecs = stateObj.specialties.filter((spec) => specialtyPassesFacets(spec));
-      } else if (directSpecs.length === 0 && stateExportsMatches(stateObj, parsedTokens)) {
-        isExportFallback = true;
-      }
-
-      if (matchedSpecs.length > 0) {
-        matchMap.set(stateObj.id, { matched: true, specialties: matchedSpecs, isExportFallback: false });
+      if (stateIdentityMatches(stateObj, parsedTokens)) {
+        const stateSpecs = stateObj.specialties.filter((spec) => specialtyPassesFacets(spec));
+        if (stateSpecs.length > 0) {
+          matchMap.set(stateObj.id, { matched: true, specialties: stateSpecs });
+          matchingStates.push(stateObj);
+          totalMatchingSpecialties += stateSpecs.length;
+        }
+      } else if (primarySpecs.length > 0) {
+        matchMap.set(stateObj.id, { matched: true, specialties: primarySpecs });
         matchingStates.push(stateObj);
-        totalMatchingSpecialties += matchedSpecs.length;
-      } else if (isExportFallback) {
-        matchMap.set(stateObj.id, {
-          matched: false,
-          specialties: stateObj.specialties.filter((spec) => specialtyPassesFacets(spec)),
-          isExportFallback: true,
-        });
-      } else {
-        matchMap.set(stateObj.id, { matched: false, specialties: [], isExportFallback: false });
+        totalMatchingSpecialties += primarySpecs.length;
       }
     }
 
-    if (totalMatchingSpecialties === 0 && parsedTokens.length > 0) {
-      for (const stateObj of state.statesData) {
-        const entry = matchMap.get(stateObj.id);
-        if (entry?.isExportFallback && entry.specialties.length > 0) {
-          entry.matched = true;
+    // Tier 2 (Fallback): Broad description/buyingTip/places match ONLY if Tier 0/1 found zero items
+    if (totalMatchingSpecialties === 0) {
+      for (const stateObj of regionStates) {
+        const broadSpecs = stateObj.specialties.filter((spec) =>
+          specialtyMatchesFilters(spec, parsedTokens, stateObj, false)
+        );
+        if (broadSpecs.length > 0) {
+          matchMap.set(stateObj.id, { matched: true, specialties: broadSpecs });
           matchingStates.push(stateObj);
-          totalMatchingSpecialties += entry.specialties.length;
+          totalMatchingSpecialties += broadSpecs.length;
+        }
+      }
+    }
+
+    // Tier 3 (Fallback): State exports/produces metadata match ONLY if Tiers 0/1/2 found zero items
+    if (totalMatchingSpecialties === 0) {
+      for (const stateObj of regionStates) {
+        if (stateExportsMatches(stateObj, parsedTokens)) {
+          const stateSpecs = stateObj.specialties.filter((spec) => specialtyPassesFacets(spec));
+          if (stateSpecs.length > 0) {
+            matchMap.set(stateObj.id, { matched: true, specialties: stateSpecs });
+            matchingStates.push(stateObj);
+            totalMatchingSpecialties += stateSpecs.length;
+          }
         }
       }
     }
@@ -1944,23 +2003,29 @@
       .filter((s) => stateIdentityMatches(s, parsedTokens))
       .slice(0, 5);
 
-    const specCandidates = [];
+    const primaryCandidates = [];
+    const broadCandidates = [];
     for (const s of state.statesData) {
       for (const sp of s.specialties) {
+        const specOwn = normalizeSearchText(`${sp.name} ${sp.originCity || ''} ${sp.category}`);
+        const stateOwn = normalizeSearchText(`${s.name} ${s.code} ${s.region} ${s.capital}`);
         const nameNorm = normalizeSearchText(sp.name);
-        const metaNorm = normalizeSearchText(`${sp.originCity || ''} ${sp.category} ${s.name}`);
-        const nameHit = textMatchesTokens(nameNorm, parsedTokens);
-        const metaHit = !nameHit && textMatchesTokens(metaNorm, parsedTokens);
-        const bodyHit =
-          !nameHit &&
-          !metaHit &&
-          textMatchesTokens(getSpecialtySearchHaystack(sp, s), parsedTokens);
-        if (nameHit || metaHit || bodyHit) {
-          const rank = (nameHit ? 0 : metaHit ? 2 : 4) + (sp.giTagged ? 0 : 1);
-          specCandidates.push({ state: s, spec: sp, rank });
+        const directName = textMatchesTokens(nameNorm, parsedTokens);
+        const directOwn = !directName && textMatchesTokens(specOwn, parsedTokens);
+        const combinedOwn =
+          !directName &&
+          !directOwn &&
+          textMatchesTokens(`${specOwn} ${stateOwn}`, parsedTokens) &&
+          parsedTokens.some((tok) => textMatchesTokens(specOwn, [tok]));
+        if (directName || directOwn || combinedOwn) {
+          const rank = (directName ? 0 : directOwn ? 2 : 3) + (sp.giTagged ? 0 : 1);
+          primaryCandidates.push({ state: s, spec: sp, rank });
+        } else if (textMatchesTokens(getSpecialtySearchHaystack(sp, s), parsedTokens)) {
+          broadCandidates.push({ state: s, spec: sp, rank: 4 + (sp.giTagged ? 0 : 1) });
         }
       }
     }
+    const specCandidates = primaryCandidates.length > 0 ? primaryCandidates : broadCandidates;
     specCandidates.sort((a, b) => a.rank - b.rank);
     const matchedSpecs = specCandidates.slice(0, 8);
 
